@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-11-27T16:04:48",
+    "generado": "2026-11-28T14:45:50",
     "version": "3.0",
-    "contratos_analizados": 204782,
-    "menores": 125909,
-    "licitaciones": 78873,
+    "contratos_analizados": 207057,
+    "menores": 127277,
+    "licitaciones": 79780,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,16 +15,16 @@
     ]
   },
   "stats": {
-    "total_flags": 128,
+    "total_flags": 132,
     "por_tipo": {
-      "fraccionamiento": 44,
+      "fraccionamiento": 46,
       "concentracion": 4,
-      "patron_umbral": 8,
+      "patron_umbral": 9,
       "omnipresente": 5,
-      "negociado_reiterado": 9,
+      "negociado_reiterado": 10,
       "umbral_europeo": 58
     },
-    "severidad_alta": 62,
+    "severidad_alta": 66,
     "severidad_media": 66
   },
   "flags": [
@@ -32,13 +32,13 @@
       "tipo": "umbral_europeo",
       "severidad": "alta",
       "emoji": "🔴",
-      "score": 20,
+      "score": 22,
       "adjudicatario": "DISHOSPAC SL",
       "organo": "Paradores de Turismo de España, S.M.E., S.A.",
-      "num_contratos": 10,
-      "importe_total": 1239524.0,
+      "num_contratos": 11,
+      "importe_total": 1359352.5,
       "umbral_legal": 140000,
-      "descripcion": "10 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,239,524€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "descripcion": "11 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,359,352€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
       "contratos": [
         {
           "expediente": "PESCADOS RULA AVILES PT CANGAS 10 09 16 09 26",
@@ -99,6 +99,12 @@
           "objeto": "Acuerdo marco Suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias)desde el 19 de noviembre al 25 de noviembre de 2026.",
           "importe": 120807.5,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mRDSLv5SR7N%2FP7lJ7Fu0SA%3D%3D"
+        },
+        {
+          "expediente": "PESCADOS RULA AVILES PT CANGAS 26 11 02 12 26",
+          "objeto": "Acuerdo marco Suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias) desde el 26 de noviembre al 02 de diciembre de 2026.",
+          "importe": 119828.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E8ygMKJk9QYUqXM96WStVA%3D%3D"
         }
       ]
     },
@@ -588,6 +594,39 @@
           "objeto": "CR-Contrato menor tte escolar ruta 13000220-D",
           "importe": 14000.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ojdaftsyw%2B87u6%2B%2FR7DUoA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "SUMINISTROS SANTO DOMINGO SL",
+      "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
+      "num_contratos": 3,
+      "importe_total": 41536.74,
+      "importe_medio": 13845.58,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,537€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/ETSAE0226/00008745E",
+          "objeto": "CM Suministro de diverso mobiliario y electrodomésticos para un pabellón de cargo 092019, USBA Menacho (Badajoz)",
+          "importe": 13357.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ctt7SzIYYgyGCFcHcNGIlQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0226/00008865E",
+          "objeto": "CM Suministro de equipamiento para la USBA Menacho (Badajoz)",
+          "importe": 14079.75,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EheJmdwiqOQeC9GJQOEBkQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0226/00011671E",
+          "objeto": "CM Suministro de maquinaria y herramientas para mantenimiento de la Base de Cerro Muriano (Córdoba)",
+          "importe": 14099.99,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vd62JATjt0aqb7rCcv76BA%3D%3D"
         }
       ]
     },
@@ -1289,6 +1328,39 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
+      "adjudicatario": "EULEN SEGURIDAD S.A.",
+      "organo": "Consejo de Administración del Patrimonio Nacional",
+      "num_contratos": 3,
+      "importe_total": 39325.66,
+      "importe_medio": 13108.55,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 39,326€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "202660CM0005",
+          "objeto": "Contrato Menor. Suministro De Cámaras Ip Para Renovación De Cámaras Analógicas",
+          "importe": 13768.07,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0dqax4u1ybSkU02jNGj1Fw%3D%3D"
+        },
+        {
+          "expediente": "202660CM0007",
+          "objeto": "Contrato Menor. Renovación De Switches De Red En Los Centros De Procesos De Datos Del Capn.",
+          "importe": 13343.84,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=d6vrKgOV7DiTylGzYmBF9Q%3D%3D"
+        },
+        {
+          "expediente": "202660CM0008",
+          "objeto": "Contrato Menor. Adquisición Impresora Tarjetas Identificativas Y Acreditaciones.",
+          "importe": 12213.75,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5nbtwhwFfeQ2wEhQbcAqug%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
       "adjudicatario": "PAVIMENTOS, SOLADOS Y FIRMES S.L.",
       "organo": "Alcaldía del Ayuntamiento de El Carpio de Tajo",
       "num_contratos": 3,
@@ -1786,6 +1858,38 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 6,
+      "adjudicatario": "FRUTAS NIEVES, S.L.",
+      "organo": "Paradores de Turismo de España, S.M.E., S.A.",
+      "num_contratos": 3,
+      "importe_total": 366816.76,
+      "umbral_legal": 140000,
+      "descripcion": "3 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 366,817€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "AB OCT NORTE L2 BAIONA 26",
+          "objeto": "Acuerdo marco para el Suministro de frutas y verduras frescas para el lote 2 P.T. BAIONA desde el 01 al 31 de octubre de 2026.",
+          "importe": 121053.49,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A8y%2BZu4fjeo%2Bk2oCbDosIw%3D%3D"
+        },
+        {
+          "expediente": "AB NOV NORTE L2 BAIONA 26",
+          "objeto": "Acuerdo marco para el Suministro de frutas y verduras frescas para el lote 2 P.T. Baiona desde el 01 al 30 de noviembre de 2026.",
+          "importe": 126424.75,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2dknekCHyhWqb7rCcv76BA%3D%3D"
+        },
+        {
+          "expediente": "AB DIC NORTE L2 BAIONA 26",
+          "objeto": "Acuerdo marco para el Suministro de frutas y verduras frescas para el lote 2 P.T. BAIONA desde el 01 al 31 de DICIEMBRE de 2026.",
+          "importe": 119338.52,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UA5KDRjbQtbI8aL3PRS10Q%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 6,
       "adjudicatario": "Iberdrola Clientes Sau",
       "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
       "num_contratos": 3,
@@ -1966,6 +2070,37 @@
           "objeto": "Contrato basado del AM Número exp 2024/ETSAE0906/00004065E. Prestaciones del servicio de mantenimiento y suministro de equipos de aviónica e instrumentos embarcados en las aeronaves del ejército de tierra, a entregar o ejecutar en PCMHEL",
           "importe": 220000.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=buTzd6Be%2FkZeKgd8LfVV9g%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 3,
+      "adjudicatario": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA",
+      "organo": "Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2",
+      "num_contratos": 3,
+      "importe_total": 883393.9,
+      "descripcion": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA gana 3 contratos por negociado sin publicidad del Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2 por 883,394€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2025/ETSAE0441/00000654E",
+          "objeto": "T.A. Suministro de repuestos del vehículo TOM del ET LOTE 2",
+          "importe": 38933.9,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mnq5X61cKPItm4eBPtV6eQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0441/00000228E",
+          "objeto": "Recuperación de eslabones de cadena de material acorazado y reparación máquina eslabones M-60",
+          "importe": 694460.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oR9aVnRWOzd70UvEyYJSGw%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0441/00000366E",
+          "objeto": "Apoyo al mantenimiento integral de la familia de vehículos de transporte oruga de montaña (TOM).",
+          "importe": 150000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zLFIN7zHDHEeIBJRHQiPkQ%3D%3D"
         }
       ]
     },
@@ -3074,32 +3209,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
-      "adjudicatario": "FRUTAS NIEVES, S.L.",
-      "organo": "Paradores de Turismo de España, S.M.E., S.A.",
-      "num_contratos": 2,
-      "importe_total": 247478.24,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 247,478€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "AB OCT NORTE L2 BAIONA 26",
-          "objeto": "Acuerdo marco para el Suministro de frutas y verduras frescas para el lote 2 P.T. BAIONA desde el 01 al 31 de octubre de 2026.",
-          "importe": 121053.49,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A8y%2BZu4fjeo%2Bk2oCbDosIw%3D%3D"
-        },
-        {
-          "expediente": "AB NOV NORTE L2 BAIONA 26",
-          "objeto": "Acuerdo marco para el Suministro de frutas y verduras frescas para el lote 2 P.T. Baiona desde el 01 al 30 de noviembre de 2026.",
-          "importe": 126424.75,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2dknekCHyhWqb7rCcv76BA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
       "adjudicatario": "PABLO J.  SANTANA SANTANA",
       "organo": "Paradores de Turismo de España, S.M.E., S.A.",
       "num_contratos": 2,
@@ -3637,6 +3746,17 @@
       "porcentaje": 50.0,
       "proveedores_distintos": 6,
       "descripcion": "Alcaldía del Ayuntamiento de Fuencaliente de la Palma: 7 de 14 menores (50%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Viceconsejería de la Actividad Física y Deportes del Gobierno de Canarias",
+      "contratos_en_franja": 5,
+      "contratos_totales": 10,
+      "porcentaje": 50.0,
+      "proveedores_distintos": 5,
+      "descripcion": "Viceconsejería de la Actividad Física y Deportes del Gobierno de Canarias: 5 de 10 menores (50%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
