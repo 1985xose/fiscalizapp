@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-11-28T14:45:50",
+    "generado": "2026-11-29T14:44:41",
     "version": "3.0",
-    "contratos_analizados": 207057,
-    "menores": 127277,
-    "licitaciones": 79780,
+    "contratos_analizados": 205338,
+    "menores": 126197,
+    "licitaciones": 79141,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -17,8 +17,8 @@
   "stats": {
     "total_flags": 132,
     "por_tipo": {
-      "fraccionamiento": 46,
-      "concentracion": 4,
+      "fraccionamiento": 45,
+      "concentracion": 5,
       "patron_umbral": 9,
       "omnipresente": 5,
       "negociado_reiterado": 10,
@@ -792,39 +792,6 @@
           "objeto": "Difusión de la imagen de Extremadura, asociada al talento de la juventud extremeña, a través de publicidad institucional en una revista anual especializada en casos de éxito de trayectorias personales y profesionales, editada por grupo de prensa generalista con presencia en la región. Objetivo: Compra de espacios publicitarios en la revista Ex+, del grupo Prensa Ibérica, destinados a incrementar la visibilidad del talento extremeño. Prestaciones: Las detalladas en la propuesta. Soporte: Prensa en papel. Medio: Revista Ex+, de El Periódico Extremadura.",
           "importe": 14132.8,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NIymmWkGQKj5Rey58Yagpg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "EMBECTA MEDICAL SPAIN, SL",
-      "organo": "Dirección Gerencia del Servicio de Salud de Castilla-La Mancha",
-      "num_contratos": 3,
-      "importe_total": 40481.76,
-      "importe_medio": 13493.92,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 40,482€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/039006",
-          "objeto": "GAPTO- Agujas pluma jeringa precargada y bolígrafo insulina",
-          "importe": 13530.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5XOvH3TDl%2FWHCIsjvJ3rhQ%3D%3D"
-        },
-        {
-          "expediente": "2026/043190",
-          "objeto": "GAPTO- Agujas pluma jeringa precargada y bolígrafo insulina 4, 5 y 13 mm",
-          "importe": 13421.76,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aBk51%2B7UgPaqb7rCcv76BA%3D%3D"
-        },
-        {
-          "expediente": "2026/043187",
-          "objeto": "GAPTO- Agujas pluma jeringa precargada y bolígrafo insulina",
-          "importe": 13530.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dVKpqvuJKrteKgd8LfVV9g%3D%3D"
         }
       ]
     },
@@ -2219,15 +2186,28 @@
       "descripcion": "OFICINA TECNICA MARTIN ARANDA HIGUERAS SOCIEDAD LIMITADA gana 21 de 24 contratos (88%) del Alcaldía del Ayuntamiento de Santiago de Calatrava, 144,522€ de 144,522€ (100%). ¿Proveedor único justificado o cautividad?"
     },
     {
+      "tipo": "concentracion",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "adjudicatario": "CANARGA, S.L.",
+      "organo": "Alcaldía del Ayuntamiento de Frades",
+      "contratos_proveedor": 4,
+      "contratos_totales": 5,
+      "porcentaje_contratos": 80.0,
+      "importe_proveedor": 500238.0,
+      "porcentaje_importe": 100.0,
+      "descripcion": "CANARGA, S.L. gana 4 de 5 contratos (80%) del Alcaldía del Ayuntamiento de Frades, 500,238€ de 500,238€ (100%). ¿Proveedor único justificado o cautividad?"
+    },
+    {
       "tipo": "patron_umbral",
       "severidad": "alta",
       "emoji": "🔴",
       "organo": "Dirección General de Comercio y Consumo del Gobierno de Canarias",
       "contratos_en_franja": 7,
-      "contratos_totales": 11,
-      "porcentaje": 63.6,
+      "contratos_totales": 10,
+      "porcentaje": 70.0,
       "proveedores_distintos": 7,
-      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 7 de 11 menores (64%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
+      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 7 de 10 menores (70%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "omnipresente",
@@ -3729,6 +3709,17 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
+      "organo": "Alcaldía del Ayuntamiento de Aller",
+      "contratos_en_franja": 4,
+      "contratos_totales": 10,
+      "porcentaje": 40.0,
+      "proveedores_distintos": 4,
+      "descripcion": "Alcaldía del Ayuntamiento de Aller: 4 de 10 menores (40%) entre 12,000-15,000€. 4 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
       "contratos_en_franja": 5,
       "contratos_totales": 10,
@@ -3746,17 +3737,6 @@
       "porcentaje": 50.0,
       "proveedores_distintos": 6,
       "descripcion": "Alcaldía del Ayuntamiento de Fuencaliente de la Palma: 7 de 14 menores (50%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
-      "organo": "Viceconsejería de la Actividad Física y Deportes del Gobierno de Canarias",
-      "contratos_en_franja": 5,
-      "contratos_totales": 10,
-      "porcentaje": 50.0,
-      "proveedores_distintos": 5,
-      "descripcion": "Viceconsejería de la Actividad Física y Deportes del Gobierno de Canarias: 5 de 10 menores (50%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
