@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-11-30T17:44:53",
+    "generado": "2026-12-02T00:45:02",
     "version": "3.0",
-    "contratos_analizados": 203157,
-    "menores": 124838,
-    "licitaciones": 78319,
+    "contratos_analizados": 203575,
+    "menores": 125194,
+    "licitaciones": 78381,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -17,28 +17,28 @@
   "stats": {
     "total_flags": 130,
     "por_tipo": {
-      "fraccionamiento": 42,
+      "fraccionamiento": 41,
       "concentracion": 5,
-      "patron_umbral": 10,
+      "patron_umbral": 9,
       "omnipresente": 5,
       "negociado_reiterado": 10,
-      "umbral_europeo": 58
+      "umbral_europeo": 60
     },
-    "severidad_alta": 64,
-    "severidad_media": 66
+    "severidad_alta": 62,
+    "severidad_media": 68
   },
   "flags": [
     {
       "tipo": "umbral_europeo",
       "severidad": "alta",
       "emoji": "🔴",
-      "score": 22,
+      "score": 20,
       "adjudicatario": "DISHOSPAC SL",
       "organo": "Paradores de Turismo de España, S.M.E., S.A.",
-      "num_contratos": 11,
-      "importe_total": 1359352.5,
+      "num_contratos": 10,
+      "importe_total": 1236251.5,
       "umbral_legal": 140000,
-      "descripcion": "11 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,359,352€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "descripcion": "10 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,236,252€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
       "contratos": [
         {
           "expediente": "PESCADOS RULA AVILES PT CANGAS 10 09 16 09 26",
@@ -51,12 +51,6 @@
           "objeto": "Acuerdo marco suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias) desde el 17 de septiembre al 23 de septiembre de 2026.",
           "importe": 125455.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Fb68w%2F6Z%2BK2FQ%2FlhRK79lA%3D%3D"
-        },
-        {
-          "expediente": "PESCADOS RULA DE AVILES PT CANGAS 03 09 09 09 26",
-          "objeto": "Acuerdo marco suministro de Pescados frescos con el distintivo de confianza de la Rula de Avilés con destino al Parador de Cangas de Onís (Asturias), desde el 03 de septiembre al 09 de septiembre de 2026.",
-          "importe": 123101.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LV95W00KkYzgL1BHd3qjQA%3D%3D"
         },
         {
           "expediente": "PESCADOS RULA AVILES PT CANGAS 24 09 30 09 26",
@@ -195,6 +189,51 @@
           "objeto": "Instalación de paneles solares fotovoltaicos en OAL",
           "importe": 14080.59,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nvlNP%2BihlhWAAM7L03kM8A%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
+      "adjudicatario": "FERRETERIA FERAYU S.L.",
+      "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
+      "num_contratos": 5,
+      "importe_total": 69325.67,
+      "importe_medio": 13865.13,
+      "umbral_legal": 15000,
+      "descripcion": "5 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 69,326€ (supera el umbral de 15,000€ que obligaría a licitar).",
+      "contratos": [
+        {
+          "expediente": "2026/ETHC00004/00000067E",
+          "objeto": "Suministro de cristales y mamparas a la Base Militar El Goloso",
+          "importe": 13772.28,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0U7dsyk2%2Bul%2FR5QFTlaM4A%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0038/00004418E",
+          "objeto": "Adquisición de una transpaleta elevadora eléctrica para la Agrupación de Transporte Nº1.",
+          "importe": 12723.83,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=krUxTV6hQ83ECtSnloz%2BZQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0038/00004787E",
+          "objeto": "Adquisición de diversos electrodomésticos (lavadoras, secadoras y calandra) para la Academia de Ingenieros.",
+          "importe": 14995.98,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yJibJbzXGaOopEMYCmrbmw%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0038/00004240E",
+          "objeto": "Adquisición de equipamiento de taller del Grupo Mantenimiento de la Agrupación de Apoyo Logístico nº11 de la Base San Pedro.",
+          "importe": 13491.35,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IGBoyx0k17o2wEhQbcAqug%3D%3D"
+        },
+        {
+          "expediente": "2026/ETHC00004/00000088E",
+          "objeto": "Suministro e instalación de mobiliario de oficina para la Base Militar El Goloso II_26",
+          "importe": 14342.23,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qVS9D8LK6YU%2FbjW6njtWLw%3D%3D"
         }
       ]
     },
@@ -351,6 +390,45 @@
           "objeto": "Suministro de mobiliario para las diferentes zonas de la facultad.",
           "importe": 13150.02,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7ufgMboe0YVVYjgxA4nMUw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
+      "adjudicatario": "FLUIDMECANICA SUR S.L.",
+      "organo": "Intendente de San Fernando",
+      "num_contratos": 4,
+      "importe_total": 53491.0,
+      "importe_medio": 13372.75,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 53,491€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/AR43U/00003689E",
+          "objeto": "ORM. 2018AAR005S.-Contrato menor para el suministro e instalación de una bomba hidráulica del chigre de maniobra para el \"J.S. Elcano\"",
+          "importe": 13650.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gEE7IdMNJvGTylGzYmBF9Q%3D%3D"
+        },
+        {
+          "expediente": "2026/AR43U/00003698E",
+          "objeto": "ORM. 2018AAR013S.-Contrato menor para el suministro de material para la instalacion de camaras FLIR en lanchas LCM",
+          "importe": 13499.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ANgB8pFtV57E6P%2FuLemXRw%3D%3D"
+        },
+        {
+          "expediente": "2026/AR43U/00003889E",
+          "objeto": "Contrato menor de suministro de material para la instalación de cámaras FLIR en lanchas LCM",
+          "importe": 12998.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=66R3Ax1voIjLIx6q1oPaMg%3D%3D"
+        },
+        {
+          "expediente": "2026/AR43U/00003898E",
+          "objeto": "Contrato menor de suministro de material repuesto MJP para embarcaciones del GNP",
+          "importe": 13344.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tXec5C9I%2F2ozjChw4z%2FXvw%3D%3D"
         }
       ]
     },
@@ -747,72 +825,6 @@
           "objeto": "Tratamiento antideslizante suelo cafetería",
           "importe": 13568.47,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SdKRw8r4C74S7pcxhTeWOg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "iacobus via slu",
-      "organo": "Dirección Provincial de Educación en León",
-      "num_contratos": 3,
-      "importe_total": 39441.6,
-      "importe_medio": 13147.2,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 39,442€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "B2026/013756",
-          "objeto": "Ruta 2400745 Transporte escolar para el CEE Santa María Madre de la Iglesia",
-          "importe": 13186.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wrM%2FqpApU2IzjChw4z%2FXvw%3D%3D"
-        },
-        {
-          "expediente": "B2026/013747",
-          "objeto": "Ruta 2400718 Transporte escolar para el CEIP Antonio Justel",
-          "importe": 13186.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Jk%2BTaD8dP87CfVQHDepjGQ%3D%3D"
-        },
-        {
-          "expediente": "B2026/013757",
-          "objeto": "Ruta 2400751 Transporte escolar para el CEE Nuestra Señora del Sagrado Corazón",
-          "importe": 13068.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cWcWklsLYqDi0Kd8%2Brcp6w%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "LUIS PUENTE DE CABO",
-      "organo": "Dirección Provincial de Educación en León",
-      "num_contratos": 3,
-      "importe_total": 38215.0,
-      "importe_medio": 12738.33,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 38,215€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "B2026/013680",
-          "objeto": "Ruta 2400580 Transporte escolar para el CEIP Teleno",
-          "importe": 12063.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=11Z9zY3wLpQ%2FbjW6njtWLw%3D%3D"
-        },
-        {
-          "expediente": "B2026/013735",
-          "objeto": "Ruta 2400659 Transporte escolar para el CRA Valle del Duerna",
-          "importe": 13570.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fGu7ey7rSoQwYTJJ03sHog%3D%3D"
-        },
-        {
-          "expediente": "B2026/013595",
-          "objeto": "Ruta 2400013 Transporte escolar para el CEIP Angel González Alvarez",
-          "importe": 12582.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TvdnL9k8EgIS7pcxhTeWOg%3D%3D"
         }
       ]
     },
@@ -1715,38 +1727,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 6,
-      "adjudicatario": "Moeve, S.A.",
-      "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
-      "num_contratos": 3,
-      "importe_total": 349423.04,
-      "umbral_legal": 140000,
-      "descripcion": "3 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 349,423€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "CBA3939/2026",
-          "objeto": "Suministro Basado En El Acuerdo Marco 21/2023 De Combustibles En Estaciones De Servicio Para La Confederación Hidrográfica Del Ebro Lote 1 Península, Compra Directa, Moeve: 1/12/2026 Al 30/11/2028 (Ministerio Para La Transición Ecológica Y El Reto Demográfico-Confederacion Hidrografica Del Ebro)",
-          "importe": 115263.04,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BAVJWsxgjLzL1rX3q%2FMAPA%3D%3D"
-        },
-        {
-          "expediente": "CBA3730/2026",
-          "objeto": "Adquisición De Combustibles De Automoción Para Vehículos De La Guardia Civil Destinados En Melilla - Lote 5, Durante El Periodo Del 01/12/2026 Al 30/11/2027 (Ministerio Del Interior -Servicio De Contratación)",
-          "importe": 118000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Fk0%2FYSIyOa%2BIzo3LHNPGcQ%3D%3D"
-        },
-        {
-          "expediente": "CBA5542/2026",
-          "objeto": "Suministro De Combustible En Estaciones De Servicio. Contrato Basado En El Acuerdo Marco 21/2023 Del Lote 1 (Cedex). (Ministerio De Transportes Y Movilidad Sostenible-Centro De Estudios Y Experimentación De Obras Públicas)",
-          "importe": 116160.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zrVpYIn%2FCPkkJPJS%2BPS9vg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 6,
       "adjudicatario": "FRUTAS NIEVES, S.L.",
       "organo": "Paradores de Turismo de España, S.M.E., S.A.",
       "num_contratos": 3,
@@ -1835,6 +1815,43 @@
           "objeto": "Contrato derivado del \"AM para el alquiler de maquinaria de obra civil, agrícola y forestal, y camiones para obras de construcción y demolición, dotada de operario, para las actuaciones del ámbito territorial de la gerencia provincial de Tragsa en Almería, incluidas las obras con fondos en el marco del PRTR, a adjudicar por procedimiento abierto, sujeto a regulación armonizada. TSA0078977\"",
           "importe": 125235.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tq4VNlz32MX9pbnDwlaUlg%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 4,
+      "adjudicatario": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA",
+      "organo": "Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2",
+      "num_contratos": 4,
+      "importe_total": 1283393.9,
+      "descripcion": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA gana 4 contratos por negociado sin publicidad del Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2 por 1,283,394€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2025/ETSAE0441/00000654E",
+          "objeto": "T.A. Suministro de repuestos del vehículo TOM del ET LOTE 2",
+          "importe": 38933.9,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mnq5X61cKPItm4eBPtV6eQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0441/00000228E",
+          "objeto": "Recuperación de eslabones de cadena de material acorazado y reparación máquina eslabones M-60",
+          "importe": 694460.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oR9aVnRWOzd70UvEyYJSGw%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0441/00000366E",
+          "objeto": "Apoyo al mantenimiento integral de la familia de vehículos de transporte oruga de montaña (TOM).",
+          "importe": 150000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zLFIN7zHDHEeIBJRHQiPkQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0441/00000364E",
+          "objeto": "Recuperación de eslabones de cadena de material acorazado.",
+          "importe": 400000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SbL9kv3Y3DX9pbnDwlaUlg%3D%3D"
         }
       ]
     },
@@ -1967,37 +1984,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 3,
-      "adjudicatario": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA",
-      "organo": "Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2",
-      "num_contratos": 3,
-      "importe_total": 883393.9,
-      "descripcion": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA gana 3 contratos por negociado sin publicidad del Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2 por 883,394€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
-      "contratos": [
-        {
-          "expediente": "2025/ETSAE0441/00000654E",
-          "objeto": "T.A. Suministro de repuestos del vehículo TOM del ET LOTE 2",
-          "importe": 38933.9,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mnq5X61cKPItm4eBPtV6eQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0441/00000228E",
-          "objeto": "Recuperación de eslabones de cadena de material acorazado y reparación máquina eslabones M-60",
-          "importe": 694460.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oR9aVnRWOzd70UvEyYJSGw%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0441/00000366E",
-          "objeto": "Apoyo al mantenimiento integral de la familia de vehículos de transporte oruga de montaña (TOM).",
-          "importe": 150000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zLFIN7zHDHEeIBJRHQiPkQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "negociado_reiterado",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 3,
       "adjudicatario": "URO VEHICULOS ESPECIALES, S.A.",
       "organo": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
       "num_contratos": 3,
@@ -2121,17 +2107,6 @@
       "descripcion": "CANARGA, S.L. gana 4 de 5 contratos (80%) del Alcaldía del Ayuntamiento de Frades, 500,238€ de 500,238€ (100%). ¿Proveedor único justificado o cautividad?"
     },
     {
-      "tipo": "patron_umbral",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "organo": "Dirección General de Comercio y Consumo del Gobierno de Canarias",
-      "contratos_en_franja": 7,
-      "contratos_totales": 10,
-      "porcentaje": 70.0,
-      "proveedores_distintos": 7,
-      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 7 de 10 menores (70%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
       "tipo": "omnipresente",
       "severidad": "alta",
       "emoji": "🔴",
@@ -2148,45 +2123,6 @@
         "Alcaldía del Ayuntamiento de Santa María de Guía"
       ],
       "descripcion": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U. en 6 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 78,563€. Presencia sistemática justo bajo el umbral."
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 6,
-      "adjudicatario": "FERRETERIA FERAYU S.L.",
-      "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
-      "num_contratos": 4,
-      "importe_total": 54983.44,
-      "importe_medio": 13745.86,
-      "umbral_legal": 15000,
-      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 54,983€ (supera el umbral de 15,000€ que obligaría a licitar).",
-      "contratos": [
-        {
-          "expediente": "2026/ETHC00004/00000067E",
-          "objeto": "Suministro de cristales y mamparas a la Base Militar El Goloso",
-          "importe": 13772.28,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0U7dsyk2%2Bul%2FR5QFTlaM4A%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0038/00004418E",
-          "objeto": "Adquisición de una transpaleta elevadora eléctrica para la Agrupación de Transporte Nº1.",
-          "importe": 12723.83,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=krUxTV6hQ83ECtSnloz%2BZQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0038/00004787E",
-          "objeto": "Adquisición de diversos electrodomésticos (lavadoras, secadoras y calandra) para la Academia de Ingenieros.",
-          "importe": 14995.98,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yJibJbzXGaOopEMYCmrbmw%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0038/00004240E",
-          "objeto": "Adquisición de equipamiento de taller del Grupo Mantenimiento de la Agrupación de Apoyo Logístico nº11 de la Base San Pedro.",
-          "importe": 13491.35,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IGBoyx0k17o2wEhQbcAqug%3D%3D"
-        }
-      ]
     },
     {
       "tipo": "fraccionamiento",
@@ -2472,6 +2408,32 @@
           "objeto": "Servicios de impartición de cursos, talleres y otras acciones formativas para las delegaciones de Juventud y Memoria Democrática y de Participación Ciudadana y Acción en Barrios del Ayuntamiento de Getafe.",
           "importe": 135113.85,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=49Nh0iROdq2kU02jNGj1Fw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 4,
+      "adjudicatario": "MARUBA, S.L.",
+      "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
+      "num_contratos": 2,
+      "importe_total": 239400.43,
+      "umbral_legal": 140000,
+      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 239,400€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "TSA0079529-127",
+          "objeto": "Contrato derivado del Acuerdo marco para alquiler de maquinaria de obra civil, agrícola y forestal, y camiones para obras de construcción y demolición, dotada de operario, para las actuaciones del ámbito territorial de la gerencia provincial de Tragsa en Córdoba, incluida las obras con fondos en el marco del plan de recuperación, transformación y resiliencia–financiado por la unión europea",
+          "importe": 118400.43,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dAL2LP4gszo%2Bk2oCbDosIw%3D%3D"
+        },
+        {
+          "expediente": "TSA000075288-250",
+          "objeto": "Contrato derivado del \"Acuerdo Marco de Suministro de Áridos y Piedras para Actuaciones en las Gerencias de la UT5 de Tragsa (Andalucía, Ceuta, Melilla y Extremadura). Incluidas Obras Financiadas con Fondos Procedentes del Plan de Recuperación, Transformación y Resiliencia (PRTR)\".",
+          "importe": 121000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TZtZ2iAulsU%2Bk2oCbDosIw%3D%3D"
         }
       ]
     },
@@ -2948,6 +2910,32 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
+      "adjudicatario": "Moeve, S.A.",
+      "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
+      "num_contratos": 2,
+      "importe_total": 231423.04,
+      "umbral_legal": 140000,
+      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 231,423€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "CBA3939/2026",
+          "objeto": "Suministro Basado En El Acuerdo Marco 21/2023 De Combustibles En Estaciones De Servicio Para La Confederación Hidrográfica Del Ebro Lote 1 Península, Compra Directa, Moeve: 1/12/2026 Al 30/11/2028 (Ministerio Para La Transición Ecológica Y El Reto Demográfico-Confederacion Hidrografica Del Ebro)",
+          "importe": 115263.04,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BAVJWsxgjLzL1rX3q%2FMAPA%3D%3D"
+        },
+        {
+          "expediente": "CBA5542/2026",
+          "objeto": "Suministro De Combustible En Estaciones De Servicio. Contrato Basado En El Acuerdo Marco 21/2023 Del Lote 1 (Cedex). (Ministerio De Transportes Y Movilidad Sostenible-Centro De Estudios Y Experimentación De Obras Públicas)",
+          "importe": 116160.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zrVpYIn%2FCPkkJPJS%2BPS9vg%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 4,
       "adjudicatario": "JAVIER ROBLES ALONSO",
       "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
       "num_contratos": 2,
@@ -3416,6 +3404,32 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
+      "adjudicatario": "FRUTAS ANTONIO LAFUENTE E EHIJOS, S.L.",
+      "organo": "Paradores de Turismo de España, S.M.E., S.A.",
+      "num_contratos": 2,
+      "importe_total": 271905.71,
+      "umbral_legal": 140000,
+      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 271,906€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "AB NOV SUR L4 CADIZ 26",
+          "objeto": "Acuerdo marco Suministro de frutas y verduras frescas para el lote 4 P.T. Cádiz desde el 01 al 30 de noviembre de 2026.",
+          "importe": 139662.38,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rZqNWRr080lQFSeKCRun4Q%3D%3D"
+        },
+        {
+          "expediente": "AB DIC SUR L4 CADIZ 26",
+          "objeto": "Acuerdo marco para el Suministro de frutas y verduras frescas para el lote 4 P.T. CADIZ desde el 01 al 31 de DICIEMBRE de 2026.",
+          "importe": 132243.33,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T7rnZIHKwW570UvEyYJSGw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 4,
       "adjudicatario": "ALHAMBRA SYSTEMS S.A",
       "organo": "Intendente de San Fernando",
       "num_contratos": 2,
@@ -3609,17 +3623,6 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
-      "organo": "Alcaldía del Ayuntamiento de Aller",
-      "contratos_en_franja": 4,
-      "contratos_totales": 10,
-      "porcentaje": 40.0,
-      "proveedores_distintos": 4,
-      "descripcion": "Alcaldía del Ayuntamiento de Aller: 4 de 10 menores (40%) entre 12,000-15,000€. 4 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
       "contratos_en_franja": 5,
       "contratos_totales": 10,
@@ -3637,6 +3640,17 @@
       "porcentaje": 50.0,
       "proveedores_distintos": 6,
       "descripcion": "Alcaldía del Ayuntamiento de Fuencaliente de la Palma: 7 de 14 menores (50%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Dirección General de Comercio y Consumo del Gobierno de Canarias",
+      "contratos_en_franja": 7,
+      "contratos_totales": 13,
+      "porcentaje": 53.8,
+      "proveedores_distintos": 7,
+      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 7 de 13 menores (54%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3677,15 +3691,15 @@
       "emoji": "🟡",
       "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
       "num_organos": 4,
-      "num_contratos": 5,
-      "importe_total": 68184.6,
+      "num_contratos": 6,
+      "importe_total": 80684.6,
       "organos": [
         "Presidencia de la Diputación Provincial de Valladolid",
         "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
         "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
         "Consejería de Medio Ambiente y Energía de la Junta de Castilla y León"
       ],
-      "descripcion": "EL NORTE DE CASTILLA, S.A. en 4 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 68,185€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "EL NORTE DE CASTILLA, S.A. en 4 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 80,685€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "omnipresente",
@@ -3724,14 +3738,14 @@
       "emoji": "🟡",
       "adjudicatario": "FERRETERIA FERAYU S.L.",
       "num_organos": 3,
-      "num_contratos": 6,
-      "importe_total": 81629.76,
+      "num_contratos": 7,
+      "importe_total": 95971.99,
       "organos": [
         "Jefatura de Intendencia de Asuntos Económicos Centro",
         "Jefatura de Asuntos Económicos de la Fuerza Terrestre",
         "Jefatura de Asuntos Económicos del Mando de Personal"
       ],
-      "descripcion": "FERRETERIA FERAYU S.L. en 3 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 81,630€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "FERRETERIA FERAYU S.L. en 3 órganos distintos, todos en franja 12,000-15,000€. 7 contratos por 95,972€. Presencia sistemática justo bajo el umbral."
     }
   ]
 }
