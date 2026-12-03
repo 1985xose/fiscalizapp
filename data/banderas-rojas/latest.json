@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-02T00:45:02",
+    "generado": "2026-12-03T05:53:00",
     "version": "3.0",
-    "contratos_analizados": 203575,
-    "menores": 125194,
-    "licitaciones": 78381,
+    "contratos_analizados": 206743,
+    "menores": 129106,
+    "licitaciones": 77637,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 130,
+    "total_flags": 137,
     "por_tipo": {
-      "fraccionamiento": 41,
-      "concentracion": 5,
+      "fraccionamiento": 49,
+      "concentracion": 4,
       "patron_umbral": 9,
-      "omnipresente": 5,
-      "negociado_reiterado": 10,
+      "omnipresente": 6,
+      "negociado_reiterado": 9,
       "umbral_europeo": 60
     },
-    "severidad_alta": 62,
-    "severidad_media": 68
+    "severidad_alta": 67,
+    "severidad_media": 70
   },
   "flags": [
     {
@@ -196,6 +196,57 @@
       "tipo": "fraccionamiento",
       "severidad": "alta",
       "emoji": "🔴",
+      "score": 12,
+      "adjudicatario": "SONIDOS JUNIOR, S.L.U.",
+      "organo": "Consejería Insular del Área de Servicios Sociales, Educación, Cultura y Deportes del Cabildo Insular de la Gomera",
+      "num_contratos": 6,
+      "importe_total": 83527.95,
+      "importe_medio": 13921.32,
+      "umbral_legal": 15000,
+      "descripcion": "6 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 83,528€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2374/2026",
+          "objeto": "Producción y celebración del Ciclo Colombino de Conciertos de Piano. 07 y 08 de septiembre de 2026. Municipio de San Sebastián de la Gomera.",
+          "importe": 14524.18,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=I10CiSeIPKmLAncw3qdZkA%3D%3D"
+        },
+        {
+          "expediente": "2376/2026",
+          "objeto": "Producción y celebración de la actuación musical del grupo Aborá Cel. Municipio de San Sebastián. 06 de septiembre de 2026.",
+          "importe": 13909.25,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DjyN6nM6pcqP%2Bo96UAV7cQ%3D%3D"
+        },
+        {
+          "expediente": "2421/2026",
+          "objeto": "Producción y celebración del espectáculo musical: \"Cuéntame Milongas\", de David Muñoz, el día 10 de septiembre de 2026 en el municipio de Agulo.",
+          "importe": 13789.46,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CDl7mV%2B%2FtIpq1DdmE7eaXg%3D%3D"
+        },
+        {
+          "expediente": "2550/2026",
+          "objeto": "Producción y celebración del concierto: \"The Daniel Thomas Experience\". XXI Góspel Canarias Festival en La Gomera. 11 de diciembre de 2026. Municipio de San Sebastián.",
+          "importe": 14428.95,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nRJZB45EAbryoM4us5k4vw%3D%3D"
+        },
+        {
+          "expediente": "2548/2026",
+          "objeto": "Producción y celebración del espectáculo teatral: \"La Tuerta\", de Burka Teatro, el 25 de septiembre de 2026, en el municipio de San Sebastián.",
+          "importe": 12543.46,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RjWAV20uCwjzAq95uGTrDQ%3D%3D"
+        },
+        {
+          "expediente": "2500/2026",
+          "objeto": "Actuación musical del Grupo La Jalada, el día 30 de septiembre de 2026, en el municipio de San Sebastián.",
+          "importe": 14332.65,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UiXXgBoauQ47u6%2B%2FR7DUoA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
       "score": 9,
       "adjudicatario": "FERRETERIA FERAYU S.L.",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
@@ -359,37 +410,37 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
-      "adjudicatario": "PC TENERIFE SERVICE S.L.",
-      "organo": "Rectorado de la Universidad de La Laguna",
+      "adjudicatario": "Onretrieval Group SL",
+      "organo": "Jefatura de Enseñanza. Dirección General Guardia Civil",
       "num_contratos": 4,
-      "importe_total": 57793.23,
-      "importe_medio": 14448.31,
+      "importe_total": 59842.23,
+      "importe_medio": 14960.56,
       "umbral_legal": 15000,
-      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 57,793€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 59,842€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
       "contratos": [
         {
-          "expediente": "2026/MEN0000391",
-          "objeto": "La actuación consiste en la compra y adquisición de 15 ordenadores de sobremesa Qi Slim, que serán destinados a la sala de informática de la Facultad de Farmacia, así como de 6 ordenadores portátiles Asus, que serán empleados en la biblioteca del centro.\nCon esta actuación se pretende renovar y reforzar la dotación tecnológica disponible para el estudiantado, facilitando el acceso a medios informáticos adecuados para el desarrollo de actividades docentes, prácticas, académicas y de apoyo al aprendizaje. Asimismo, la incorporación de estos equipos contribuirá a mejorar las condiciones de uso de los espacios destinados al estudio y a la formación, adaptándolos a las necesidades tecnológicas actuales.",
-          "importe": 14915.4,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eJ0VCK1q5h6GCFcHcNGIlQ%3D%3D"
+          "expediente": "J/0189/M/25/1",
+          "objeto": "Curso de formación herramienta GK200",
+          "importe": 14994.32,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uTVwa%2FxcQ%2B1%2FP7lJ7Fu0SA%3D%3D"
         },
         {
-          "expediente": "2026/MEN0000390",
-          "objeto": "Adquirir material informático de características especiales para docencia e investigación.",
-          "importe": 14745.35,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QCM3iwd7zUh%2FR5QFTlaM4A%3D%3D"
+          "expediente": "J/0188/M/25/1",
+          "objeto": "Curso de formación avanzada mobile forensics AX300",
+          "importe": 14990.69,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=G%2B86NfOuGOcXhk1FZxEyvw%3D%3D"
         },
         {
-          "expediente": "2026/MEN0000560",
-          "objeto": "Prestación del servicio integral de mantenimiento preventivo,\ncorrectivo y soporte técnico para un parque estimado de 172\nordenadores portátiles, incluyendo asistencia remota y\npresencial, diagnóstico y reparación de incidencias de\nhardware y software, actualización de sistemas",
-          "importe": 14982.46,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SzHi6KomYI%2BcTfjQf3USOg%3D%3D"
+          "expediente": "J/0024/M/26/1",
+          "objeto": "Curso de estudio de artefactos y análisis de datos con Axiom.",
+          "importe": 14982.22,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0iHKjkjy9yNLAIVZdUs8KA%3D%3D"
         },
         {
-          "expediente": "2026/MEN0000452",
-          "objeto": "Suministro de mobiliario para las diferentes zonas de la facultad.",
-          "importe": 13150.02,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7ufgMboe0YVVYjgxA4nMUw%3D%3D"
+          "expediente": "J/0130/M/26/1",
+          "objeto": "Curso básico operador táctico Graykey.",
+          "importe": 14875.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TZ7hTNNRhEYmMOlAXxDEjw%3D%3D"
         }
       ]
     },
@@ -429,39 +480,6 @@
           "objeto": "Contrato menor de suministro de material repuesto MJP para embarcaciones del GNP",
           "importe": 13344.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tXec5C9I%2F2ozjChw4z%2FXvw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "ACEINSA SALAMANCA S.A.",
-      "organo": "Alcaldía del Ayuntamiento de Santa Marta de Tormes",
-      "num_contratos": 3,
-      "importe_total": 42027.81,
-      "importe_medio": 14009.27,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,028€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "4863/2026",
-          "objeto": "Accesibilidad zona deportiva María Santos: 147 m2 suministro y colocación de césped artificial previa colocación de malla antihierbas, preparación de soporte y relleno donde sea necesario",
-          "importe": 14094.42,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PVc6ky5c8DE7%2B9FIQYNjeQ%3D%3D"
-        },
-        {
-          "expediente": "4962/2026",
-          "objeto": "Subsanación de hidrantes en Santa Marta de Tormes, según presupuesto 2026164",
-          "importe": 14936.26,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qqZWmPkJpRU36J9Lctlsuw%3D%3D"
-        },
-        {
-          "expediente": "5023/2026",
-          "objeto": "200 ud. instalación de 200 árboles de Navidad pequeños suministrados por el Ayto., 200 ud. suministro e instalación de guirnaldas para 200 árboles pequeños, y 1 ud. suministro material de iluminación para portal de Belén del Ayto",
-          "importe": 12997.13,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XJUSy9cs4YSAAM7L03kM8A%3D%3D"
         }
       ]
     },
@@ -800,6 +818,72 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
+      "adjudicatario": "ACEINSA SALAMANCA S.A.",
+      "organo": "Alcaldía del Ayuntamiento de Santa Marta de Tormes",
+      "num_contratos": 3,
+      "importe_total": 42027.81,
+      "importe_medio": 14009.27,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,028€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "4863/2026",
+          "objeto": "Accesibilidad zona deportiva María Santos: 147 m2 suministro y colocación de césped artificial previa colocación de malla antihierbas, preparación de soporte y relleno donde sea necesario",
+          "importe": 14094.42,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PVc6ky5c8DE7%2B9FIQYNjeQ%3D%3D"
+        },
+        {
+          "expediente": "4962/2026",
+          "objeto": "Subsanación de hidrantes en Santa Marta de Tormes, según presupuesto 2026164",
+          "importe": 14936.26,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qqZWmPkJpRU36J9Lctlsuw%3D%3D"
+        },
+        {
+          "expediente": "5023/2026",
+          "objeto": "200 ud. instalación de 200 árboles de Navidad pequeños suministrados por el Ayto., 200 ud. suministro e instalación de guirnaldas para 200 árboles pequeños, y 1 ud. suministro material de iluminación para portal de Belén del Ayto",
+          "importe": 12997.13,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XJUSy9cs4YSAAM7L03kM8A%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "PC TENERIFE SERVICE S.L.",
+      "organo": "Rectorado de la Universidad de La Laguna",
+      "num_contratos": 3,
+      "importe_total": 42877.83,
+      "importe_medio": 14292.61,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,878€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/MEN0000390",
+          "objeto": "Adquirir material informático de características especiales para docencia e investigación.",
+          "importe": 14745.35,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QCM3iwd7zUh%2FR5QFTlaM4A%3D%3D"
+        },
+        {
+          "expediente": "2026/MEN0000560",
+          "objeto": "Prestación del servicio integral de mantenimiento preventivo,\ncorrectivo y soporte técnico para un parque estimado de 172\nordenadores portátiles, incluyendo asistencia remota y\npresencial, diagnóstico y reparación de incidencias de\nhardware y software, actualización de sistemas",
+          "importe": 14982.46,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SzHi6KomYI%2BcTfjQf3USOg%3D%3D"
+        },
+        {
+          "expediente": "2026/MEN0000452",
+          "objeto": "Suministro de mobiliario para las diferentes zonas de la facultad.",
+          "importe": 13150.02,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7ufgMboe0YVVYjgxA4nMUw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
       "adjudicatario": "ELECNOR SERVICIOS Y PROYECTOS,S.A.U.",
       "organo": "Rectorado de la Universitat de València",
       "num_contratos": 3,
@@ -858,6 +942,39 @@
           "objeto": "Contrato menor puente Profesor de Guitarra Clásica para la Escuela Municipal de Música 2026 (EXP:13202/2026)",
           "importe": 12100.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xNOuQ8oEceQtm4eBPtV6eQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "BERNARDO GIL SANCHEZ S.L. (CONELECTRIC)",
+      "organo": "Rectorado de la Universidad de Murcia",
+      "num_contratos": 3,
+      "importe_total": 40876.27,
+      "importe_medio": 13625.42,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 40,876€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "RFA-2026-46101",
+          "objeto": "446469 reposición de cuadro eléctrico y línea para cafetería",
+          "importe": 13258.13,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lCBIh7XV%2FaBVkTabT%2FRM8A%3D%3D"
+        },
+        {
+          "expediente": "RFA-2026-46100",
+          "objeto": "446468 reposición de cuadro cabezal de riego en depósitos de c. espinardo.",
+          "importe": 14913.14,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qj0bUQguQSUaF6cS8TCh%2FA%3D%3D"
+        },
+        {
+          "expediente": "RFA-2026-46102",
+          "objeto": "446467 sustitución de compresor por rotura en ceib",
+          "importe": 12705.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RR6m%2Fxxri8CkU02jNGj1Fw%3D%3D"
         }
       ]
     },
@@ -957,6 +1074,39 @@
           "objeto": "Suministro de vestuario de intervención destinado al personal operativo del Servicio de Prevención, Extinción de Incendios y Salvamento (SPEIS) del Ayuntamiento de La Oliva, consistente en 26 unidades del pantalón de intervención MIÑO SIL 361, referencia BP-970, conforme a las características técnicas y económicas recogidas en el presupuesto presentado por SAGRES S.L.",
           "importe": 14931.8,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=x0LgINlPAoCKeVWTb9Scog%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "JAVALUVI, S.L",
+      "organo": "Jefatura de la Sección Económico Administrativa 24 de la Base Aérea de Morón",
+      "num_contratos": 3,
+      "importe_total": 40588.0,
+      "importe_medio": 13529.33,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 40,588€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/EA24/00002722E",
+          "objeto": "2212/GRUAPO/INFRAESTRUCTURA/Obra de ampliación de plataforma de hormigón en CEMAN 22 de la Base Aérea de Málaga",
+          "importe": 13000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0WHiT1a5y7xLAIVZdUs8KA%3D%3D"
+        },
+        {
+          "expediente": "2026/EA24/00002715E",
+          "objeto": "2212/GRUAPO/INFRA/Obra de instalación de puntos de anclaje en plataforma de estacionamiento de aeronaves de la Base Aérea de Málaga",
+          "importe": 12705.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PMI%2F8pI8O0k%2B1TMyIiZmzw%3D%3D"
+        },
+        {
+          "expediente": "2026/EA24/00003622E",
+          "objeto": "2212/GRUAPO/INFRAESTRUCTURA/Suministro de mosquiteras en el pabellón logístico de la Base Aérea de Málaga",
+          "importe": 14883.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fwBZCZ9ig0l70UvEyYJSGw%3D%3D"
         }
       ]
     },
@@ -1163,31 +1313,31 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "SONIDOS JUNIOR, S.L.U.",
-      "organo": "Consejería Insular del Área de Servicios Sociales, Educación, Cultura y Deportes del Cabildo Insular de la Gomera",
+      "adjudicatario": "AGENCIA EUROPA PRESS, S.A.",
+      "organo": "Consejería de la Presidencia de la Junta de Castilla y León",
       "num_contratos": 3,
-      "importe_total": 42222.89,
-      "importe_medio": 14074.3,
+      "importe_total": 36000.09,
+      "importe_medio": 12000.03,
       "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,223€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 36,000€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
       "contratos": [
         {
-          "expediente": "2374/2026",
-          "objeto": "Producción y celebración del Ciclo Colombino de Conciertos de Piano. 07 y 08 de septiembre de 2026. Municipio de San Sebastián de la Gomera.",
-          "importe": 14524.18,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=I10CiSeIPKmLAncw3qdZkA%3D%3D"
+          "expediente": "B2026/018234",
+          "objeto": "Campaña de publicidad institucional comercial de promoción del turismo de Castilla y León, que se publicará entre los días 11 de noviembre al 4 de diciembre de 2026.",
+          "importe": 12000.03,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YCs81OWHWxDL1rX3q%2FMAPA%3D%3D"
         },
         {
-          "expediente": "2376/2026",
-          "objeto": "Producción y celebración de la actuación musical del grupo Aborá Cel. Municipio de San Sebastián. 06 de septiembre de 2026.",
-          "importe": 13909.25,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DjyN6nM6pcqP%2Bo96UAV7cQ%3D%3D"
+          "expediente": "B2026/018673",
+          "objeto": "Campaña de publicidad institucional comercial de promoción genérica de productos alimentarios de calidad de Castilla y León, que se publicará entre los días 17 de noviembre al 10 de diciembre de 2026.",
+          "importe": 12000.03,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mWidGkIC0%2Bg3vLk2DU2Ddg%3D%3D"
         },
         {
-          "expediente": "2421/2026",
-          "objeto": "Producción y celebración del espectáculo musical: \"Cuéntame Milongas\", de David Muñoz, el día 10 de septiembre de 2026 en el municipio de Agulo.",
-          "importe": 13789.46,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CDl7mV%2B%2FtIpq1DdmE7eaXg%3D%3D"
+          "expediente": "B2026/020018",
+          "objeto": "Campaña de publicidad institucional comercial de promoción de consumo de producto alimentario específico de Tierra de Sabor, que se publicará entre los días 4 y 18 de diciembre de 2026.",
+          "importe": 12000.03,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Uh3L%2BzHChHOAAM7L03kM8A%3D%3D"
         }
       ]
     },
@@ -1196,31 +1346,64 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "Onretrieval Group SL",
-      "organo": "Jefatura de Enseñanza. Dirección General Guardia Civil",
+      "adjudicatario": "THE BUS ONTIME S.L.",
+      "organo": "Secretaría General del Instituto de Salud Carlos III",
       "num_contratos": 3,
-      "importe_total": 44967.23,
-      "importe_medio": 14989.08,
+      "importe_total": 38672.48,
+      "importe_medio": 12890.83,
       "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 44,967€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 38,672€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
       "contratos": [
         {
-          "expediente": "J/0189/M/25/1",
-          "objeto": "Curso de formación herramienta GK200",
-          "importe": 14994.32,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uTVwa%2FxcQ%2B1%2FP7lJ7Fu0SA%3D%3D"
+          "expediente": "OM0378/2026",
+          "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al Campus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y vuelta.",
+          "importe": 13121.02,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QaYZSCrwv4qExvMJXBMHHQ%3D%3D"
         },
         {
-          "expediente": "J/0188/M/25/1",
-          "objeto": "Curso de formación avanzada mobile forensics AX300",
-          "importe": 14990.69,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=G%2B86NfOuGOcXhk1FZxEyvw%3D%3D"
+          "expediente": "OM0466/2026",
+          "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al Campus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y vuelta.",
+          "importe": 12430.44,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f%2FO%2FYODyuFqzz8fXU2i3eQ%3D%3D"
         },
         {
-          "expediente": "J/0024/M/26/1",
-          "objeto": "Curso de estudio de artefactos y análisis de datos con Axiom.",
-          "importe": 14982.22,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0iHKjkjy9yNLAIVZdUs8KA%3D%3D"
+          "expediente": "OM0477/2026",
+          "objeto": "Servicio de Transporte del Personal del Instituto de Salud Carlos III destinado en el Campus de Majadahonda",
+          "importe": 13121.02,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PZohumXDvmEIYE3ZiZ%2BxmQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "EDITORIAL ECOPRENSA, S.A.",
+      "organo": "Consejería de la Presidencia de la Junta de Castilla y León",
+      "num_contratos": 3,
+      "importe_total": 36000.09,
+      "importe_medio": 12000.03,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 36,000€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "B2026/018297",
+          "objeto": "Campaña de publicidad institucional comercial de promoción del turismo de Castilla y León, que se publicará entre los días 11 de noviembre al 4 de diciembre de 2026.",
+          "importe": 12000.03,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Blu4EusWtsUmMOlAXxDEjw%3D%3D"
+        },
+        {
+          "expediente": "B2026/018676",
+          "objeto": "Campaña de publicidad institucional comercial de promoción genérica de productos alimentarios de calidad de Castilla y León, que se publicará entre los días 17 de noviembre al 10 de diciembre de 2026.",
+          "importe": 12000.03,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rjVSV6xPWLJ%2FR5QFTlaM4A%3D%3D"
+        },
+        {
+          "expediente": "B2026/020021",
+          "objeto": "Campaña de publicidad institucional comercial de promoción de consumo de producto alimentario específico de Tierra de Sabor, que se publicará entre los días 4 y 18 de diciembre de 2026.",
+          "importe": 12000.03,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DvIS56P9TSq8ebB%2FXTwy0A%3D%3D"
         }
       ]
     },
@@ -1353,6 +1536,39 @@
           "objeto": "Curso avanzado en ingeniería digital.",
           "importe": 14625.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2B8Sc7480%2Ftd9PLkba5eRog%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "FABIO POMPILI",
+      "organo": "Junta de Gobierno del Ayuntamiento de La Oliva",
+      "num_contratos": 3,
+      "importe_total": 42958.36,
+      "importe_medio": 14319.45,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,958€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "8911/2026",
+          "objeto": "Mantenimiento y limpieza del parque La Tunera en Corralejo durante los meses de abril y mayo 2026",
+          "importe": 14034.12,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rnwdnaIu%2Fw9VYjgxA4nMUw%3D%3D"
+        },
+        {
+          "expediente": "32388/2026",
+          "objeto": "Mantenimiento y limpieza del Parque La Tunera",
+          "importe": 14462.12,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KunMNrqQu2x4zIRvjBVCSw%3D%3D"
+        },
+        {
+          "expediente": "29968/2026",
+          "objeto": "Mantenimiento y limpieza del Parque La Tunera durante los meses de octubre y noviembre del 2026",
+          "importe": 14462.12,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TzNL3pXiIGYeC9GJQOEBkQ%3D%3D"
         }
       ]
     },
@@ -1822,43 +2038,6 @@
       "tipo": "negociado_reiterado",
       "severidad": "alta",
       "emoji": "🔴",
-      "score": 4,
-      "adjudicatario": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA",
-      "organo": "Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2",
-      "num_contratos": 4,
-      "importe_total": 1283393.9,
-      "descripcion": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA gana 4 contratos por negociado sin publicidad del Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2 por 1,283,394€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
-      "contratos": [
-        {
-          "expediente": "2025/ETSAE0441/00000654E",
-          "objeto": "T.A. Suministro de repuestos del vehículo TOM del ET LOTE 2",
-          "importe": 38933.9,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mnq5X61cKPItm4eBPtV6eQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0441/00000228E",
-          "objeto": "Recuperación de eslabones de cadena de material acorazado y reparación máquina eslabones M-60",
-          "importe": 694460.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oR9aVnRWOzd70UvEyYJSGw%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0441/00000366E",
-          "objeto": "Apoyo al mantenimiento integral de la familia de vehículos de transporte oruga de montaña (TOM).",
-          "importe": 150000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zLFIN7zHDHEeIBJRHQiPkQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0441/00000364E",
-          "objeto": "Recuperación de eslabones de cadena de material acorazado.",
-          "importe": 400000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SbL9kv3Y3DX9pbnDwlaUlg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "negociado_reiterado",
-      "severidad": "alta",
-      "emoji": "🔴",
       "score": 3,
       "adjudicatario": "NUNSYS, S.A.",
       "organo": "Jefatura de Asuntos Económicos del Cuartel General Terrestre Alta Disponibilidad",
@@ -1984,6 +2163,37 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 3,
+      "adjudicatario": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA",
+      "organo": "Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2",
+      "num_contratos": 3,
+      "importe_total": 1244460.0,
+      "descripcion": "GRUPO DE INGENIERIA RECONSTRUCCION Y RECAMBIOS JPG SA gana 3 contratos por negociado sin publicidad del Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2 por 1,244,460€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2026/ETSAE0441/00000228E",
+          "objeto": "Recuperación de eslabones de cadena de material acorazado y reparación máquina eslabones M-60",
+          "importe": 694460.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oR9aVnRWOzd70UvEyYJSGw%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0441/00000366E",
+          "objeto": "Apoyo al mantenimiento integral de la familia de vehículos de transporte oruga de montaña (TOM).",
+          "importe": 150000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zLFIN7zHDHEeIBJRHQiPkQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0441/00000364E",
+          "objeto": "Recuperación de eslabones de cadena de material acorazado.",
+          "importe": 400000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SbL9kv3Y3DX9pbnDwlaUlg%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 3,
       "adjudicatario": "URO VEHICULOS ESPECIALES, S.A.",
       "organo": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
       "num_contratos": 3,
@@ -2011,37 +2221,6 @@
       ]
     },
     {
-      "tipo": "negociado_reiterado",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 3,
-      "adjudicatario": "REPSOL SOLUCIONES ENERGETICAS SA",
-      "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
-      "num_contratos": 3,
-      "importe_total": 702500.0,
-      "descripcion": "REPSOL SOLUCIONES ENERGETICAS SA gana 3 contratos por negociado sin publicidad del Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada por 702,500€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
-      "contratos": [
-        {
-          "expediente": "2026/AR40U/00002685E",
-          "objeto": "CB AM 2021 /JCMDEF / 00000096E, Lote 6: gasóleo de uso marítimo en puertos civiles",
-          "importe": 500000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2B4jwlCtHQlrIGlsa0Wad%2Bw%3D%3D"
-        },
-        {
-          "expediente": "2026/AR40U/00003664E",
-          "objeto": "CB AM 2021 /JCMDEF / 00000096E. Lote 11: suministro de combustible para turbinas de aviación en aeropuertos civiles, acuartelamiento Los Rodeos y destacamento de helicópteros de Melilla",
-          "importe": 170000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=98udHP8P0IvVGIpKDxgsAQ%3D%3D"
-        },
-        {
-          "expediente": "2026/AR40U/00004045E",
-          "objeto": "CB AM 2021 /JCMDEF / 00000096E. Lote 11: suministro de combustible para turbinas de aviación en aeropuertos civiles, acuartelamiento Los Rodeos y destacamento de helicópteros de Melilla",
-          "importe": 32500.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tgAhvxMvfeI%2FbjW6njtWLw%3D%3D"
-        }
-      ]
-    },
-    {
       "tipo": "concentracion",
       "severidad": "alta",
       "emoji": "🔴",
@@ -2060,12 +2239,12 @@
       "emoji": "🔴",
       "adjudicatario": "INBONIS SA",
       "organo": "Dirección General de Inteligencia Económica y Comercial",
-      "contratos_proveedor": 10,
-      "contratos_totales": 12,
-      "porcentaje_contratos": 83.3,
-      "importe_proveedor": 154275.0,
-      "porcentaje_importe": 90.5,
-      "descripcion": "INBONIS SA gana 10 de 12 contratos (83%) del Dirección General de Inteligencia Económica y Comercial, 154,275€ de 170,479€ (90%). ¿Proveedor único justificado o cautividad?"
+      "contratos_proveedor": 9,
+      "contratos_totales": 11,
+      "porcentaje_contratos": 81.8,
+      "importe_proveedor": 138847.5,
+      "porcentaje_importe": 89.5,
+      "descripcion": "INBONIS SA gana 9 de 11 contratos (82%) del Dirección General de Inteligencia Económica y Comercial, 138,848€ de 155,051€ (90%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
@@ -2073,25 +2252,12 @@
       "emoji": "🔴",
       "adjudicatario": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA -",
       "organo": "Dirección del Centro Penitenciario de Málaga",
-      "contratos_proveedor": 93,
-      "contratos_totales": 101,
-      "porcentaje_contratos": 92.1,
-      "importe_proveedor": 224375.41,
-      "porcentaje_importe": 53.7,
-      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 93 de 101 contratos (92%) del Dirección del Centro Penitenciario de Málaga, 224,375€ de 417,780€ (54%). ¿Proveedor único justificado o cautividad?"
-    },
-    {
-      "tipo": "concentracion",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "adjudicatario": "OFICINA TECNICA MARTIN ARANDA HIGUERAS SOCIEDAD LIMITADA",
-      "organo": "Alcaldía del Ayuntamiento de Santiago de Calatrava",
-      "contratos_proveedor": 21,
-      "contratos_totales": 24,
-      "porcentaje_contratos": 87.5,
-      "importe_proveedor": 144522.4,
-      "porcentaje_importe": 100.0,
-      "descripcion": "OFICINA TECNICA MARTIN ARANDA HIGUERAS SOCIEDAD LIMITADA gana 21 de 24 contratos (88%) del Alcaldía del Ayuntamiento de Santiago de Calatrava, 144,522€ de 144,522€ (100%). ¿Proveedor único justificado o cautividad?"
+      "contratos_proveedor": 109,
+      "contratos_totales": 119,
+      "porcentaje_contratos": 91.6,
+      "importe_proveedor": 295023.61,
+      "porcentaje_importe": 57.0,
+      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 109 de 119 contratos (92%) del Dirección del Centro Penitenciario de Málaga, 295,024€ de 517,948€ (57%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
@@ -2123,6 +2289,23 @@
         "Alcaldía del Ayuntamiento de Santa María de Guía"
       ],
       "descripcion": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U. en 6 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 78,563€. Presencia sistemática justo bajo el umbral."
+    },
+    {
+      "tipo": "omnipresente",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "adjudicatario": "Araquest SL",
+      "num_organos": 5,
+      "num_contratos": 5,
+      "importe_total": 65478.93,
+      "organos": [
+        "Intendente de San Fernando",
+        "Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sist. Antiaérea, Costa y Misiles",
+        "Intendente de Rota",
+        "Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica",
+        "Jefatura de Intendencia de Asuntos Económicos Centro"
+      ],
+      "descripcion": "Araquest SL en 5 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 65,479€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "fraccionamiento",
@@ -2226,6 +2409,72 @@
           "objeto": "Reparación de avería de agua en arqueta de red de agua potable y construcción de tubería de saneamiento de diámetro 315mm",
           "importe": 39604.57,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mZ2kdPSwccXL1rX3q%2FMAPA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 5,
+      "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
+      "organo": "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
+      "num_contratos": 3,
+      "importe_total": 42300.0,
+      "importe_medio": 14100.0,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,300€ (supera el umbral de 15,000€ que obligaría a licitar).",
+      "contratos": [
+        {
+          "expediente": "B2026/016651",
+          "objeto": "5  anuncios (162 mm alto x 256 mm ancho) color, laborables, y Robapáginas doble (300px*600px ) en la edición digital",
+          "importe": 14900.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1vuLGLVwdWeFQ%2FlhRK79lA%3D%3D"
+        },
+        {
+          "expediente": "B2026/019399",
+          "objeto": "Promover el relevo generacional en el sector agrícola y ganadero en Castilla y León.\nTres inserciones.",
+          "importe": 12500.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=htSi%2B%2BssJMcwYTJJ03sHog%3D%3D"
+        },
+        {
+          "expediente": "B2026/019901",
+          "objeto": "5  anuncios (162 mm alto x 256 mm ancho) color, laborables, y Robapáginas doble (300px*600px ) en la edición digital",
+          "importe": 14900.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jYt3wOMyPzCIzo3LHNPGcQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 5,
+      "adjudicatario": "J.P. ALCARAZ ELECTRÓNICA, S.L.",
+      "organo": "Intendente de Cartagena",
+      "num_contratos": 3,
+      "importe_total": 39342.85,
+      "importe_medio": 13114.28,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 39,343€ (supera el umbral de 15,000€ que obligaría a licitar).",
+      "contratos": [
+        {
+          "expediente": "2026/AR44U/00005041E",
+          "objeto": "JEMAN.-CM.-FUROR.- Revisión cuadros y transformadores.",
+          "importe": 14930.98,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z1Gfzvngfe0%2FbjW6njtWLw%3D%3D"
+        },
+        {
+          "expediente": "2026/AR44U/00005042E",
+          "objeto": "JEMAN.- CM.- FUROR.- Inspección y limpieza de sensores de tanques.",
+          "importe": 12261.87,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZoA83%2Fnx4syqb7rCcv76BA%3D%3D"
+        },
+        {
+          "expediente": "2026/AR44U/00006086E",
+          "objeto": "JEMAN.-CZM.-CM.- Reparaciones de comunicaciones y sensores en cazaminas Segura y Tambre. 2026ORM00036",
+          "importe": 12150.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qi8hA4R%2FNkiopEMYCmrbmw%3D%3D"
         }
       ]
     },
@@ -3592,10 +3841,10 @@
       "emoji": "🟡",
       "organo": "Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P.",
       "contratos_en_franja": 44,
-      "contratos_totales": 110,
-      "porcentaje": 40.0,
+      "contratos_totales": 109,
+      "porcentaje": 40.4,
       "proveedores_distintos": 36,
-      "descripcion": "Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P.: 44 de 110 menores (40%) entre 12,000-15,000€. 36 proveedores. Estadísticamente improbable sin intervención."
+      "descripcion": "Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P.: 44 de 109 menores (40%) entre 12,000-15,000€. 36 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3691,15 +3940,15 @@
       "emoji": "🟡",
       "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
       "num_organos": 4,
-      "num_contratos": 6,
-      "importe_total": 80684.6,
+      "num_contratos": 7,
+      "importe_total": 95584.6,
       "organos": [
         "Presidencia de la Diputación Provincial de Valladolid",
         "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
         "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
         "Consejería de Medio Ambiente y Energía de la Junta de Castilla y León"
       ],
-      "descripcion": "EL NORTE DE CASTILLA, S.A. en 4 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 80,685€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "EL NORTE DE CASTILLA, S.A. en 4 órganos distintos, todos en franja 12,000-15,000€. 7 contratos por 95,585€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "omnipresente",
