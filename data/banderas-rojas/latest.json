@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-03T05:53:00",
+    "generado": "2026-12-04T06:36:30",
     "version": "3.0",
-    "contratos_analizados": 206743,
-    "menores": 129106,
-    "licitaciones": 77637,
+    "contratos_analizados": 207122,
+    "menores": 130227,
+    "licitaciones": 76895,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 137,
+    "total_flags": 141,
     "por_tipo": {
-      "fraccionamiento": 49,
-      "concentracion": 4,
-      "patron_umbral": 9,
+      "fraccionamiento": 50,
+      "concentracion": 5,
+      "patron_umbral": 11,
       "omnipresente": 6,
       "negociado_reiterado": 9,
       "umbral_europeo": 60
     },
     "severidad_alta": 67,
-    "severidad_media": 70
+    "severidad_media": 74
   },
   "flags": [
     {
@@ -942,39 +942,6 @@
           "objeto": "Contrato menor puente Profesor de Guitarra Clásica para la Escuela Municipal de Música 2026 (EXP:13202/2026)",
           "importe": 12100.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xNOuQ8oEceQtm4eBPtV6eQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "BERNARDO GIL SANCHEZ S.L. (CONELECTRIC)",
-      "organo": "Rectorado de la Universidad de Murcia",
-      "num_contratos": 3,
-      "importe_total": 40876.27,
-      "importe_medio": 13625.42,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 40,876€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "RFA-2026-46101",
-          "objeto": "446469 reposición de cuadro eléctrico y línea para cafetería",
-          "importe": 13258.13,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lCBIh7XV%2FaBVkTabT%2FRM8A%3D%3D"
-        },
-        {
-          "expediente": "RFA-2026-46100",
-          "objeto": "446468 reposición de cuadro cabezal de riego en depósitos de c. espinardo.",
-          "importe": 14913.14,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qj0bUQguQSUaF6cS8TCh%2FA%3D%3D"
-        },
-        {
-          "expediente": "RFA-2026-46102",
-          "objeto": "446467 sustitución de compresor por rotura en ceib",
-          "importe": 12705.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RR6m%2Fxxri8CkU02jNGj1Fw%3D%3D"
         }
       ]
     },
@@ -2237,6 +2204,19 @@
       "tipo": "concentracion",
       "severidad": "alta",
       "emoji": "🔴",
+      "adjudicatario": "OBRYSER SAN MARTIN SL",
+      "organo": "Presidente de la Mancomunidad Agua de Monegros",
+      "contratos_proveedor": 4,
+      "contratos_totales": 5,
+      "porcentaje_contratos": 80.0,
+      "importe_proveedor": 125218.47,
+      "porcentaje_importe": 87.8,
+      "descripcion": "OBRYSER SAN MARTIN SL gana 4 de 5 contratos (80%) del Presidente de la Mancomunidad Agua de Monegros, 125,218€ de 142,613€ (88%). ¿Proveedor único justificado o cautividad?"
+    },
+    {
+      "tipo": "concentracion",
+      "severidad": "alta",
+      "emoji": "🔴",
       "adjudicatario": "INBONIS SA",
       "organo": "Dirección General de Inteligencia Económica y Comercial",
       "contratos_proveedor": 9,
@@ -2277,18 +2257,17 @@
       "severidad": "alta",
       "emoji": "🔴",
       "adjudicatario": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U.",
-      "num_organos": 6,
-      "num_contratos": 6,
-      "importe_total": 78562.93,
+      "num_organos": 5,
+      "num_contratos": 5,
+      "importe_total": 64096.19,
       "organos": [
-        "Teniente Alcalde, Delegado de Contratación del Ayuntamiento de Lebrija",
         "Rectorado de la Universidad de Cádiz",
         "Jefatura de la Sección Económico Administrativa 14 - Cuartel General del Mando Aéreo de Canarias",
         "Centro de Estudios y Experimentación de Obras Públicas (CEDEX)",
         "Instituto Nacional de Estadística INE",
         "Alcaldía del Ayuntamiento de Santa María de Guía"
       ],
-      "descripcion": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U. en 6 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 78,563€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U. en 5 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 64,096€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "omnipresente",
@@ -2343,6 +2322,45 @@
           "objeto": "CR-Contrato menor tte escolar ruta 13000815-A",
           "importe": 12250.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xDgLrX1kmT%2FN3k3tjedSGw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 6,
+      "adjudicatario": "BERNARDO GIL SANCHEZ S.L. (CONELECTRIC)",
+      "organo": "Rectorado de la Universidad de Murcia",
+      "num_contratos": 4,
+      "importe_total": 53356.0,
+      "importe_medio": 13339.0,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 53,356€ (supera el umbral de 15,000€ que obligaría a licitar).",
+      "contratos": [
+        {
+          "expediente": "RFA-2026-46101",
+          "objeto": "446469 reposición de cuadro eléctrico y línea para cafetería",
+          "importe": 13258.13,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lCBIh7XV%2FaBVkTabT%2FRM8A%3D%3D"
+        },
+        {
+          "expediente": "RFA-2026-46100",
+          "objeto": "446468 reposición de cuadro cabezal de riego en depósitos de c. espinardo.",
+          "importe": 14913.14,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qj0bUQguQSUaF6cS8TCh%2FA%3D%3D"
+        },
+        {
+          "expediente": "RFA-2026-46102",
+          "objeto": "446467 sustitución de compresor por rotura en ceib",
+          "importe": 12705.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RR6m%2Fxxri8CkU02jNGj1Fw%3D%3D"
+        },
+        {
+          "expediente": "RFA-2026-46159",
+          "objeto": "438522 cuadro eléctrico en mal estado.",
+          "importe": 12479.73,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tnGp%2BQ6p0DakU02jNGj1Fw%3D%3D"
         }
       ]
     },
@@ -2442,6 +2460,39 @@
           "objeto": "5  anuncios (162 mm alto x 256 mm ancho) color, laborables, y Robapáginas doble (300px*600px ) en la edición digital",
           "importe": 14900.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jYt3wOMyPzCIzo3LHNPGcQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 5,
+      "adjudicatario": "ESPECTACULOS LIVERPOOL SOCIEDAD LIMITADA",
+      "organo": "JUNTA DE GOBIERNO LOCAL AYUNTAMIENTO DE PULPÍ",
+      "num_contratos": 3,
+      "importe_total": 39325.0,
+      "importe_medio": 13108.33,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 39,325€ (supera el umbral de 15,000€ que obligaría a licitar).",
+      "contratos": [
+        {
+          "expediente": "252/2026",
+          "objeto": "Actuación del grupo Marengo en las Fiestas de la Fuente.",
+          "importe": 12100.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=l5abd5VCAX94zIRvjBVCSw%3D%3D"
+        },
+        {
+          "expediente": "562/2026",
+          "objeto": "Alquiler de equipo de sonido, vídeo e iluminación para concierto Isabel Aaiún.",
+          "importe": 12705.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LQ1aRVLegW5%2BF6L2uCfUWg%3D%3D"
+        },
+        {
+          "expediente": "1012/2026",
+          "objeto": "Actuaciones de grupo Liverpool y grupo Amanecer en Fiestas de Jaravía.",
+          "importe": 14520.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=fWE0AQVRVE%2Fua%2Fi14w%2FPLA%3D%3D"
         }
       ]
     },
@@ -3850,6 +3901,17 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
+      "organo": "Concejalía Delegada de la Presidencia de la Junta Municipal del Distrito nº 7, Carretera de Cádiz del Ayuntamiento de Málaga",
+      "contratos_en_franja": 5,
+      "contratos_totales": 10,
+      "porcentaje": 50.0,
+      "proveedores_distintos": 5,
+      "descripcion": "Concejalía Delegada de la Presidencia de la Junta Municipal del Distrito nº 7, Carretera de Cádiz del Ayuntamiento de Málaga: 5 de 10 menores (50%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
       "organo": "Instituto Canario de Igualdad",
       "contratos_en_franja": 6,
       "contratos_totales": 11,
@@ -3873,11 +3935,22 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
-      "contratos_en_franja": 5,
-      "contratos_totales": 10,
+      "contratos_en_franja": 6,
+      "contratos_totales": 12,
       "porcentaje": 50.0,
-      "proveedores_distintos": 2,
-      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 5 de 10 menores (50%) entre 12,000-15,000€. 2 proveedores. Estadísticamente improbable sin intervención."
+      "proveedores_distintos": 3,
+      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 6 de 12 menores (50%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Alcaldía del Ayuntamiento de Carlet",
+      "contratos_en_franja": 5,
+      "contratos_totales": 12,
+      "porcentaje": 41.7,
+      "proveedores_distintos": 5,
+      "descripcion": "Alcaldía del Ayuntamiento de Carlet: 5 de 12 menores (42%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3895,11 +3968,11 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Dirección General de Comercio y Consumo del Gobierno de Canarias",
-      "contratos_en_franja": 7,
-      "contratos_totales": 13,
-      "porcentaje": 53.8,
-      "proveedores_distintos": 7,
-      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 7 de 13 menores (54%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
+      "contratos_en_franja": 6,
+      "contratos_totales": 12,
+      "porcentaje": 50.0,
+      "proveedores_distintos": 6,
+      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 6 de 12 menores (50%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
