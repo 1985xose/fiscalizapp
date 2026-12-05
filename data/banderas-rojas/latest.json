@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-04T06:36:30",
+    "generado": "2026-12-05T14:52:06",
     "version": "3.0",
-    "contratos_analizados": 207122,
-    "menores": 130227,
-    "licitaciones": 76895,
+    "contratos_analizados": 208821,
+    "menores": 131947,
+    "licitaciones": 76874,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -17,8 +17,8 @@
   "stats": {
     "total_flags": 141,
     "por_tipo": {
-      "fraccionamiento": 50,
-      "concentracion": 5,
+      "fraccionamiento": 51,
+      "concentracion": 4,
       "patron_umbral": 11,
       "omnipresente": 6,
       "negociado_reiterado": 9,
@@ -402,6 +402,45 @@
           "objeto": "Adquisición armarios de madera para oficinas b.a. gando",
           "importe": 13145.92,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w1EWdf0NY8MUqXM96WStVA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
+      "adjudicatario": "THE BUS ONTIME S.L.",
+      "organo": "Secretaría General del Instituto de Salud Carlos III",
+      "num_contratos": 4,
+      "importe_total": 52484.08,
+      "importe_medio": 13121.02,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 52,484€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "OM0378/2026",
+          "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al Campus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y vuelta.",
+          "importe": 13121.02,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QaYZSCrwv4qExvMJXBMHHQ%3D%3D"
+        },
+        {
+          "expediente": "OM0466/2026",
+          "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al Campus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y vuelta.",
+          "importe": 12430.44,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f%2FO%2FYODyuFqzz8fXU2i3eQ%3D%3D"
+        },
+        {
+          "expediente": "OM0477/2026",
+          "objeto": "Servicio de Transporte del Personal del Instituto de Salud Carlos III destinado en el Campus de Majadahonda",
+          "importe": 13121.02,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PZohumXDvmEIYE3ZiZ%2BxmQ%3D%3D"
+        },
+        {
+          "expediente": "OM0479/2026",
+          "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al\r\nCampus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y\r\nvuelta.",
+          "importe": 13811.6,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8Zmi1rCGr%2BEwYTJJ03sHog%3D%3D"
         }
       ]
     },
@@ -1313,39 +1352,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "THE BUS ONTIME S.L.",
-      "organo": "Secretaría General del Instituto de Salud Carlos III",
-      "num_contratos": 3,
-      "importe_total": 38672.48,
-      "importe_medio": 12890.83,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 38,672€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "OM0378/2026",
-          "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al Campus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y vuelta.",
-          "importe": 13121.02,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QaYZSCrwv4qExvMJXBMHHQ%3D%3D"
-        },
-        {
-          "expediente": "OM0466/2026",
-          "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al Campus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y vuelta.",
-          "importe": 12430.44,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f%2FO%2FYODyuFqzz8fXU2i3eQ%3D%3D"
-        },
-        {
-          "expediente": "OM0477/2026",
-          "objeto": "Servicio de Transporte del Personal del Instituto de Salud Carlos III destinado en el Campus de Majadahonda",
-          "importe": 13121.02,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PZohumXDvmEIYE3ZiZ%2BxmQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "EDITORIAL ECOPRENSA, S.A.",
       "organo": "Consejería de la Presidencia de la Junta de Castilla y León",
       "num_contratos": 3,
@@ -1602,6 +1608,39 @@
           "objeto": "Contratación orquesta verbena de Feria y Fiestas 2026 para la noche 25/08/2026. ORQUESTA MAXIMS",
           "importe": 13068.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=X48tAs0jFSw7%2B9FIQYNjeQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "CONSTRUCCIONES RENUEVA 2021 SLU",
+      "organo": "Jefatura de Intendencia de Asuntos Económicos Este",
+      "num_contratos": 3,
+      "importe_total": 41026.18,
+      "importe_medio": 13675.39,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,026€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/ETSAE0327/00008988E",
+          "objeto": "Adquisición de equipamiento específico (MATNOREG) para las zonas de lavandería, cafetería y jardín de la RLM «San Fernando» de Figueres, incluyendo el transporte, instalación y montaje.",
+          "importe": 14082.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jFCCS6PzIt%2BIzo3LHNPGcQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0327/00009218E",
+          "objeto": "Conservación y Mantenimiento de estores y cortinas de los pabellones de cargo USAC Jaime II",
+          "importe": 13283.99,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=z2K%2FeP9cRqX%2B3JAijKO%2Bkg%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0327/00009824E",
+          "objeto": "Adquisición material de piscina, cocina y comedor para la RLM Pedralbes en Barcelona.",
+          "importe": 13659.69,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Q9rIuQm9wgoeIBJRHQiPkQ%3D%3D"
         }
       ]
     },
@@ -2204,19 +2243,6 @@
       "tipo": "concentracion",
       "severidad": "alta",
       "emoji": "🔴",
-      "adjudicatario": "OBRYSER SAN MARTIN SL",
-      "organo": "Presidente de la Mancomunidad Agua de Monegros",
-      "contratos_proveedor": 4,
-      "contratos_totales": 5,
-      "porcentaje_contratos": 80.0,
-      "importe_proveedor": 125218.47,
-      "porcentaje_importe": 87.8,
-      "descripcion": "OBRYSER SAN MARTIN SL gana 4 de 5 contratos (80%) del Presidente de la Mancomunidad Agua de Monegros, 125,218€ de 142,613€ (88%). ¿Proveedor único justificado o cautividad?"
-    },
-    {
-      "tipo": "concentracion",
-      "severidad": "alta",
-      "emoji": "🔴",
       "adjudicatario": "INBONIS SA",
       "organo": "Dirección General de Inteligencia Económica y Comercial",
       "contratos_proveedor": 9,
@@ -2232,12 +2258,12 @@
       "emoji": "🔴",
       "adjudicatario": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA -",
       "organo": "Dirección del Centro Penitenciario de Málaga",
-      "contratos_proveedor": 109,
-      "contratos_totales": 119,
-      "porcentaje_contratos": 91.6,
-      "importe_proveedor": 295023.61,
-      "porcentaje_importe": 57.0,
-      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 109 de 119 contratos (92%) del Dirección del Centro Penitenciario de Málaga, 295,024€ de 517,948€ (57%). ¿Proveedor único justificado o cautividad?"
+      "contratos_proveedor": 134,
+      "contratos_totales": 144,
+      "porcentaje_contratos": 93.1,
+      "importe_proveedor": 419142.89,
+      "porcentaje_importe": 65.3,
+      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 134 de 144 contratos (93%) del Dirección del Centro Penitenciario de Málaga, 419,143€ de 642,067€ (65%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
