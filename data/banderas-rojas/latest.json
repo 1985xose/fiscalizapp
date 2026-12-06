@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-05T14:52:06",
+    "generado": "2026-12-06T14:50:08",
     "version": "3.0",
-    "contratos_analizados": 208821,
-    "menores": 131947,
-    "licitaciones": 76874,
+    "contratos_analizados": 208959,
+    "menores": 132809,
+    "licitaciones": 76150,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 141,
+    "total_flags": 137,
     "por_tipo": {
-      "fraccionamiento": 51,
+      "fraccionamiento": 49,
       "concentracion": 4,
-      "patron_umbral": 11,
+      "patron_umbral": 10,
       "omnipresente": 6,
       "negociado_reiterado": 9,
-      "umbral_europeo": 60
+      "umbral_europeo": 59
     },
-    "severidad_alta": 67,
-    "severidad_media": 74
+    "severidad_alta": 65,
+    "severidad_media": 72
   },
   "flags": [
     {
@@ -758,39 +758,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "VIAMAR AUTOCARES S.L",
-      "organo": "Dirección Provincial de Educación en Salamanca",
-      "num_contratos": 3,
-      "importe_total": 37202.0,
-      "importe_medio": 12400.67,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 37,202€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "B2026/015586",
-          "objeto": "Contratación ruta 3702253 Curso 2026/2027",
-          "importe": 12529.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2wee0PeWyHVJ8Trn0ZPzLw%3D%3D"
-        },
-        {
-          "expediente": "B2026/014742",
-          "objeto": "Contratación del servicio público de transporte escolar a centros educativos públicos, curso 2026/2027.",
-          "importe": 12353.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0bXXE2UZeyAIYE3ZiZ%2BxmQ%3D%3D"
-        },
-        {
-          "expediente": "B2026/014700",
-          "objeto": "Contratación del servicio público de transporte escolar a centros educativos públicos, curso 2026/2027.",
-          "importe": 12320.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=s2FpOuPkof6P66GS%2BONYvQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "PROYECTOS SIETE URBE 2015 S.L.",
       "organo": "Alcaldia del Ayuntamiento de Arucas",
       "num_contratos": 3,
@@ -923,39 +890,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "ELECNOR SERVICIOS Y PROYECTOS,S.A.U.",
-      "organo": "Rectorado de la Universitat de València",
-      "num_contratos": 3,
-      "importe_total": 39318.62,
-      "importe_medio": 13106.21,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 39,319€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026OB00637CM",
-          "objeto": "Sustitución pantallas pasillos 3ª,  4ª y 5ª en FdE",
-          "importe": 12164.67,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0UFy%2FNIHDyTjHF5qKI4aaw%3D%3D"
-        },
-        {
-          "expediente": "2026OB00648CM",
-          "objeto": "Sustitución de 8 ventanas originales de la Biblioteca por ventanas con rotura de puente térmico, con apertura oscilo batiente y vidrio 4/24/4. Se incluye pintura de contorno",
-          "importe": 13585.48,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k7D8swdMEr%2FLIx6q1oPaMg%3D%3D"
-        },
-        {
-          "expediente": "2026OB00750CM",
-          "objeto": "Tratamiento antideslizante suelo cafetería",
-          "importe": 13568.47,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SdKRw8r4C74S7pcxhTeWOg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "SONORIS EDUCATION SL",
       "organo": "Junta de Gobierno Local del Ayuntamiento de Paracuellos de Jarama",
       "num_contratos": 3,
@@ -1047,6 +981,39 @@
           "objeto": "Rehabilitación espacio infantil en / Baix la Vila, en la Plaza del Portal.",
           "importe": 12995.09,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ls8YLha%2FuXA7%2B9FIQYNjeQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "ELECNOR SERVICIOS Y PROYECTOS,S.A.U.",
+      "organo": "Rectorado de la Universitat de València",
+      "num_contratos": 3,
+      "importe_total": 39318.62,
+      "importe_medio": 13106.21,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 39,319€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026OB00637CM",
+          "objeto": "Sustitución pantallas pasillos 3ª,  4ª y 5ª en FdE",
+          "importe": 12164.67,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0UFy%2FNIHDyTjHF5qKI4aaw%3D%3D"
+        },
+        {
+          "expediente": "2026OB00648CM",
+          "objeto": "Sustitución de 8 ventanas originales de la Biblioteca por ventanas con rotura de puente térmico, con apertura oscilo batiente y vidrio 4/24/4. Se incluye pintura de contorno",
+          "importe": 13585.48,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k7D8swdMEr%2FLIx6q1oPaMg%3D%3D"
+        },
+        {
+          "expediente": "2026OB00750CM",
+          "objeto": "Tratamiento antideslizante suelo cafetería",
+          "importe": 13568.47,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SdKRw8r4C74S7pcxhTeWOg%3D%3D"
         }
       ]
     },
@@ -1885,38 +1852,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 6,
-      "adjudicatario": "UTE ECONOCOM SERVICIOS-ECONOCOM PRODUCTS AND SOLUTIONS",
-      "organo": "Concejalía Delegada de Innovación, Tecnología, Agenda Digital y Captación de Inversiones del Ayuntamiento de València",
-      "num_contratos": 3,
-      "importe_total": 379604.18,
-      "umbral_legal": 140000,
-      "descripcion": "3 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 379,604€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "E-801-2021-251",
-          "objeto": "Suministro de 4 servidores para ampliar el clúster de virtualización con tecnología VMware en sus centros de procesos de datos con servidores HP Proliant DL380.",
-          "importe": 130214.54,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tC8HOsFJSrLnSoTX3z%2F7wA%3D%3D"
-        },
-        {
-          "expediente": "E-00801-2021-243",
-          "objeto": "Suministro Cesión Derecho uso software Lifesize.",
-          "importe": 134310.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kbi7yg%2BKfFmXQV0WE7lYPw%3D%3D"
-        },
-        {
-          "expediente": "E-00801-2021-000159",
-          "objeto": "Adquisición de 4 servidores para ampliar el clúster de virtualización con tecnología VMware en sus Centros de Procesos de Datos con servidores HP Proliant\r\nDL380.",
-          "importe": 115079.64,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wFpskU%2BEPO%2FnSoTX3z%2F7wA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 6,
       "adjudicatario": "Compusof, S.A.",
       "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
       "num_contratos": 3,
@@ -2420,39 +2355,6 @@
           "objeto": "Sustitución de componentes eléctricos averiados de Media Tensión",
           "importe": 14899.87,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aLw7SDLGSBprhBlEHQFSKA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 5,
-      "adjudicatario": "OBRYSER SAN MARTIN SL",
-      "organo": "Presidente de la Mancomunidad Agua de Monegros",
-      "num_contratos": 3,
-      "importe_total": 112676.46,
-      "importe_medio": 37558.82,
-      "umbral_legal": 40000,
-      "descripcion": "3 contratos menores de obras entre 32,000€ y 40,000€ del mismo proveedor al mismo órgano. Total: 112,676€ (supera el umbral de 40,000€ que obligaría a licitar).",
-      "contratos": [
-        {
-          "expediente": "21/2026",
-          "objeto": "tubería vieja abastecimiento Monegrillo tramo Farlete",
-          "importe": 33081.39,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=KYvIHEd2XhWP66GS%2BONYvQ%3D%3D"
-        },
-        {
-          "expediente": "23/2026",
-          "objeto": "Contrato arreglo tubería vieja abastecimiento Monegrillo tramo Farlete",
-          "importe": 39990.5,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jXNJDrMfrYuopEMYCmrbmw%3D%3D"
-        },
-        {
-          "expediente": "22/2026",
-          "objeto": "Reparación de avería de agua en arqueta de red de agua potable y construcción de tubería de saneamiento de diámetro 315mm",
-          "importe": 39604.57,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mZ2kdPSwccXL1rX3q%2FMAPA%3D%3D"
         }
       ]
     },
@@ -2976,6 +2878,32 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
+      "adjudicatario": "UTE ECONOCOM SERVICIOS-ECONOCOM PRODUCTS AND SOLUTIONS",
+      "organo": "Concejalía Delegada de Innovación, Tecnología, Agenda Digital y Captación de Inversiones del Ayuntamiento de València",
+      "num_contratos": 2,
+      "importe_total": 245294.18,
+      "umbral_legal": 140000,
+      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 245,294€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "E-801-2021-251",
+          "objeto": "Suministro de 4 servidores para ampliar el clúster de virtualización con tecnología VMware en sus centros de procesos de datos con servidores HP Proliant DL380.",
+          "importe": 130214.54,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tC8HOsFJSrLnSoTX3z%2F7wA%3D%3D"
+        },
+        {
+          "expediente": "E-00801-2021-000159",
+          "objeto": "Adquisición de 4 servidores para ampliar el clúster de virtualización con tecnología VMware en sus Centros de Procesos de Datos con servidores HP Proliant\r\nDL380.",
+          "importe": 115079.64,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wFpskU%2BEPO%2FnSoTX3z%2F7wA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 4,
       "adjudicatario": "Redes System Consulting & Solutions, S.L.",
       "organo": "Empresa Provincial de Informática, S.A.",
       "num_contratos": 2,
@@ -3046,32 +2974,6 @@
           "objeto": "Adquisición de 30 equipos índice tobillo brazo para los centros de atención primaria consultorios locales y centros de salud del servicio extremeño de salud, mediante contrato basado en el lote 9 del acuerdo marco mediante 10 lotes, para el suministro, instalación y puesta en marcha de diverso equipamiento electromédico para el servicio extremeño de salud expte. CS/99/1125041366/25/AM",
           "importe": 119790.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XqvzLsN4gjf5Rey58Yagpg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "Europea de Gestión de Residuos, S.L.",
-      "organo": "Consejería de Área de Medio Ambiente, Clima, Energía y Conocimiento del Cabildo de Gran Canaria",
-      "num_contratos": 2,
-      "importe_total": 235496.3,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 235,496€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "XP0456/2026",
-          "objeto": "Gestión externa urgente de lixiviado del Ecoparque GC Sur por riesgo de desbordamiento de la balsa",
-          "importe": 113018.75,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7mHdg2q%2FqAeExvMJXBMHHQ%3D%3D"
-        },
-        {
-          "expediente": "XP0648/2026",
-          "objeto": "Gestión externa urgente de lixiviado del Ecoparque GC Sur por riesgo de desbordamiento de la balsa ocasionado por las labores de extinción del incendio del 7-8-2026 en el Ecoparque",
-          "importe": 122477.55,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=l5PdMMxV%2B0qGCFcHcNGIlQ%3D%3D"
         }
       ]
     },
@@ -3916,17 +3818,6 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
-      "organo": "Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P.",
-      "contratos_en_franja": 44,
-      "contratos_totales": 109,
-      "porcentaje": 40.4,
-      "proveedores_distintos": 36,
-      "descripcion": "Gerencia de la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, M.P.: 44 de 109 menores (40%) entre 12,000-15,000€. 36 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
       "organo": "Concejalía Delegada de la Presidencia de la Junta Municipal del Distrito nº 7, Carretera de Cádiz del Ayuntamiento de Málaga",
       "contratos_en_franja": 5,
       "contratos_totales": 10,
@@ -3962,10 +3853,10 @@
       "emoji": "🟡",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
       "contratos_en_franja": 6,
-      "contratos_totales": 12,
-      "porcentaje": 50.0,
+      "contratos_totales": 13,
+      "porcentaje": 46.2,
       "proveedores_distintos": 3,
-      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 6 de 12 menores (50%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
+      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 6 de 13 menores (46%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
