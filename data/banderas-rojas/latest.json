@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-06T14:50:08",
+    "generado": "2026-12-07T17:47:57",
     "version": "3.0",
-    "contratos_analizados": 208959,
-    "menores": 132809,
-    "licitaciones": 76150,
+    "contratos_analizados": 207841,
+    "menores": 132403,
+    "licitaciones": 75438,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 137,
+    "total_flags": 133,
     "por_tipo": {
-      "fraccionamiento": 49,
+      "fraccionamiento": 47,
       "concentracion": 4,
       "patron_umbral": 10,
       "omnipresente": 6,
       "negociado_reiterado": 9,
-      "umbral_europeo": 59
+      "umbral_europeo": 57
     },
-    "severidad_alta": 65,
-    "severidad_media": 72
+    "severidad_alta": 64,
+    "severidad_media": 69
   },
   "flags": [
     {
@@ -527,39 +527,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "CH3 ALMERIA SLU",
-      "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
-      "num_contratos": 3,
-      "importe_total": 113184.01,
-      "importe_medio": 37728.0,
-      "umbral_legal": 40000,
-      "descripcion": "3 contratos menores de obras entre 32,000€ y 40,000€ del mismo proveedor al mismo órgano. Total: 113,184€ (supera el umbral de 40,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/ETSAE0226/00006691E",
-          "objeto": "CM Obra acondicionamiento zonas interiores del edificio E-077, Base Álvarez de Sotomayor (Almería)",
-          "importe": 35926.35,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VdorpSk4lX4IYE3ZiZ%2BxmQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0226/00006112E",
-          "objeto": "CM Obra adecuación aseos edificio E-127 Cía. Mando y Personal, Base Álvarez de Sotomayor (Viator - Almería)",
-          "importe": 39417.57,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=38iDlK%2Bes3yIzo3LHNPGcQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0226/00006421E",
-          "objeto": "CM Obra acondicionamiento zonas interiores Edificio nº 150, Base Álvarez de Sotomayor (Almería)",
-          "importe": 37840.09,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Oy8iYeiNYfczjChw4z%2FXvw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "MULTISERVICIOS NOVOGRAN S.L.",
       "organo": "Jefatura de la Sección Económico Administrativa 24 de la Base Aérea de Morón",
       "num_contratos": 3,
@@ -593,31 +560,31 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "SANTIAGO CASTAÑO FERNANDEZ",
-      "organo": "Dirección Provincial de Educación en Zamora",
+      "adjudicatario": "Molina Bus S.L.",
+      "organo": "Delegación Provincial de la Consejería de Educación, Cultura y Deportes en Ciudad Real",
       "num_contratos": 3,
-      "importe_total": 38670.0,
-      "importe_medio": 12890.0,
+      "importe_total": 43784.0,
+      "importe_medio": 14594.67,
       "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 38,670€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 43,784€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
       "contratos": [
         {
-          "expediente": "B2026/015138",
-          "objeto": "Transporte escolar de alumnos de enseñanza no universitaria en la Ruta Escolar 4900451 IES Claudio Moyano de Zamora",
-          "importe": 12000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dn%2B9cWEXon6S81gZFETWmA%3D%3D"
+          "expediente": "2026/039268",
+          "objeto": "CR- Contrato menor tte escolar ruta 13004778-C (taxi) 2026/27",
+          "importe": 14000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=n20%2FAMYECOh%2FR5QFTlaM4A%3D%3D"
         },
         {
-          "expediente": "B2026/014621",
-          "objeto": "Transporte escolar de alumnos de enseñanza no universitaria en la Ruta 4900222 con destino al CEIP \"Los Salados\" de Benavente (Zamora)",
-          "importe": 12600.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tIl33VH%2FdEVSYrkJkLlFdw%3D%3D"
+          "expediente": "2026/039320",
+          "objeto": "CR-Contrato menor ruta tte escolar 1301224-C (bus)",
+          "importe": 14892.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4bGjEZOkOgxSYrkJkLlFdw%3D%3D"
         },
         {
-          "expediente": "B2026/015451",
-          "objeto": "Transporte escolar de alumnos de enseñanza no universitaria en la Ruta 4900454 IES Los Sauces de Benavente (Zamora)",
-          "importe": 14070.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0sU9I4wrQgh%2FR5QFTlaM4A%3D%3D"
+          "expediente": "2026/039467",
+          "objeto": "CR-Contrato menor ruta tte escolar 13001224-S (bus)",
+          "importe": 14892.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O8dldsGsMPYZDGvgaZEVxQ%3D%3D"
         }
       ]
     },
@@ -857,39 +824,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "PC TENERIFE SERVICE S.L.",
-      "organo": "Rectorado de la Universidad de La Laguna",
-      "num_contratos": 3,
-      "importe_total": 42877.83,
-      "importe_medio": 14292.61,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,878€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/MEN0000390",
-          "objeto": "Adquirir material informático de características especiales para docencia e investigación.",
-          "importe": 14745.35,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QCM3iwd7zUh%2FR5QFTlaM4A%3D%3D"
-        },
-        {
-          "expediente": "2026/MEN0000560",
-          "objeto": "Prestación del servicio integral de mantenimiento preventivo,\ncorrectivo y soporte técnico para un parque estimado de 172\nordenadores portátiles, incluyendo asistencia remota y\npresencial, diagnóstico y reparación de incidencias de\nhardware y software, actualización de sistemas",
-          "importe": 14982.46,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SzHi6KomYI%2BcTfjQf3USOg%3D%3D"
-        },
-        {
-          "expediente": "2026/MEN0000452",
-          "objeto": "Suministro de mobiliario para las diferentes zonas de la facultad.",
-          "importe": 13150.02,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7ufgMboe0YVVYjgxA4nMUw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "SONORIS EDUCATION SL",
       "organo": "Junta de Gobierno Local del Ayuntamiento de Paracuellos de Jarama",
       "num_contratos": 3,
@@ -915,6 +849,39 @@
           "objeto": "Contrato menor puente Profesor de Guitarra Clásica para la Escuela Municipal de Música 2026 (EXP:13202/2026)",
           "importe": 12100.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xNOuQ8oEceQtm4eBPtV6eQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "PC TENERIFE SERVICE S.L.",
+      "organo": "Rectorado de la Universidad de La Laguna",
+      "num_contratos": 3,
+      "importe_total": 42877.83,
+      "importe_medio": 14292.61,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,878€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/MEN0000390",
+          "objeto": "Adquirir material informático de características especiales para docencia e investigación.",
+          "importe": 14745.35,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QCM3iwd7zUh%2FR5QFTlaM4A%3D%3D"
+        },
+        {
+          "expediente": "2026/MEN0000560",
+          "objeto": "Prestación del servicio integral de mantenimiento preventivo,\ncorrectivo y soporte técnico para un parque estimado de 172\nordenadores portátiles, incluyendo asistencia remota y\npresencial, diagnóstico y reparación de incidencias de\nhardware y software, actualización de sistemas",
+          "importe": 14982.46,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SzHi6KomYI%2BcTfjQf3USOg%3D%3D"
+        },
+        {
+          "expediente": "2026/MEN0000452",
+          "objeto": "Suministro de mobiliario para las diferentes zonas de la facultad.",
+          "importe": 13150.02,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7ufgMboe0YVVYjgxA4nMUw%3D%3D"
         }
       ]
     },
@@ -2252,45 +2219,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 6,
-      "adjudicatario": "Molina Bus S.L.",
-      "organo": "Delegación Provincial de la Consejería de Educación, Cultura y Deportes en Ciudad Real",
-      "num_contratos": 4,
-      "importe_total": 56034.0,
-      "importe_medio": 14008.5,
-      "umbral_legal": 15000,
-      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 56,034€ (supera el umbral de 15,000€ que obligaría a licitar).",
-      "contratos": [
-        {
-          "expediente": "2026/039268",
-          "objeto": "CR- Contrato menor tte escolar ruta 13004778-C (taxi) 2026/27",
-          "importe": 14000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=n20%2FAMYECOh%2FR5QFTlaM4A%3D%3D"
-        },
-        {
-          "expediente": "2026/039320",
-          "objeto": "CR-Contrato menor ruta tte escolar 1301224-C (bus)",
-          "importe": 14892.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4bGjEZOkOgxSYrkJkLlFdw%3D%3D"
-        },
-        {
-          "expediente": "2026/039467",
-          "objeto": "CR-Contrato menor ruta tte escolar 13001224-S (bus)",
-          "importe": 14892.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O8dldsGsMPYZDGvgaZEVxQ%3D%3D"
-        },
-        {
-          "expediente": "2026/039256",
-          "objeto": "CR-Contrato menor tte escolar ruta 13000815-A",
-          "importe": 12250.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xDgLrX1kmT%2FN3k3tjedSGw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 6,
       "adjudicatario": "BERNARDO GIL SANCHEZ S.L. (CONELECTRIC)",
       "organo": "Rectorado de la Universidad de Murcia",
       "num_contratos": 4,
@@ -2878,32 +2806,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
-      "adjudicatario": "UTE ECONOCOM SERVICIOS-ECONOCOM PRODUCTS AND SOLUTIONS",
-      "organo": "Concejalía Delegada de Innovación, Tecnología, Agenda Digital y Captación de Inversiones del Ayuntamiento de València",
-      "num_contratos": 2,
-      "importe_total": 245294.18,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 245,294€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "E-801-2021-251",
-          "objeto": "Suministro de 4 servidores para ampliar el clúster de virtualización con tecnología VMware en sus centros de procesos de datos con servidores HP Proliant DL380.",
-          "importe": 130214.54,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tC8HOsFJSrLnSoTX3z%2F7wA%3D%3D"
-        },
-        {
-          "expediente": "E-00801-2021-000159",
-          "objeto": "Adquisición de 4 servidores para ampliar el clúster de virtualización con tecnología VMware en sus Centros de Procesos de Datos con servidores HP Proliant\r\nDL380.",
-          "importe": 115079.64,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wFpskU%2BEPO%2FnSoTX3z%2F7wA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
       "adjudicatario": "Redes System Consulting & Solutions, S.L.",
       "organo": "Empresa Provincial de Informática, S.A.",
       "num_contratos": 2,
@@ -3182,32 +3084,6 @@
           "objeto": "FEADER.- Alquiler de Tractor de ruedas de 240 CV o superior con neumáticos forestales c/desbrozadora de cadenas de doble rotor, pinza forestal, trituradora suspendida y con operario para Cervera de Pisuerga (Palencia). Financiación de la actuación mediante el Fondo Europeo Agrícola de Desarrollo Rural.",
           "importe": 130680.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MqVQ3ML7ATrVGIpKDxgsAQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "SUR DE IMPORTACIÓN Y EXPORTACIÓN DE NAVALEZ DE CADIZ, SL",
-      "organo": "Intendente de Rota",
-      "num_contratos": 2,
-      "importe_total": 230000.0,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 230,000€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "2026/AR46U/00001164E",
-          "objeto": "CB5 (AM 1491_24_L1) AM Mantenimiento integral de bombas contraincendios, lastre y refrigeración en buques de la Armada. L1: Mantenimiento integral bombas buques Galicia, Castilla y JCI.",
-          "importe": 115000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UREuovOMjGLVGIpKDxgsAQ%3D%3D"
-        },
-        {
-          "expediente": "2026/AR46U/00001170E",
-          "objeto": "CB5 (AM 1491_24_L2) AM Mantenimiento integral de bombas contraincendios, lastre y refrigeración en buques de la Armada. L2: Mantenimiento integral bombas fragatas.",
-          "importe": 115000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9GMIbw76bpQkJPJS%2BPS9vg%3D%3D"
         }
       ]
     },
@@ -3874,11 +3750,11 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Alcaldía del Ayuntamiento de Fuencaliente de la Palma",
-      "contratos_en_franja": 7,
-      "contratos_totales": 14,
-      "porcentaje": 50.0,
+      "contratos_en_franja": 6,
+      "contratos_totales": 13,
+      "porcentaje": 46.2,
       "proveedores_distintos": 6,
-      "descripcion": "Alcaldía del Ayuntamiento de Fuencaliente de la Palma: 7 de 14 menores (50%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
+      "descripcion": "Alcaldía del Ayuntamiento de Fuencaliente de la Palma: 6 de 13 menores (46%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3886,10 +3762,10 @@
       "emoji": "🟡",
       "organo": "Dirección General de Comercio y Consumo del Gobierno de Canarias",
       "contratos_en_franja": 6,
-      "contratos_totales": 12,
-      "porcentaje": 50.0,
+      "contratos_totales": 11,
+      "porcentaje": 54.5,
       "proveedores_distintos": 6,
-      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 6 de 12 menores (50%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
+      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 6 de 11 menores (55%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
