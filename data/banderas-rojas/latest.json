@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-07T17:47:57",
+    "generado": "2026-12-08T17:23:29",
     "version": "3.0",
-    "contratos_analizados": 207841,
-    "menores": 132403,
-    "licitaciones": 75438,
+    "contratos_analizados": 206455,
+    "menores": 131809,
+    "licitaciones": 74646,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,37 +15,31 @@
     ]
   },
   "stats": {
-    "total_flags": 133,
+    "total_flags": 129,
     "por_tipo": {
-      "fraccionamiento": 47,
+      "fraccionamiento": 45,
       "concentracion": 4,
       "patron_umbral": 10,
       "omnipresente": 6,
-      "negociado_reiterado": 9,
-      "umbral_europeo": 57
+      "negociado_reiterado": 8,
+      "umbral_europeo": 56
     },
-    "severidad_alta": 64,
-    "severidad_media": 69
+    "severidad_alta": 61,
+    "severidad_media": 68
   },
   "flags": [
     {
       "tipo": "umbral_europeo",
       "severidad": "alta",
       "emoji": "🔴",
-      "score": 20,
+      "score": 18,
       "adjudicatario": "DISHOSPAC SL",
       "organo": "Paradores de Turismo de España, S.M.E., S.A.",
-      "num_contratos": 10,
-      "importe_total": 1236251.5,
+      "num_contratos": 9,
+      "importe_total": 1113150.5,
       "umbral_legal": 140000,
-      "descripcion": "10 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,236,252€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "descripcion": "9 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,113,150€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
       "contratos": [
-        {
-          "expediente": "PESCADOS RULA AVILES PT CANGAS 10 09 16 09 26",
-          "objeto": "Acuerdo marco Suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis desde el 10 de septiembre al 16 de septiembre de 2026.",
-          "importe": 123101.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GJssUxkO0JPCfVQHDepjGQ%3D%3D"
-        },
         {
           "expediente": "PESCADOS RULA AVILES PT CANGAS 17 09 23 09 26",
           "objeto": "Acuerdo marco suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias) desde el 17 de septiembre al 23 de septiembre de 2026.",
@@ -99,51 +93,6 @@
           "objeto": "Acuerdo marco Suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias) desde el 26 de noviembre al 02 de diciembre de 2026.",
           "importe": 119828.5,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E8ygMKJk9QYUqXM96WStVA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 12,
-      "adjudicatario": "AUTOCARES MIGALLON, SL",
-      "organo": "Delegación Provincial de la Consejería de Educación, Cultura y Deportes en Ciudad Real",
-      "num_contratos": 5,
-      "importe_total": 74673.78,
-      "importe_medio": 14934.76,
-      "umbral_legal": 15000,
-      "descripcion": "5 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 74,674€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/039271",
-          "objeto": "CR- Contrato menor tte escolar ruta 13010948-B (taxi) 2026/27",
-          "importe": 14910.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NcRNwjsTgjS2gkLQ8TeYKA%3D%3D"
-        },
-        {
-          "expediente": "2026/039779",
-          "objeto": "Ruta 13004778-B Valdepeñas-Bolaños de Calatrava",
-          "importe": 14934.72,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SLe%2BoEWDKrtVYjgxA4nMUw%3D%3D"
-        },
-        {
-          "expediente": "2026/039321",
-          "objeto": "CR-Contrato menor ruta tte escolar 13010948-G (bus)",
-          "importe": 14910.06,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JjJFhra6D5kkJPJS%2BPS9vg%3D%3D"
-        },
-        {
-          "expediente": "2026/039187",
-          "objeto": "CR-Contrato menor ruta tte. escolar 13010948-D",
-          "importe": 14959.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Dm1IVbOoG4keIBJRHQiPkQ%3D%3D"
-        },
-        {
-          "expediente": "2026/039261",
-          "objeto": "CR- Contrato menor- tte escolar ruta 13003336-C (Bus) 2026/27",
-          "importe": 14960.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FJRGlen3x25rSd8H4b2soA%3D%3D"
         }
       ]
     },
@@ -285,45 +234,6 @@
           "objeto": "Suministro e instalación de mobiliario de oficina para la Base Militar El Goloso II_26",
           "importe": 14342.23,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qVS9D8LK6YU%2FbjW6njtWLw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 9,
-      "adjudicatario": "MEDISCAN EQUIPAMIENTOS MEDICOS, S.L.",
-      "organo": "Gerencia de la Fundación para el Fomento de la Investigación Sanitaria y Biomédica de la Comunitat Valenciana (FISABIO)",
-      "num_contratos": 4,
-      "importe_total": 57983.2,
-      "importe_medio": 14495.8,
-      "umbral_legal": 15000,
-      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 57,983€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "CMENOR/2026/FISAB/0095",
-          "objeto": "Suministro de sistema mapa y onda de pulso pwa 24 horas",
-          "importe": 14495.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T%2Fg8f2cGdVmIzo3LHNPGcQ%3D%3D"
-        },
-        {
-          "expediente": "CMENOR/2026/FISAB/0094",
-          "objeto": "Suministro de sistema mapa y onda de pulso pwa 24 horas",
-          "importe": 14495.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Drpx%2BvGujF1%2FP7lJ7Fu0SA%3D%3D"
-        },
-        {
-          "expediente": "CMENOR/2026/FISAB/0093",
-          "objeto": "Suministro de sistema mapa y onda de pulso pwa 24 horas",
-          "importe": 14495.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j4in2pt1uiQ%2B1TMyIiZmzw%3D%3D"
-        },
-        {
-          "expediente": "CMENOR/2026/FISAB/0092",
-          "objeto": "Suministro de sistema mapa y onda de pulso pwa 24 horas",
-          "importe": 14495.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oetXoRQqGcaFlFRHfEzEaw%3D%3D"
         }
       ]
     },
@@ -585,39 +495,6 @@
           "objeto": "CR-Contrato menor ruta tte escolar 13001224-S (bus)",
           "importe": 14892.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O8dldsGsMPYZDGvgaZEVxQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "AUTOCARES ALCAZAR SL",
-      "organo": "Delegación Provincial de la Consejería de Educación, Cultura y Deportes en Ciudad Real",
-      "num_contratos": 3,
-      "importe_total": 43857.28,
-      "importe_medio": 14619.09,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 43,857€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/039192",
-          "objeto": "CR-contrato menor ruta tte. escolar 13004080-B",
-          "importe": 14912.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7uhVBUt1oDrVGIpKDxgsAQ%3D%3D"
-        },
-        {
-          "expediente": "2026/039253",
-          "objeto": "CR-Contrato menor tte escolar ruta 13000219-F",
-          "importe": 14945.28,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Cqm8fUvYSkZVkTabT%2FRM8A%3D%3D"
-        },
-        {
-          "expediente": "2026/039254",
-          "objeto": "CR-Contrato menor tte escolar ruta 13000220-D",
-          "importe": 14000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ojdaftsyw%2B87u6%2B%2FR7DUoA%3D%3D"
         }
       ]
     },
@@ -1579,63 +1456,35 @@
       ]
     },
     {
-      "tipo": "negociado_reiterado",
+      "tipo": "fraccionamiento",
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "VOESTALPINE BOHLER WELDING SPAIN SA",
-      "organo": "Comité de Dirección de Equipos Nucleares S.A.",
-      "num_contratos": 8,
-      "importe_total": 1710188.51,
-      "descripcion": "VOESTALPINE BOHLER WELDING SPAIN SA gana 8 contratos por negociado sin publicidad del Comité de Dirección de Equipos Nucleares S.A. por 1,710,189€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "adjudicatario": "Edisset Obres i Serveis",
+      "organo": "Comandancia Guardia Civil de Girona",
+      "num_contratos": 3,
+      "importe_total": 107463.98,
+      "importe_medio": 35821.33,
+      "umbral_legal": 40000,
+      "descripcion": "3 contratos menores de obras entre 32,000€ y 40,000€ del mismo proveedor al mismo órgano. Total: 107,464€ (supera el umbral de 40,000€ que obligaría a licitar). Importes sospechosamente similares.",
       "contratos": [
         {
-          "expediente": "0FR3A002",
-          "objeto": "Suministro hilo calidad ER90S-G Ø0,9 y varilla calidad ER90S-G Ø1,0 y 2,0 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
-          "importe": 141715.56,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3NvWgbUIYvsUqXM96WStVA%3D%3D"
+          "expediente": "P/0667/M/26/2",
+          "objeto": "Reparación, conservación y adecuación de las dependencias oficiales de la 4º Compañía de la Guardia Civil de Girona y USESIC.",
+          "importe": 37052.87,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BLMKUmg29kUadbH3CysQuQ%3D%3D"
         },
         {
-          "expediente": "0FR3A012",
-          "objeto": "Suministro de Flux calidad EN ISO 14174 SA AB 2B. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
-          "importe": 377520.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AZFnka253heTylGzYmBF9Q%3D%3D"
+          "expediente": "P/1115M266",
+          "objeto": "Adecuación del depósito de la Intervención de Armas de Palamós (Girona), mejorando las condiciones de Seguridad.",
+          "importe": 36199.09,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=I3VuOOlyxGCS81gZFETWmA%3D%3D"
         },
         {
-          "expediente": "0FR3A006",
-          "objeto": "Suministro de electrodo calidad  E9018G d3,2 mm y d4,0 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
-          "importe": 139743.44,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LgISz%2BaqLtTECtSnloz%2BZQ%3D%3D"
-        },
-        {
-          "expediente": "0FR3A003",
-          "objeto": "Suministro de hilo calidad ER309L d0,9 mm y d1,2 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
-          "importe": 58747.92,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Bf%2FHPCYwST0ZDGvgaZEVxQ%3D%3D"
-        },
-        {
-          "expediente": "0BT7A002",
-          "objeto": "Suministro electrodo varilla E308L Ø2,4 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
-          "importe": 22430.38,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=r%2FUWMyRPyD310HRJw8TEnQ%3D%3D"
-        },
-        {
-          "expediente": "0BT7A001",
-          "objeto": "Suministro electrodo calidad E308L Ø3,2 y 4,0 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
-          "importe": 195817.55,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=36tPCx6dWsswYTJJ03sHog%3D%3D"
-        },
-        {
-          "expediente": "0FR3A007",
-          "objeto": "Suministro de material de aporte (990 kg - 18.000 Ud de Electrodo E309L d4,0 mm) . Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
-          "importe": 54929.16,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FfhCJd9AIDAwYTJJ03sHog%3D%3D"
-        },
-        {
-          "expediente": "0FR3A009",
-          "objeto": "Suministro de banda tipo AWS A5.9 EQ309L y tipo AWS A5.9 EQ308L . Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
-          "importe": 719284.5,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QXeSAEdE2%2BPkY6rls5tG9A%3D%3D"
+          "expediente": "P/1116/M/26/6",
+          "objeto": "Adecuación del depósito de armas de la Intervención de Armas de la Guardia Civil de LLoret de Mar (Girona), mejorando las condiciones de Seguridad.",
+          "importe": 34212.02,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WAXygfEY0GfE6P%2FuLemXRw%3D%3D"
         }
       ]
     },
@@ -1811,6 +1660,61 @@
           "objeto": "Contrato De Suministro De Energía Eléctrica Mediante Contrato Basado Am 23/2024 Para El Consejo Económico Y Social Ces; Id Agregación 8631; Periodo Del 15/02/2027 Al 14/02/2028 (Ministerio De Trabajo Y Economía Social-Consejo Economico Y Social)",
           "importe": 123673.28,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rC0cmExr4P7L1rX3q%2FMAPA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 7,
+      "adjudicatario": "VOESTALPINE BOHLER WELDING SPAIN SA",
+      "organo": "Comité de Dirección de Equipos Nucleares S.A.",
+      "num_contratos": 7,
+      "importe_total": 1568472.95,
+      "descripcion": "VOESTALPINE BOHLER WELDING SPAIN SA gana 7 contratos por negociado sin publicidad del Comité de Dirección de Equipos Nucleares S.A. por 1,568,473€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "0FR3A012",
+          "objeto": "Suministro de Flux calidad EN ISO 14174 SA AB 2B. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
+          "importe": 377520.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AZFnka253heTylGzYmBF9Q%3D%3D"
+        },
+        {
+          "expediente": "0FR3A006",
+          "objeto": "Suministro de electrodo calidad  E9018G d3,2 mm y d4,0 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
+          "importe": 139743.44,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LgISz%2BaqLtTECtSnloz%2BZQ%3D%3D"
+        },
+        {
+          "expediente": "0FR3A003",
+          "objeto": "Suministro de hilo calidad ER309L d0,9 mm y d1,2 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
+          "importe": 58747.92,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Bf%2FHPCYwST0ZDGvgaZEVxQ%3D%3D"
+        },
+        {
+          "expediente": "0BT7A002",
+          "objeto": "Suministro electrodo varilla E308L Ø2,4 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
+          "importe": 22430.38,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=r%2FUWMyRPyD310HRJw8TEnQ%3D%3D"
+        },
+        {
+          "expediente": "0BT7A001",
+          "objeto": "Suministro electrodo calidad E308L Ø3,2 y 4,0 mm. Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
+          "importe": 195817.55,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=36tPCx6dWsswYTJJ03sHog%3D%3D"
+        },
+        {
+          "expediente": "0FR3A007",
+          "objeto": "Suministro de material de aporte (990 kg - 18.000 Ud de Electrodo E309L d4,0 mm) . Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
+          "importe": 54929.16,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FfhCJd9AIDAwYTJJ03sHog%3D%3D"
+        },
+        {
+          "expediente": "0FR3A009",
+          "objeto": "Suministro de banda tipo AWS A5.9 EQ309L y tipo AWS A5.9 EQ308L . Contrato derivado Acuerdo marco Suministro de material de aportación para soldadura. ref. AM_0GS2_2025",
+          "importe": 719284.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QXeSAEdE2%2BPkY6rls5tG9A%3D%3D"
         }
       ]
     },
@@ -2098,37 +2002,6 @@
       ]
     },
     {
-      "tipo": "negociado_reiterado",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 3,
-      "adjudicatario": "URO VEHICULOS ESPECIALES, S.A.",
-      "organo": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
-      "num_contratos": 3,
-      "importe_total": 4474429.0,
-      "descripcion": "URO VEHICULOS ESPECIALES, S.A. gana 3 contratos por negociado sin publicidad del Jefatura de Asuntos Económicos del Mando de Apoyo Logístico por 4,474,429€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
-      "contratos": [
-        {
-          "expediente": "2026/ETSAE0906/00003682E",
-          "objeto": "Adquisición repuestos familia URO - Lote 2",
-          "importe": 2502300.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ikFu8dL79aJrSd8H4b2soA%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0906/00004896E",
-          "objeto": "Adquisición de repuestos URO - Lote 2",
-          "importe": 1770000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ONzbrxHXrgDgL1BHd3qjQA%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0906/00004924E",
-          "objeto": "Adquisición de repuestos URO Lote 2",
-          "importe": 202129.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=J4%2FNxpEtCuXkY6rls5tG9A%3D%3D"
-        }
-      ]
-    },
-    {
       "tipo": "concentracion",
       "severidad": "alta",
       "emoji": "🔴",
@@ -2148,11 +2021,11 @@
       "adjudicatario": "INBONIS SA",
       "organo": "Dirección General de Inteligencia Económica y Comercial",
       "contratos_proveedor": 9,
-      "contratos_totales": 11,
-      "porcentaje_contratos": 81.8,
+      "contratos_totales": 10,
+      "porcentaje_contratos": 90.0,
       "importe_proveedor": 138847.5,
-      "porcentaje_importe": 89.5,
-      "descripcion": "INBONIS SA gana 9 de 11 contratos (82%) del Dirección General de Inteligencia Económica y Comercial, 138,848€ de 155,051€ (90%). ¿Proveedor único justificado o cautividad?"
+      "porcentaje_importe": 92.5,
+      "descripcion": "INBONIS SA gana 9 de 10 contratos (90%) del Dirección General de Inteligencia Económica y Comercial, 138,848€ de 150,152€ (92%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
@@ -2850,32 +2723,6 @@
           "objeto": "ORM2018AR007S 3º Contrato Basado de electrónica , lote 1.",
           "importe": 125000.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1igU50XfalnVGIpKDxgsAQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "SUMINISTROS SANITARIOS DE EXTREMADURA SL",
-      "organo": "Dirección General de Planificación Económica",
-      "num_contratos": 2,
-      "importe_total": 251559.0,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 251,559€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "CS/99/1126054322/26/PNSP",
-          "objeto": "Adquisición De 33 Equipos Índice Tobillo Brazo Para Los Centros De Atención Primaria Consultorios Locales Y Centros De Salud Del Servicio Extremeño De Salud, Mediante Contrato Basado En El Lote 9 Del Acuerdo Marco Cs/99/1125041366/25/AM",
-          "importe": 131769.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gie%2Fap8KbKHVGIpKDxgsAQ%3D%3D"
-        },
-        {
-          "expediente": "CS/99/1126054255/26/PNSP",
-          "objeto": "Adquisición de 30 equipos índice tobillo brazo para los centros de atención primaria consultorios locales y centros de salud del servicio extremeño de salud, mediante contrato basado en el lote 9 del acuerdo marco mediante 10 lotes, para el suministro, instalación y puesta en marcha de diverso equipamiento electromédico para el servicio extremeño de salud expte. CS/99/1125041366/25/AM",
-          "importe": 119790.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XqvzLsN4gjf5Rey58Yagpg%3D%3D"
         }
       ]
     },
