@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-08T17:23:29",
+    "generado": "2026-12-09T19:36:08",
     "version": "3.0",
-    "contratos_analizados": 206455,
-    "menores": 131809,
-    "licitaciones": 74646,
+    "contratos_analizados": 204211,
+    "menores": 130410,
+    "licitaciones": 73801,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,16 +15,16 @@
     ]
   },
   "stats": {
-    "total_flags": 129,
+    "total_flags": 127,
     "por_tipo": {
-      "fraccionamiento": 45,
+      "fraccionamiento": 43,
       "concentracion": 4,
       "patron_umbral": 10,
       "omnipresente": 6,
       "negociado_reiterado": 8,
       "umbral_europeo": 56
     },
-    "severidad_alta": 61,
+    "severidad_alta": 59,
     "severidad_media": 68
   },
   "flags": [
@@ -429,72 +429,6 @@
           "objeto": "Contrato menor de suministro de material repuesto MJP para embarcaciones del GNP",
           "importe": 13344.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tXec5C9I%2F2ozjChw4z%2FXvw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "MULTISERVICIOS NOVOGRAN S.L.",
-      "organo": "Jefatura de la Sección Económico Administrativa 24 de la Base Aérea de Morón",
-      "num_contratos": 3,
-      "importe_total": 111712.45,
-      "importe_medio": 37237.48,
-      "umbral_legal": 40000,
-      "descripcion": "3 contratos menores de obras entre 32,000€ y 40,000€ del mismo proveedor al mismo órgano. Total: 111,712€ (supera el umbral de 40,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/EA24/00002002E",
-          "objeto": "Obra adecuación segen, atestados, otan.",
-          "importe": 38942.03,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cMWvzOX19FLjHF5qKI4aaw%3D%3D"
-        },
-        {
-          "expediente": "2026/EA24/00002109E",
-          "objeto": "2216/GRUAPO/INFRA Adquisición e instalación de elementos de protección solar",
-          "importe": 38500.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZjyclT618wprhBlEHQFSKA%3D%3D"
-        },
-        {
-          "expediente": "2026/EA24/00003161E",
-          "objeto": "2216/GRUAPO/INFRA Conservación del Edificio nº17 Escuadrilla de Telecomunicaciones",
-          "importe": 34270.42,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xgxp%2FTSOK1EwYTJJ03sHog%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "Molina Bus S.L.",
-      "organo": "Delegación Provincial de la Consejería de Educación, Cultura y Deportes en Ciudad Real",
-      "num_contratos": 3,
-      "importe_total": 43784.0,
-      "importe_medio": 14594.67,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 43,784€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/039268",
-          "objeto": "CR- Contrato menor tte escolar ruta 13004778-C (taxi) 2026/27",
-          "importe": 14000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=n20%2FAMYECOh%2FR5QFTlaM4A%3D%3D"
-        },
-        {
-          "expediente": "2026/039320",
-          "objeto": "CR-Contrato menor ruta tte escolar 1301224-C (bus)",
-          "importe": 14892.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4bGjEZOkOgxSYrkJkLlFdw%3D%3D"
-        },
-        {
-          "expediente": "2026/039467",
-          "objeto": "CR-Contrato menor ruta tte escolar 13001224-S (bus)",
-          "importe": 14892.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O8dldsGsMPYZDGvgaZEVxQ%3D%3D"
         }
       ]
     },
@@ -2020,12 +1954,12 @@
       "emoji": "🔴",
       "adjudicatario": "INBONIS SA",
       "organo": "Dirección General de Inteligencia Económica y Comercial",
-      "contratos_proveedor": 9,
-      "contratos_totales": 10,
-      "porcentaje_contratos": 90.0,
-      "importe_proveedor": 138847.5,
-      "porcentaje_importe": 92.5,
-      "descripcion": "INBONIS SA gana 9 de 10 contratos (90%) del Dirección General de Inteligencia Económica y Comercial, 138,848€ de 150,152€ (92%). ¿Proveedor único justificado o cautividad?"
+      "contratos_proveedor": 7,
+      "contratos_totales": 8,
+      "porcentaje_contratos": 87.5,
+      "importe_proveedor": 107992.5,
+      "porcentaje_importe": 90.5,
+      "descripcion": "INBONIS SA gana 7 de 8 contratos (88%) del Dirección General de Inteligencia Económica y Comercial, 107,992€ de 119,298€ (91%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
