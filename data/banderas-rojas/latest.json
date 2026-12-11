@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-10T21:54:35",
+    "generado": "2026-12-11T22:53:57",
     "version": "3.0",
-    "contratos_analizados": 206399,
-    "menores": 131105,
-    "licitaciones": 75294,
+    "contratos_analizados": 208993,
+    "menores": 132557,
+    "licitaciones": 76436,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 138,
+    "total_flags": 144,
     "por_tipo": {
-      "fraccionamiento": 48,
+      "fraccionamiento": 50,
       "concentracion": 4,
-      "patron_umbral": 9,
-      "omnipresente": 6,
+      "patron_umbral": 10,
+      "omnipresente": 8,
       "negociado_reiterado": 12,
-      "umbral_europeo": 59
+      "umbral_europeo": 60
     },
-    "severidad_alta": 69,
-    "severidad_media": 69
+    "severidad_alta": 73,
+    "severidad_media": 71
   },
   "flags": [
     {
@@ -209,13 +209,58 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 12,
+      "adjudicatario": "Onretrieval Group SL",
+      "organo": "Jefatura de Enseñanza. Dirección General Guardia Civil",
+      "num_contratos": 5,
+      "importe_total": 74791.78,
+      "importe_medio": 14958.36,
+      "umbral_legal": 15000,
+      "descripcion": "5 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 74,792€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "J/0189/M/25/1",
+          "objeto": "Curso de formación herramienta GK200",
+          "importe": 14994.32,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uTVwa%2FxcQ%2B1%2FP7lJ7Fu0SA%3D%3D"
+        },
+        {
+          "expediente": "J/0188/M/25/1",
+          "objeto": "Curso de formación avanzada mobile forensics AX300",
+          "importe": 14990.69,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=G%2B86NfOuGOcXhk1FZxEyvw%3D%3D"
+        },
+        {
+          "expediente": "J/0024/M/26/1",
+          "objeto": "Curso de estudio de artefactos y análisis de datos con Axiom.",
+          "importe": 14982.22,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0iHKjkjy9yNLAIVZdUs8KA%3D%3D"
+        },
+        {
+          "expediente": "J/0130/M/26/1",
+          "objeto": "Curso básico operador táctico Graykey.",
+          "importe": 14875.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TZ7hTNNRhEYmMOlAXxDEjw%3D%3D"
+        },
+        {
+          "expediente": "J/0176/M/26/1",
+          "objeto": "Curso Amped Authenticate.",
+          "importe": 14949.55,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6HhHYSmzu6UeIBJRHQiPkQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 12,
       "adjudicatario": "CONSTRUCCIONES RENUEVA 2021 SLU",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Este",
-      "num_contratos": 5,
-      "importe_total": 68840.45,
-      "importe_medio": 13768.09,
+      "num_contratos": 7,
+      "importe_total": 96341.46,
+      "importe_medio": 13763.07,
       "umbral_legal": 15000,
-      "descripcion": "5 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 68,840€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "descripcion": "7 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 96,341€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
       "contratos": [
         {
           "expediente": "2026/ETSAE0327/00008988E",
@@ -246,6 +291,18 @@
           "objeto": "Servicio de Restauración de techos y acabados interiores dentro del Edificio de Capitanía zona de cocina y almacenes en Barcelona.",
           "importe": 14994.32,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=COlWrj4f3FadkQsA7ROvsg%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0327/00009400E",
+          "objeto": "Suministro de mobiliario de despacho para las oficinas del jefe bimt i/63, jefes de cía del bimt i/63 y jefe apoins de la Usac el Bruch,  en Barcelona.",
+          "importe": 14000.99,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VM8gtE%2FPS8gQyBAnWzHfCg%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0327/00009153E",
+          "objeto": "Suministro de ventiladores y sistemas de climatización portátiles en el Acuartelamiento El Bruch, en Barcelona.",
+          "importe": 13500.02,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RvsWUL0M1mImMOlAXxDEjw%3D%3D"
         }
       ]
     },
@@ -369,45 +426,6 @@
           "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al\r\nCampus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y\r\nvuelta.",
           "importe": 13811.6,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8Zmi1rCGr%2BEwYTJJ03sHog%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 9,
-      "adjudicatario": "Onretrieval Group SL",
-      "organo": "Jefatura de Enseñanza. Dirección General Guardia Civil",
-      "num_contratos": 4,
-      "importe_total": 59842.23,
-      "importe_medio": 14960.56,
-      "umbral_legal": 15000,
-      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 59,842€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "J/0189/M/25/1",
-          "objeto": "Curso de formación herramienta GK200",
-          "importe": 14994.32,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=uTVwa%2FxcQ%2B1%2FP7lJ7Fu0SA%3D%3D"
-        },
-        {
-          "expediente": "J/0188/M/25/1",
-          "objeto": "Curso de formación avanzada mobile forensics AX300",
-          "importe": 14990.69,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=G%2B86NfOuGOcXhk1FZxEyvw%3D%3D"
-        },
-        {
-          "expediente": "J/0024/M/26/1",
-          "objeto": "Curso de estudio de artefactos y análisis de datos con Axiom.",
-          "importe": 14982.22,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0iHKjkjy9yNLAIVZdUs8KA%3D%3D"
-        },
-        {
-          "expediente": "J/0130/M/26/1",
-          "objeto": "Curso básico operador táctico Graykey.",
-          "importe": 14875.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TZ7hTNNRhEYmMOlAXxDEjw%3D%3D"
         }
       ]
     },
@@ -1280,6 +1298,39 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
+      "adjudicatario": "COMERCIAL ULSA, S.A.",
+      "organo": "Vicepresidencia Segunda de la Junta de Castilla y León",
+      "num_contratos": 3,
+      "importe_total": 42629.75,
+      "importe_medio": 14209.92,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,630€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "B2026/017856",
+          "objeto": "Suministro de camas para albergues de emergencia.",
+          "importe": 13439.71,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vtCuxkUUUWmIzo3LHNPGcQ%3D%3D"
+        },
+        {
+          "expediente": "B2026/017878",
+          "objeto": "Suministro de juegos de vestuario para los voluntarios de protección civil",
+          "importe": 14689.4,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ek%2Fhzf8x%2F6AwYTJJ03sHog%3D%3D"
+        },
+        {
+          "expediente": "B2026/017867",
+          "objeto": "Suministro de sacos de dormir para albergues de emergencia.",
+          "importe": 14500.64,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=bvA4YT0H8zbgL1BHd3qjQA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
       "adjudicatario": "EDICIONES CATÓLICOS Y VIDA PÚBLICA S.L.U",
       "organo": "Consejería de la Presidencia de la Junta de Castilla y León",
       "num_contratos": 3,
@@ -1577,6 +1628,39 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
+      "adjudicatario": "Juan Carlos Ruiz García",
+      "organo": "Alcaldía del Ayuntamiento de Antigua",
+      "num_contratos": 3,
+      "importe_total": 43631.75,
+      "importe_medio": 14543.92,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 43,632€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "6437/2026",
+          "objeto": "Suministro de maquinaria para gimnasio municipal de Antigua",
+          "importe": 14945.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JDDFHugcH0x9Zh%2FyRJgM8w%3D%3D"
+        },
+        {
+          "expediente": "6777/2026",
+          "objeto": "Equipamiento deportivo para actividades deportivas municipales",
+          "importe": 13896.75,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1akXSX4wLZw3vLk2DU2Ddg%3D%3D"
+        },
+        {
+          "expediente": "6892/2026",
+          "objeto": "Suministro de material deportivo para canchas al aire libre municipales",
+          "importe": 14790.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JHyR5OfqffjE6P%2FuLemXRw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
       "adjudicatario": "Edisset Obres i Serveis",
       "organo": "Comandancia Guardia Civil de Girona",
       "num_contratos": 3,
@@ -1777,6 +1861,44 @@
           "objeto": "Contrato De Suministro De Energía Eléctrica Mediante Contrato Basado Am 23/2024 Para El Consejo Económico Y Social Ces; Id Agregación 8631; Periodo Del 15/02/2027 Al 14/02/2028 (Ministerio De Trabajo Y Economía Social-Consejo Economico Y Social)",
           "importe": 123673.28,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rC0cmExr4P7L1rX3q%2FMAPA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "LINET IBERIA S.L.",
+      "organo": "Dirección General de Planificación Económica",
+      "num_contratos": 4,
+      "importe_total": 497189.0,
+      "umbral_legal": 140000,
+      "descripcion": "4 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 497,189€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "CS/99/1126080359/25/PNSP",
+          "objeto": "Adquisición de 38 Camas de Hospitalización con Lateralización con destino a los centros de atención especializada del servicio extremeño de salud, mediante contrato basado en el lote 2 Cama Hospitalización con Lateralización del acuerdo marco CS/99/1125045768/25/AM de suministro, instalación y puesta en marcha de diverso mobiliario clínico para el SES.",
+          "importe": 128744.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9Vj40QlKEwaF6cS8TCh%2FA%3D%3D"
+        },
+        {
+          "expediente": "CS/99/1126080358/26/PNSP",
+          "objeto": "Adquisición de 60 Camas de Hospitalización con destino a los centros de atención especializada del servicio extremeño de salud, mediante contrato basado en el lote 1 Cama Hospitalización del acuerdo marco CS/99/1125045768/25/AM de suministro, instalación y puesta en marcha de diverso mobiliario clínico para el SES.",
+          "importe": 126324.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=o4Xol5tAM0fi0Kd8%2Brcp6w%3D%3D"
+        },
+        {
+          "expediente": "CS/99/1126080357/26/PNSP",
+          "objeto": "Adquisición de 60 Camas de Hospitalización con destino a los centros de atención especializada del servicio extremeño de salud, mediante contrato basado en el lote 1 Cama Hospitalización del acuerdo marco CS/99/1125045768/25/AM de suministro, instalación y puesta en marcha de diverso mobiliario clínico para el SES.",
+          "importe": 126324.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2UcEkRDd3f%2BFQ%2FlhRK79lA%3D%3D"
+        },
+        {
+          "expediente": "CS/99/1126080354/26/PNSP",
+          "objeto": "Adquisición de 55 Camas de Hospitalización con destino a los centros de atención especializada del servicio extremeño de salud, mediante contrato basado en el lote 1 Cama Hospitalización del acuerdo marco CS/99/1125045768/25/AM de suministro, instalación y puesta en marcha de diverso mobiliario clínico para el SES.",
+          "importe": 115797.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YUtjddBCXGDmnwcj%2BxbdTg%3D%3D"
         }
       ]
     },
@@ -2326,11 +2448,11 @@
       "adjudicatario": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA -",
       "organo": "Dirección del Centro Penitenciario de Málaga",
       "contratos_proveedor": 139,
-      "contratos_totales": 149,
-      "porcentaje_contratos": 93.3,
+      "contratos_totales": 151,
+      "porcentaje_contratos": 92.1,
       "importe_proveedor": 454447.86,
-      "porcentaje_importe": 67.1,
-      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 139 de 149 contratos (93%) del Dirección del Centro Penitenciario de Málaga, 454,448€ de 677,372€ (67%). ¿Proveedor único justificado o cautividad?"
+      "porcentaje_importe": 63.8,
+      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 139 de 151 contratos (92%) del Dirección del Centro Penitenciario de Málaga, 454,448€ de 712,688€ (64%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "omnipresente",
@@ -2382,6 +2504,23 @@
         "Jefatura de Intendencia de Asuntos Económicos Centro"
       ],
       "descripcion": "Araquest SL en 5 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 65,479€. Presencia sistemática justo bajo el umbral."
+    },
+    {
+      "tipo": "omnipresente",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "adjudicatario": "SOC.ESP.DE MEDICINA GRAL.",
+      "num_organos": 5,
+      "num_contratos": 5,
+      "importe_total": 74600.0,
+      "organos": [
+        "Gerencia de Asistencia Sanitaria de Zamora",
+        "Gerencia de Atención Primaria de Burgos",
+        "Gerencia de Asistencia Sanitaria del Bierzo",
+        "Gerencia de Atención Primaria Valladolid Oeste",
+        "Gerencia de Atención Primaria de Salamanca"
+      ],
+      "descripcion": "SOC.ESP.DE MEDICINA GRAL. en 5 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 74,600€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "fraccionamiento",
@@ -3913,6 +4052,17 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
+      "organo": "Dirección del Centro Penitenciario Las Palmas II",
+      "contratos_en_franja": 8,
+      "contratos_totales": 16,
+      "porcentaje": 50.0,
+      "proveedores_distintos": 7,
+      "descripcion": "Dirección del Centro Penitenciario Las Palmas II: 8 de 16 menores (50%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
       "contratos_en_franja": 6,
       "contratos_totales": 13,
@@ -3930,17 +4080,6 @@
       "porcentaje": 41.7,
       "proveedores_distintos": 5,
       "descripcion": "Alcaldía del Ayuntamiento de Carlet: 5 de 12 menores (42%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
-      "organo": "Junta de Gobierno del Ayuntamiento de Teulada",
-      "contratos_en_franja": 6,
-      "contratos_totales": 15,
-      "porcentaje": 40.0,
-      "proveedores_distintos": 6,
-      "descripcion": "Junta de Gobierno del Ayuntamiento de Teulada: 6 de 15 menores (40%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3985,6 +4124,17 @@
       "porcentaje": 53.8,
       "proveedores_distintos": 7,
       "descripcion": "Miembros Corporativos con Delegaciones Especiales del Cabildo Insular de la Palma: 7 de 13 menores (54%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Viceconsejería de Justicia",
+      "contratos_en_franja": 6,
+      "contratos_totales": 15,
+      "porcentaje": 40.0,
+      "proveedores_distintos": 6,
+      "descripcion": "Viceconsejería de Justicia: 6 de 15 menores (40%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -4053,6 +4203,21 @@
         "Jefatura de Asuntos Económicos del Mando de Personal"
       ],
       "descripcion": "FERRETERIA FERAYU S.L. en 3 órganos distintos, todos en franja 12,000-15,000€. 7 contratos por 95,972€. Presencia sistemática justo bajo el umbral."
+    },
+    {
+      "tipo": "omnipresente",
+      "severidad": "media",
+      "emoji": "🟡",
+      "adjudicatario": "AGENCIA EUROPA PRESS, S.A.",
+      "num_organos": 3,
+      "num_contratos": 5,
+      "importe_total": 61583.27,
+      "organos": [
+        "Consejería de la Presidencia de la Junta de Castilla y León",
+        "Presidencia de la Diputación Provincial de Cáceres",
+        "Instituto Tecnológico Agrario de Castilla y León"
+      ],
+      "descripcion": "AGENCIA EUROPA PRESS, S.A. en 3 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 61,583€. Presencia sistemática justo bajo el umbral."
     }
   ]
 }
