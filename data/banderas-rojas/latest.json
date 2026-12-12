@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-11T22:53:57",
+    "generado": "2026-12-12T21:15:20",
     "version": "3.0",
-    "contratos_analizados": 208993,
-    "menores": 132557,
-    "licitaciones": 76436,
+    "contratos_analizados": 210244,
+    "menores": 133793,
+    "licitaciones": 76451,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -256,11 +256,11 @@
       "score": 12,
       "adjudicatario": "CONSTRUCCIONES RENUEVA 2021 SLU",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Este",
-      "num_contratos": 7,
-      "importe_total": 96341.46,
-      "importe_medio": 13763.07,
+      "num_contratos": 9,
+      "importe_total": 125323.62,
+      "importe_medio": 13924.85,
       "umbral_legal": 15000,
-      "descripcion": "7 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 96,341€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "descripcion": "9 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 125,324€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
       "contratos": [
         {
           "expediente": "2026/ETSAE0327/00008988E",
@@ -303,6 +303,18 @@
           "objeto": "Suministro de ventiladores y sistemas de climatización portátiles en el Acuartelamiento El Bruch, en Barcelona.",
           "importe": 13500.02,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RvsWUL0M1mImMOlAXxDEjw%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0327/00010327E",
+          "objeto": "Reposición de material de uso fungible para servicios de cocina y comedor en Capitanía General de Barcelona.",
+          "importe": 14834.6,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BAYAa24rhA2KeVWTb9Scog%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0327/00008967E",
+          "objeto": "Reparaciones de equipos cocina en el Acuartelamiento de La Merced. Barcelona.",
+          "importe": 14147.56,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FfnYD2eH3Vq8ebB%2FXTwy0A%3D%3D"
         }
       ]
     },
@@ -4130,11 +4142,11 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Viceconsejería de Justicia",
-      "contratos_en_franja": 6,
-      "contratos_totales": 15,
-      "porcentaje": 40.0,
-      "proveedores_distintos": 6,
-      "descripcion": "Viceconsejería de Justicia: 6 de 15 menores (40%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
+      "contratos_en_franja": 7,
+      "contratos_totales": 16,
+      "porcentaje": 43.8,
+      "proveedores_distintos": 7,
+      "descripcion": "Viceconsejería de Justicia: 7 de 16 menores (44%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
