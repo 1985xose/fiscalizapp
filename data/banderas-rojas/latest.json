@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-12T21:15:20",
+    "generado": "2026-12-13T20:44:37",
     "version": "3.0",
-    "contratos_analizados": 210244,
-    "menores": 133793,
-    "licitaciones": 76451,
+    "contratos_analizados": 208225,
+    "menores": 132518,
+    "licitaciones": 75707,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 144,
+    "total_flags": 141,
     "por_tipo": {
-      "fraccionamiento": 50,
-      "concentracion": 4,
+      "fraccionamiento": 49,
+      "concentracion": 6,
       "patron_umbral": 10,
       "omnipresente": 8,
-      "negociado_reiterado": 12,
-      "umbral_europeo": 60
+      "negociado_reiterado": 11,
+      "umbral_europeo": 57
     },
-    "severidad_alta": 73,
-    "severidad_media": 71
+    "severidad_alta": 74,
+    "severidad_media": 67
   },
   "flags": [
     {
@@ -323,6 +323,45 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
+      "adjudicatario": "GOROHOGAR MUEBLES, S.L.",
+      "organo": "Jefatura de la Sección Económico Administrativa 14 - Cuartel General del Mando Aéreo de Canarias",
+      "num_contratos": 4,
+      "importe_total": 56370.17,
+      "importe_medio": 14092.54,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 56,370€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/EA14/00003153E",
+          "objeto": "Adquisición e instalación sistema de ventilación b.a. gando",
+          "importe": 13484.76,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DLf6e9DaPot6nTs9LZ9RhQ%3D%3D"
+        },
+        {
+          "expediente": "2026/EA14/00003683E",
+          "objeto": "Adquisisición de mesas con 4 sillas de pvp para exteriores de pabellones ba de gando",
+          "importe": 14840.29,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QKAQmVzIn5wtm4eBPtV6eQ%3D%3D"
+        },
+        {
+          "expediente": "2026/EA14/00003524E",
+          "objeto": "Adquisición de mesas de oficina con buck b.a. gando",
+          "importe": 14899.2,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0G%2BTZt0n7%2BuExvMJXBMHHQ%3D%3D"
+        },
+        {
+          "expediente": "2026/EA14/00003613E",
+          "objeto": "Adquisición armarios de madera para oficinas b.a. gando",
+          "importe": 13145.92,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w1EWdf0NY8MUqXM96WStVA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
       "adjudicatario": "FERRETERIA FERAYU S.L.",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
       "num_contratos": 5,
@@ -360,45 +399,6 @@
           "objeto": "Suministro e instalación de mobiliario de oficina para la Base Militar El Goloso II_26",
           "importe": 14342.23,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qVS9D8LK6YU%2FbjW6njtWLw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 9,
-      "adjudicatario": "GOROHOGAR MUEBLES, S.L.",
-      "organo": "Jefatura de la Sección Económico Administrativa 14 - Cuartel General del Mando Aéreo de Canarias",
-      "num_contratos": 4,
-      "importe_total": 56370.17,
-      "importe_medio": 14092.54,
-      "umbral_legal": 15000,
-      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 56,370€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/EA14/00003153E",
-          "objeto": "Adquisición e instalación sistema de ventilación b.a. gando",
-          "importe": 13484.76,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DLf6e9DaPot6nTs9LZ9RhQ%3D%3D"
-        },
-        {
-          "expediente": "2026/EA14/00003683E",
-          "objeto": "Adquisisición de mesas con 4 sillas de pvp para exteriores de pabellones ba de gando",
-          "importe": 14840.29,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QKAQmVzIn5wtm4eBPtV6eQ%3D%3D"
-        },
-        {
-          "expediente": "2026/EA14/00003524E",
-          "objeto": "Adquisición de mesas de oficina con buck b.a. gando",
-          "importe": 14899.2,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0G%2BTZt0n7%2BuExvMJXBMHHQ%3D%3D"
-        },
-        {
-          "expediente": "2026/EA14/00003613E",
-          "objeto": "Adquisición armarios de madera para oficinas b.a. gando",
-          "importe": 13145.92,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w1EWdf0NY8MUqXM96WStVA%3D%3D"
         }
       ]
     },
@@ -2006,38 +2006,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 6,
-      "adjudicatario": "Compusof, S.A.",
-      "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
-      "num_contratos": 3,
-      "importe_total": 367704.48,
-      "umbral_legal": 140000,
-      "descripcion": "3 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 367,704€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "CBA3326/2026",
-          "objeto": "Sinfo.- Suministro De Estaciones De Trabajo Portátiles Para La Fuerza De Infantería De Marina De La Armada Que Participan En Omp (Ministerio De Defensa-Dirección De Gestión Económica De La Jal)",
-          "importe": 116354.81,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OrgoIl2hXmvL1rX3q%2FMAPA%3D%3D"
-        },
-        {
-          "expediente": "CEA3835/2026",
-          "objeto": "Suministro De Un Servidor De Virtualización Para La Infraestructura Del Ministerio De Cultura (Ministerio De Cultura-División De Tecnologías De La Información)",
-          "importe": 117370.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=71Scm6RdWx1%2BF6L2uCfUWg%3D%3D"
-        },
-        {
-          "expediente": "CBA4851/2026",
-          "objeto": "Suministro De Equipos De Sobremesa Avanzados Para Laboratorios De Ciberdefensa En Las Escuelas De La Armada. (Ministerio De Defensa-Dirección De Gestión Económica De La Jal)",
-          "importe": 133979.67,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iU9NE06Vu2%2BsNfRW6APEDw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 6,
       "adjudicatario": "TRACTOMAQUINARIA MORENO, S.L.",
       "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
       "num_contratos": 3,
@@ -2467,6 +2435,32 @@
       "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 139 de 151 contratos (92%) del Dirección del Centro Penitenciario de Málaga, 454,448€ de 712,688€ (64%). ¿Proveedor único justificado o cautividad?"
     },
     {
+      "tipo": "concentracion",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "adjudicatario": "ESDAL SL",
+      "organo": "Alcaldía del Ayuntamiento de Tollos",
+      "contratos_proveedor": 7,
+      "contratos_totales": 7,
+      "porcentaje_contratos": 100.0,
+      "importe_proveedor": 37499.98,
+      "porcentaje_importe": 100.0,
+      "descripcion": "ESDAL SL gana 7 de 7 contratos (100%) del Alcaldía del Ayuntamiento de Tollos, 37,500€ de 37,500€ (100%). ¿Proveedor único justificado o cautividad?"
+    },
+    {
+      "tipo": "concentracion",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "adjudicatario": "EXCAVACIONES JOSE VARELA IGLESIAS S.L.",
+      "organo": "Alcaldía del Ayuntamiento de Rois",
+      "contratos_proveedor": 5,
+      "contratos_totales": 6,
+      "porcentaje_contratos": 83.3,
+      "importe_proveedor": 426071.25,
+      "porcentaje_importe": 100.0,
+      "descripcion": "EXCAVACIONES JOSE VARELA IGLESIAS S.L. gana 5 de 6 contratos (83%) del Alcaldía del Ayuntamiento de Rois, 426,071€ de 426,071€ (100%). ¿Proveedor único justificado o cautividad?"
+    },
+    {
       "tipo": "omnipresente",
       "severidad": "alta",
       "emoji": "🔴",
@@ -2578,39 +2572,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 5,
-      "adjudicatario": "ELECTRICIDAD JAV SA",
-      "organo": "Jefatura de la Sección Económico-Administrativa 26 - Base Aérea de Zaragoza (Agrupación BASE)",
-      "num_contratos": 3,
-      "importe_total": 41417.61,
-      "importe_medio": 13805.87,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,418€ (supera el umbral de 15,000€ que obligaría a licitar).",
-      "contratos": [
-        {
-          "expediente": "2026/EA26/00002111E",
-          "objeto": "Obra de revisión, acondicionamiento y reparación de canalizaciones de telecomunicaciones",
-          "importe": 14072.43,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JdMRiKwD408Xhk1FZxEyvw%3D%3D"
-        },
-        {
-          "expediente": "2026/EA26/00002202E",
-          "objeto": "Sustitución de seccionador electríco",
-          "importe": 12445.31,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CzLk3oqCL8NVkTabT%2FRM8A%3D%3D"
-        },
-        {
-          "expediente": "2026/EA26/00002604E",
-          "objeto": "Sustitución de componentes eléctricos averiados de Media Tensión",
-          "importe": 14899.87,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aLw7SDLGSBprhBlEHQFSKA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 5,
       "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
       "organo": "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
       "num_contratos": 3,
@@ -2702,43 +2663,6 @@
           "objeto": "JEMAN.-CZM.-CM.- Reparaciones de comunicaciones y sensores en cazaminas Segura y Tambre. 2026ORM00036",
           "importe": 12150.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qi8hA4R%2FNkiopEMYCmrbmw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "negociado_reiterado",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "ITE -  INTEGRACION TECNOLOGICA EMPRESARIAL S.L.U. UNIPERSONAL",
-      "organo": "Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2",
-      "num_contratos": 4,
-      "importe_total": 217809.31,
-      "descripcion": "ITE -  INTEGRACION TECNOLOGICA EMPRESARIAL S.L.U. UNIPERSONAL gana 4 contratos por negociado sin publicidad del Sección de Asuntos Económicos del Parque y Centro de Mantenimiento de Sistemas Acorazados 2 por 217,809€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
-      "contratos": [
-        {
-          "expediente": "2025/ETSAE0441/00000430E",
-          "objeto": "T.A. Adquisición de repuestos familia Centauro - LOTE2",
-          "importe": 44121.58,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5JrhtPjFnSo36J9Lctlsuw%3D%3D"
-        },
-        {
-          "expediente": "2025/ETSAE0441/00000429E",
-          "objeto": "T.A. Adquisición de repuestos familia Centauro - LOTE1",
-          "importe": 49887.73,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xno9q%2Be3wTlVkTabT%2FRM8A%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0441/00000363E",
-          "objeto": "Mantenimiento del carro de recuperación M-47 ER3, carro de zapadores M-60 y vehículos lanzapuentes sobre barcaza M-60/M47",
-          "importe": 33000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yZxEtVsRxMI2wEhQbcAqug%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0441/00000396E",
-          "objeto": "T.A. Mantenimiento del carro de recuperación M-47 ER3, carro de zapadores M-60 y vehículos lanzapuentes sobre barcaza M-60/M47",
-          "importe": 90800.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PsI0tJvhAEnL1rX3q%2FMAPA%3D%3D"
         }
       ]
     },
@@ -2843,32 +2767,6 @@
           "objeto": "Servicio de transporte de agua mediante camión cisterna",
           "importe": 139392.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HueViJSHvGeOUi78BmzhOQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "EBONE SERVICIOS EDUCACIÓN DEPORTE S.L.",
-      "organo": "Presidencia de la Diputación Provincial de Ciudad Real",
-      "num_contratos": 2,
-      "importe_total": 235866.51,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 235,867€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "DPCR2026/40212",
-          "objeto": "Servicio  para la organización, y ejecución del programa Ruta Provincial de los Valores Quijotescos, dentro de Legado Quijote 2026",
-          "importe": 119670.21,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=E6%2BXwdlMc4a8ebB%2FXTwy0A%3D%3D"
-        },
-        {
-          "expediente": "DPCR2026/55359",
-          "objeto": "contratación del servicio para la organización, y ejecución de la actividad  LAS TARDES DEL QUIJOTE; enmarcado dentro  del  proyecto Legado Quijote 2026.",
-          "importe": 116196.3,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Y4Ct488Vf1G5HQrHoP3G5A%3D%3D"
         }
       ]
     },
@@ -3155,58 +3053,6 @@
           "objeto": "Contrato suministro juego múltiple, para la remodelación de la zona de juegos del Parque del Pontet",
           "importe": 116986.04,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hovetguASaeOUi78BmzhOQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "Redes System Consulting & Solutions, S.L.",
-      "organo": "Empresa Provincial de Informática, S.A.",
-      "num_contratos": 2,
-      "importe_total": 229105.66,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 229,106€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "31/20",
-          "objeto": "Adquisición de servidores departamentales para crecimiento vegetativo y sustitución de la infraestructura VmWare/Citrix",
-          "importe": 115905.55,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oZYNXdc%2BGOt7h85%2Fpmmsfw%3D%3D"
-        },
-        {
-          "expediente": "10/23",
-          "objeto": "Contratación de la renovación y configuración del hardware del entorno de virtualización basado en VMware en el marco del Plan de Recuperación, Transformación y Resiliencia - Financiado por la Unión Europea – NextGenerationEU",
-          "importe": 113200.11,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RUBeZ%2F8%2BRHFxseVhcqrkhw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "SANCHEZ SUR SL",
-      "organo": "Intendente de San Fernando",
-      "num_contratos": 2,
-      "importe_total": 250000.0,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 250,000€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "2025/AR43U/00000445*",
-          "objeto": "Acuerdo Marco: Servicio de mantenimiento y reparación de sistemas electrónicos y comunicaciones, equipos de ayuda a la navegación y vigilancia de buques.",
-          "importe": 125000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FOQkBLppTSDL1rX3q%2FMAPA%3D%3D"
-        },
-        {
-          "expediente": "2026/AR43U/00002733E",
-          "objeto": "ORM2018AR007S 3º Contrato Basado de electrónica , lote 1.",
-          "importe": 125000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1igU50XfalnVGIpKDxgsAQ%3D%3D"
         }
       ]
     },
@@ -3519,6 +3365,32 @@
           "objeto": "Contratación de las obras de cimentación e instalaciones enterradas de la promoción de 6 viviendas unifamiliares adosadas industrializadas para venta, acogidas al régimen de protección oficial, situadas en CALLE HUELGAS 1, 47164 SAN MIGUEL DEL ARROYO. VALLADOLID, en finca con ref. catastral 8590102UL7889S0001AD",
           "importe": 130762.5,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ygMO9qLfSseIzo3LHNPGcQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 4,
+      "adjudicatario": "Compusof, S.A.",
+      "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
+      "num_contratos": 2,
+      "importe_total": 251349.67,
+      "umbral_legal": 140000,
+      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 251,350€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "CEA3835/2026",
+          "objeto": "Suministro De Un Servidor De Virtualización Para La Infraestructura Del Ministerio De Cultura (Ministerio De Cultura-División De Tecnologías De La Información)",
+          "importe": 117370.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=71Scm6RdWx1%2BF6L2uCfUWg%3D%3D"
+        },
+        {
+          "expediente": "CBA4851/2026",
+          "objeto": "Suministro De Equipos De Sobremesa Avanzados Para Laboratorios De Ciberdefensa En Las Escuelas De La Armada. (Ministerio De Defensa-Dirección De Gestión Económica De La Jal)",
+          "importe": 133979.67,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iU9NE06Vu2%2BsNfRW6APEDw%3D%3D"
         }
       ]
     },

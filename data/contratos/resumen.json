@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generado": "2026-12-12T21:11:44",
-    "total_menores": 133793,
-    "total_licitaciones": 76451,
-    "rango": "2026-09-13 a 2026-12-12",
+    "generado": "2026-12-13T20:32:33",
+    "total_menores": 132518,
+    "total_licitaciones": 75707,
+    "rango": "2026-09-14 a 2026-12-12",
     "fuentes": {
-      "menores": "ok",
-      "licitaciones": "ok"
+      "menores": "sin datos nuevos, se conserva el histórico",
+      "licitaciones": "sin datos nuevos, se conserva el histórico"
     },
     "version_ingestor": 4
   },
