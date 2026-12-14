@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-13T20:44:37",
+    "generado": "2026-12-14T23:48:51",
     "version": "3.0",
-    "contratos_analizados": 208225,
-    "menores": 132518,
-    "licitaciones": 75707,
+    "contratos_analizados": 208042,
+    "menores": 132093,
+    "licitaciones": 75949,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 141,
+    "total_flags": 143,
     "por_tipo": {
-      "fraccionamiento": 49,
+      "fraccionamiento": 50,
       "concentracion": 6,
       "patron_umbral": 10,
       "omnipresente": 8,
-      "negociado_reiterado": 11,
+      "negociado_reiterado": 12,
       "umbral_europeo": 57
     },
-    "severidad_alta": 74,
-    "severidad_media": 67
+    "severidad_alta": 78,
+    "severidad_media": 65
   },
   "flags": [
     {
@@ -485,39 +485,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "SUMINISTROS SANTO DOMINGO SL",
-      "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
-      "num_contratos": 3,
-      "importe_total": 41536.74,
-      "importe_medio": 13845.58,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,537€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/ETSAE0226/00008745E",
-          "objeto": "CM Suministro de diverso mobiliario y electrodomésticos para un pabellón de cargo 092019, USBA Menacho (Badajoz)",
-          "importe": 13357.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ctt7SzIYYgyGCFcHcNGIlQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0226/00008865E",
-          "objeto": "CM Suministro de equipamiento para la USBA Menacho (Badajoz)",
-          "importe": 14079.75,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EheJmdwiqOQeC9GJQOEBkQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0226/00011671E",
-          "objeto": "CM Suministro de maquinaria y herramientas para mantenimiento de la Base de Cerro Muriano (Córdoba)",
-          "importe": 14099.99,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vd62JATjt0aqb7rCcv76BA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "Jamiaati, S.L.",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
       "num_contratos": 3,
@@ -708,6 +675,39 @@
           "objeto": "200 ud. instalación de 200 árboles de Navidad pequeños suministrados por el Ayto., 200 ud. suministro e instalación de guirnaldas para 200 árboles pequeños, y 1 ud. suministro material de iluminación para portal de Belén del Ayto",
           "importe": 12997.13,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XJUSy9cs4YSAAM7L03kM8A%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "SUMINISTROS SANTO DOMINGO SL",
+      "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
+      "num_contratos": 3,
+      "importe_total": 41536.74,
+      "importe_medio": 13845.58,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,537€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/ETSAE0226/00008745E",
+          "objeto": "CM Suministro de diverso mobiliario y electrodomésticos para un pabellón de cargo 092019, USBA Menacho (Badajoz)",
+          "importe": 13357.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ctt7SzIYYgyGCFcHcNGIlQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0226/00008865E",
+          "objeto": "CM Suministro de equipamiento para la USBA Menacho (Badajoz)",
+          "importe": 14079.75,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EheJmdwiqOQeC9GJQOEBkQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0226/00011671E",
+          "objeto": "CM Suministro de maquinaria y herramientas para mantenimiento de la Base de Cerro Muriano (Córdoba)",
+          "importe": 14099.99,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vd62JATjt0aqb7rCcv76BA%3D%3D"
         }
       ]
     },
@@ -1702,6 +1702,39 @@
       ]
     },
     {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "FUNDACION CANARIA UNIVERSITARIA DE",
+      "organo": "Dirección General de Juventud del Gobierno de Canarias",
+      "num_contratos": 3,
+      "importe_total": 42800.0,
+      "importe_medio": 14266.67,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,800€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "CONTM/2026/0000223733",
+          "objeto": "Conversatorio Aliadas juventud, politicas publicas de genero y prevencion de las violencias machistas.",
+          "importe": 14000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FbMCmnQFu1hVq4S9zvaQpQ%3D%3D"
+        },
+        {
+          "expediente": "CONTM/2026/0000223732",
+          "objeto": "Conversatorio Aliadas misoginia, violencia y delitos de odio hacia las mujeres en el ambito deportivo.",
+          "importe": 14000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FbMCmnQFu1heKgd8LfVV9g%3D%3D"
+        },
+        {
+          "expediente": "CONTM/2026/0000223731",
+          "objeto": "III Congreso Internacional Iberoamericano sobre perspectivas interdisciplinares en la prevencion de la violencia de genero.",
+          "importe": 14800.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZutsY90Y5Iizz8fXU2i3eQ%3D%3D"
+        }
+      ]
+    },
+    {
       "tipo": "negociado_reiterado",
       "severidad": "alta",
       "emoji": "🔴",
@@ -2130,45 +2163,34 @@
       ]
     },
     {
-      "tipo": "negociado_reiterado",
+      "tipo": "umbral_europeo",
       "severidad": "alta",
       "emoji": "🔴",
-      "score": 5,
-      "adjudicatario": "REPSOL SOLUCIONES ENERGETICAS SA",
-      "organo": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
-      "num_contratos": 5,
-      "importe_total": 6179044.76,
-      "descripcion": "REPSOL SOLUCIONES ENERGETICAS SA gana 5 contratos por negociado sin publicidad del Jefatura de Asuntos Económicos del Mando de Apoyo Logístico por 6,179,045€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "score": 6,
+      "adjudicatario": "Manuel Ernesto Díaz Otero",
+      "organo": "Fundación del Patrimonio Natural de Castilla y León",
+      "num_contratos": 3,
+      "importe_total": 365420.0,
+      "umbral_legal": 140000,
+      "descripcion": "3 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 365,420€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
       "contratos": [
         {
-          "expediente": "2026/ETSAE0906/00003974E",
-          "objeto": "Combustible Automoción A Granel Lote 1 (Península Y Baleares)",
-          "importe": 1800000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ruJKmamCF1pVq4S9zvaQpQ%3D%3D"
+          "expediente": "FPNCYL-63/2026",
+          "objeto": "Servicio de atención al público, información e interpretación para visitantes en la Casa del Parque de Las Medulas (Carucedo)  años 2027-2028",
+          "importe": 112530.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PKQyd41gFLIZDGvgaZEVxQ%3D%3D"
         },
         {
-          "expediente": "2026/ETSAE0906/00004431E",
-          "objeto": "Combustibles de Automoción a Granel (Lote 1, Península-Baleares)",
-          "importe": 2327870.15,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3%2F5vA0AoVTkQyBAnWzHfCg%3D%3D"
+          "expediente": "FPNCYL-62/2026",
+          "objeto": "Servicio de atención al público, información e interpretación para visitantes en la Casa del Parque de Valdeburón (Lario)  años 2027-2028",
+          "importe": 119790.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4qTGhd1f34dVkTabT%2FRM8A%3D%3D"
         },
         {
-          "expediente": "2026/ETSAE0906/00005232E",
-          "objeto": "Adquisición combustible granel aviación LOTE 11",
-          "importe": 250000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UBxy7flWFPmcTfjQf3USOg%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0906/00005477E",
-          "objeto": "Adquisición combustible granel de aviación (Jet A-1) lote 11",
-          "importe": 51174.61,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ktK7Q0Wz18prSd8H4b2soA%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0906/00005203E",
-          "objeto": "Adquisición de combustible a granel península-Baleares Repsol lote 1.",
-          "importe": 1750000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HVHjk%2F1%2BGTxxseVhcqrkhw%3D%3D"
+          "expediente": "FPNCYL-61/2026",
+          "objeto": "Servicio de atención al público, información e interpretación para visitantes en la Casa del Parque de Babia y Luna, Palacio de Quiñones (Riolago)  años 2027-2028",
+          "importe": 133100.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rtpdMZ2d3JLCfVQHDepjGQ%3D%3D"
         }
       ]
     },
@@ -2206,6 +2228,43 @@
           "objeto": "T.A. Recuperación elementos de cadena vehículos acorazados",
           "importe": 181600.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f1g%2FLRqko2NSYrkJkLlFdw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 4,
+      "adjudicatario": "REPSOL SOLUCIONES ENERGETICAS SA",
+      "organo": "Jefatura de Asuntos Económicos del Mando de Apoyo Logístico",
+      "num_contratos": 4,
+      "importe_total": 4379044.76,
+      "descripcion": "REPSOL SOLUCIONES ENERGETICAS SA gana 4 contratos por negociado sin publicidad del Jefatura de Asuntos Económicos del Mando de Apoyo Logístico por 4,379,045€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2026/ETSAE0906/00004431E",
+          "objeto": "Combustibles de Automoción a Granel (Lote 1, Península-Baleares)",
+          "importe": 2327870.15,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3%2F5vA0AoVTkQyBAnWzHfCg%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0906/00005232E",
+          "objeto": "Adquisición combustible granel aviación LOTE 11",
+          "importe": 250000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UBxy7flWFPmcTfjQf3USOg%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0906/00005477E",
+          "objeto": "Adquisición combustible granel de aviación (Jet A-1) lote 11",
+          "importe": 51174.61,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ktK7Q0Wz18prSd8H4b2soA%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0906/00005203E",
+          "objeto": "Adquisición de combustible a granel península-Baleares Repsol lote 1.",
+          "importe": 1750000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HVHjk%2F1%2BGTxxseVhcqrkhw%3D%3D"
         }
       ]
     },
@@ -2369,6 +2428,68 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 3,
+      "adjudicatario": "UTE TDE - HISDESAT - SATLINK",
+      "organo": "Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC)",
+      "num_contratos": 3,
+      "importe_total": 4870288.08,
+      "descripcion": "UTE TDE - HISDESAT - SATLINK gana 3 contratos por negociado sin publicidad del Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC) por 4,870,288€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2026/SP03032007/00000443",
+          "objeto": "Contrato basado en la Prorroga Extraordinaria del Lote 3 Servicios e infraestructuras de comunicaciones satelitales del Acuerdo Marco para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D",
+          "importe": 851348.52,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JG7C9En8jtvjHF5qKI4aaw%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032007/00000746E",
+          "objeto": "Contrato Basado 3 en la Prórroga Extraordinaria del Lote 3: Servicios e infraestructuras de comunicaciones satelitales, del Acuerdo Marco para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D (Exp. 2021/JCMDEF/00000070E).",
+          "importe": 1024455.72,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=r2jinCrzV2Y4NavIWzMcHA%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032007/00001060E",
+          "objeto": "Contrato Basado 4 en la Prórroga Extraordinaria del Lote 3: Servicios e infraestructuras de comunicaciones satelitales, del Acuerdo Marco para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D (Exp. 2021/JCMDEF/00000070E).",
+          "importe": 2994483.84,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=85%2BHkIODq7jpxJFXpLZ%2B2A%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 3,
+      "adjudicatario": "Vodafone España, S.A.U.",
+      "organo": "Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC)",
+      "num_contratos": 3,
+      "importe_total": 3379167.46,
+      "descripcion": "Vodafone España, S.A.U. gana 3 contratos por negociado sin publicidad del Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC) por 3,379,167€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2026/SP03032007/00000442",
+          "objeto": "Contrato basado 2 en la Prorroga Extraordinaria del Lote 2 Servicios e infraestructuras de telefonia movil del AM para la Contratacion de Servicios e Infraestructuras de Telecomunicaciones de la I3D",
+          "importe": 1790658.72,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f4SeLGYeih3ua%2Fi14w%2FPLA%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032007/00000745",
+          "objeto": "Contrato basado 3 en la Prórroga Extraordinaria del Lote 2 Servicios e infraestructuras de telefonía móvil",
+          "importe": 776365.65,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ltxhF%2F%2BTaCPE6P%2FuLemXRw%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032007/00001112E",
+          "objeto": "Contrato Basado 1 del Lote 2: Servicios e infraestructuras de Comunicaciones Móviles, del AM para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D, tramitado por la Junta de Contratación del MINISDEF. (N.º 2025/JCMDEF/00000105).",
+          "importe": 812143.09,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0FbE0QwaB2C8ebB%2FXTwy0A%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 3,
       "adjudicatario": "REPSOL SOLUCIONES ENERGETICAS SA",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
       "num_contratos": 3,
@@ -2401,12 +2522,12 @@
       "emoji": "🔴",
       "adjudicatario": "CORECOR S.L.",
       "organo": "Alcaldía del Ayuntamiento de Corduente",
-      "contratos_proveedor": 10,
-      "contratos_totales": 10,
+      "contratos_proveedor": 9,
+      "contratos_totales": 9,
       "porcentaje_contratos": 100.0,
-      "importe_proveedor": 73806.07,
+      "importe_proveedor": 71386.07,
       "porcentaje_importe": 100.0,
-      "descripcion": "CORECOR S.L. gana 10 de 10 contratos (100%) del Alcaldía del Ayuntamiento de Corduente, 73,806€ de 73,806€ (100%). ¿Proveedor único justificado o cautividad?"
+      "descripcion": "CORECOR S.L. gana 9 de 9 contratos (100%) del Alcaldía del Ayuntamiento de Corduente, 71,386€ de 71,386€ (100%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
@@ -3139,32 +3260,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
-      "adjudicatario": "FLIGHTSAFETY INTERNATIONAL",
-      "organo": "Jefatura de la Sección Económico Administrativa 12 - Agrupación del Acuartelamiento Aéreo Tablada",
-      "num_contratos": 2,
-      "importe_total": 246160.0,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 246,160€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "2026/EA12/00000679E",
-          "objeto": "Contrato Derivado del Acuerdo Marco 20239A02 para prácticas de simulador T-18 (FALCON 900) - LOTE 1 (CKAHB)",
-          "importe": 115200.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=t%2BeIoYyqx%2BsadbH3CysQuQ%3D%3D"
-        },
-        {
-          "expediente": "2026/EA12/00000671E",
-          "objeto": "Contrato Derivado del Acuerdo Marco 20239A02 para prácticas de simulador TR-20 (CESSNA CITATION) - LOTE 3 (CKAHA)",
-          "importe": 130960.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IwU323CWHfC7JOCXkOhcDg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
       "adjudicatario": "PROIMANCHA INGENIERÍA Y CONSTRUCCIÓN S.L.",
       "organo": "Alcaldía del Ayuntamiento de Carranque",
       "num_contratos": 2,
@@ -3889,37 +3984,6 @@
       ]
     },
     {
-      "tipo": "negociado_reiterado",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 3,
-      "adjudicatario": "Telefonica de España SAU",
-      "organo": "Dirección General del INTA",
-      "num_contratos": 3,
-      "importe_total": 241125.91,
-      "descripcion": "Telefonica de España SAU gana 3 contratos por negociado sin publicidad del Dirección General del INTA por 241,126€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
-      "contratos": [
-        {
-          "expediente": "582026015000",
-          "objeto": "Servicios e infraestructura telefonia fija, datos y enlaces especiales de la i3d",
-          "importe": 179273.55,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OqLQygr9P7yKeVWTb9Scog%3D%3D"
-        },
-        {
-          "expediente": "582026015200",
-          "objeto": "Servicios e infraestructura telefonia fija, datos y enlaces especiales de la i3d",
-          "importe": 1806.52,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=caIv9hRatU%2FkY6rls5tG9A%3D%3D"
-        },
-        {
-          "expediente": "582026080700.",
-          "objeto": "Servicios e infraestructura telefonia fija, datos y enlaces especiales de la i3d",
-          "importe": 60045.84,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9Uqqix%2Bns8Q7%2B9FIQYNjeQ%3D%3D"
-        }
-      ]
-    },
-    {
       "tipo": "concentracion",
       "severidad": "media",
       "emoji": "🟡",
@@ -3931,17 +3995,6 @@
       "importe_proveedor": 500238.0,
       "porcentaje_importe": 77.2,
       "descripcion": "CANARGA, S.L. gana 4 de 5 contratos (80%) del Alcaldía del Ayuntamiento de Frades, 500,238€ de 647,823€ (77%). ¿Proveedor único justificado o cautividad?"
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
-      "organo": "Dirección del Centro Penitenciario Las Palmas II",
-      "contratos_en_franja": 8,
-      "contratos_totales": 16,
-      "porcentaje": 50.0,
-      "proveedores_distintos": 7,
-      "descripcion": "Dirección del Centro Penitenciario Las Palmas II: 8 de 16 menores (50%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -4041,6 +4094,17 @@
       "porcentaje": 40.0,
       "proveedores_distintos": 10,
       "descripcion": "Director Gerente de la Fundación Canaria Museo de la Ciencia y la Tecnología de las Palmas de Gran Canaria: 10 de 25 menores (40%) entre 12,000-15,000€. 10 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Dirección del Centro Penitenciario Las Palmas II",
+      "contratos_en_franja": 7,
+      "contratos_totales": 14,
+      "porcentaje": 50.0,
+      "proveedores_distintos": 6,
+      "descripcion": "Dirección del Centro Penitenciario Las Palmas II: 7 de 14 menores (50%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "omnipresente",
