@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-14T23:48:51",
+    "generado": "2026-12-16T01:43:41",
     "version": "3.0",
-    "contratos_analizados": 208042,
-    "menores": 132093,
-    "licitaciones": 75949,
+    "contratos_analizados": 203196,
+    "menores": 128138,
+    "licitaciones": 75058,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,37 +15,31 @@
     ]
   },
   "stats": {
-    "total_flags": 143,
+    "total_flags": 142,
     "por_tipo": {
       "fraccionamiento": 50,
       "concentracion": 6,
-      "patron_umbral": 10,
+      "patron_umbral": 11,
       "omnipresente": 8,
       "negociado_reiterado": 12,
-      "umbral_europeo": 57
+      "umbral_europeo": 55
     },
-    "severidad_alta": 78,
-    "severidad_media": 65
+    "severidad_alta": 76,
+    "severidad_media": 66
   },
   "flags": [
     {
       "tipo": "umbral_europeo",
       "severidad": "alta",
       "emoji": "🔴",
-      "score": 20,
+      "score": 18,
       "adjudicatario": "DISHOSPAC SL",
       "organo": "Paradores de Turismo de España, S.M.E., S.A.",
-      "num_contratos": 10,
-      "importe_total": 1242136.5,
+      "num_contratos": 9,
+      "importe_total": 1116681.5,
       "umbral_legal": 140000,
-      "descripcion": "10 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,242,136€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "descripcion": "9 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,116,682€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
       "contratos": [
-        {
-          "expediente": "PESCADOS RULA AVILES PT CANGAS 17 09 23 09 26",
-          "objeto": "Acuerdo marco suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias) desde el 17 de septiembre al 23 de septiembre de 2026.",
-          "importe": 125455.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Fb68w%2F6Z%2BK2FQ%2FlhRK79lA%3D%3D"
-        },
         {
           "expediente": "PESCADOS RULA AVILES PT CANGAS 24 09 30 09 26",
           "objeto": "Acuerdo marco Suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias) desde el 24 de septiembre al 30 de septiembre de 2026.",
@@ -323,45 +317,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
-      "adjudicatario": "GOROHOGAR MUEBLES, S.L.",
-      "organo": "Jefatura de la Sección Económico Administrativa 14 - Cuartel General del Mando Aéreo de Canarias",
-      "num_contratos": 4,
-      "importe_total": 56370.17,
-      "importe_medio": 14092.54,
-      "umbral_legal": 15000,
-      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 56,370€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/EA14/00003153E",
-          "objeto": "Adquisición e instalación sistema de ventilación b.a. gando",
-          "importe": 13484.76,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DLf6e9DaPot6nTs9LZ9RhQ%3D%3D"
-        },
-        {
-          "expediente": "2026/EA14/00003683E",
-          "objeto": "Adquisisición de mesas con 4 sillas de pvp para exteriores de pabellones ba de gando",
-          "importe": 14840.29,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QKAQmVzIn5wtm4eBPtV6eQ%3D%3D"
-        },
-        {
-          "expediente": "2026/EA14/00003524E",
-          "objeto": "Adquisición de mesas de oficina con buck b.a. gando",
-          "importe": 14899.2,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0G%2BTZt0n7%2BuExvMJXBMHHQ%3D%3D"
-        },
-        {
-          "expediente": "2026/EA14/00003613E",
-          "objeto": "Adquisición armarios de madera para oficinas b.a. gando",
-          "importe": 13145.92,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w1EWdf0NY8MUqXM96WStVA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 9,
       "adjudicatario": "FERRETERIA FERAYU S.L.",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
       "num_contratos": 5,
@@ -399,6 +354,45 @@
           "objeto": "Suministro e instalación de mobiliario de oficina para la Base Militar El Goloso II_26",
           "importe": 14342.23,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qVS9D8LK6YU%2FbjW6njtWLw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
+      "adjudicatario": "GOROHOGAR MUEBLES, S.L.",
+      "organo": "Jefatura de la Sección Económico Administrativa 14 - Cuartel General del Mando Aéreo de Canarias",
+      "num_contratos": 4,
+      "importe_total": 56370.17,
+      "importe_medio": 14092.54,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 56,370€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "2026/EA14/00003153E",
+          "objeto": "Adquisición e instalación sistema de ventilación b.a. gando",
+          "importe": 13484.76,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DLf6e9DaPot6nTs9LZ9RhQ%3D%3D"
+        },
+        {
+          "expediente": "2026/EA14/00003683E",
+          "objeto": "Adquisisición de mesas con 4 sillas de pvp para exteriores de pabellones ba de gando",
+          "importe": 14840.29,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QKAQmVzIn5wtm4eBPtV6eQ%3D%3D"
+        },
+        {
+          "expediente": "2026/EA14/00003524E",
+          "objeto": "Adquisición de mesas de oficina con buck b.a. gando",
+          "importe": 14899.2,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0G%2BTZt0n7%2BuExvMJXBMHHQ%3D%3D"
+        },
+        {
+          "expediente": "2026/EA14/00003613E",
+          "objeto": "Adquisición armarios de madera para oficinas b.a. gando",
+          "importe": 13145.92,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w1EWdf0NY8MUqXM96WStVA%3D%3D"
         }
       ]
     },
@@ -2039,38 +2033,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 6,
-      "adjudicatario": "TRACTOMAQUINARIA MORENO, S.L.",
-      "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
-      "num_contratos": 3,
-      "importe_total": 383115.04,
-      "umbral_legal": 140000,
-      "descripcion": "3 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 383,115€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "TSA0079529-093",
-          "objeto": "Contrato derivado del Acuerdo marco para alquiler de maquinaria de obra civil, agrícola y forestal, y camiones para obras de construcción y demolición, dotada de operario, para las actuaciones del ámbito territorial de la gerencia provincial de Tragsa en Córdoba, incluida las obras con fondos en el marco del plan de recuperación, transformación y resiliencia–financiado por la unión europea",
-          "importe": 113933.6,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TUy%2Bt%2Fvj6uFJ8Trn0ZPzLw%3D%3D"
-        },
-        {
-          "expediente": "TSA0079529-119",
-          "objeto": "Contrato derivado del Acuerdo marco para alquiler de maquinaria de obra civil, agrícola y forestal, y camiones para obras de construcción y demolición, dotada de operario, para las actuaciones del ámbito territorial de la gerencia provincial de Tragsa en Córdoba, incluida las obras con fondos en el marco del plan de recuperación, transformación y resiliencia–financiado por la unión europea",
-          "importe": 133100.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aASj1LSEwrz%2B3JAijKO%2Bkg%3D%3D"
-        },
-        {
-          "expediente": "TSA0079529-144",
-          "objeto": "Contrato derivado del Acuerdo marco para alquiler de maquinaria de obra civil, agrícola y forestal, y camiones para obras de construcción y demolición, dotada de operario, para las actuaciones del ámbito territorial de la gerencia provincial de Tragsa en Córdoba, incluida las obras con fondos en el marco del plan de recuperación, transformación y resiliencia-financiado por la unión europea",
-          "importe": 136081.44,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7Ke26g8pxRqcTfjQf3USOg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 6,
       "adjudicatario": "FRUTAS NIEVES, S.L.",
       "organo": "Paradores de Turismo de España, S.M.E., S.A.",
       "num_contratos": 3,
@@ -2522,12 +2484,12 @@
       "emoji": "🔴",
       "adjudicatario": "CORECOR S.L.",
       "organo": "Alcaldía del Ayuntamiento de Corduente",
-      "contratos_proveedor": 9,
-      "contratos_totales": 9,
+      "contratos_proveedor": 5,
+      "contratos_totales": 5,
       "porcentaje_contratos": 100.0,
-      "importe_proveedor": 71386.07,
+      "importe_proveedor": 57813.8,
       "porcentaje_importe": 100.0,
-      "descripcion": "CORECOR S.L. gana 9 de 9 contratos (100%) del Alcaldía del Ayuntamiento de Corduente, 71,386€ de 71,386€ (100%). ¿Proveedor único justificado o cautividad?"
+      "descripcion": "CORECOR S.L. gana 5 de 5 contratos (100%) del Alcaldía del Ayuntamiento de Corduente, 57,814€ de 57,814€ (100%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
@@ -2585,35 +2547,19 @@
       "tipo": "omnipresente",
       "severidad": "alta",
       "emoji": "🔴",
-      "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
-      "num_organos": 5,
-      "num_contratos": 8,
-      "importe_total": 110104.6,
-      "organos": [
-        "Presidencia de la Diputación Provincial de Valladolid",
-        "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
-        "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
-        "Consejería de Medio Ambiente y Energía de la Junta de Castilla y León",
-        "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León"
-      ],
-      "descripcion": "EL NORTE DE CASTILLA, S.A. en 5 órganos distintos, todos en franja 12,000-15,000€. 8 contratos por 110,105€. Presencia sistemática justo bajo el umbral."
-    },
-    {
-      "tipo": "omnipresente",
-      "severidad": "alta",
-      "emoji": "🔴",
       "adjudicatario": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U.",
-      "num_organos": 5,
-      "num_contratos": 5,
-      "importe_total": 64096.19,
+      "num_organos": 6,
+      "num_contratos": 6,
+      "importe_total": 79095.19,
       "organos": [
         "Rectorado de la Universidad de Cádiz",
         "Jefatura de la Sección Económico Administrativa 14 - Cuartel General del Mando Aéreo de Canarias",
         "Centro de Estudios y Experimentación de Obras Públicas (CEDEX)",
         "Instituto Nacional de Estadística INE",
-        "Alcaldía del Ayuntamiento de Santa María de Guía"
+        "Alcaldía del Ayuntamiento de Santa María de Guía",
+        "Presidencia de la Diputación Provincial de Segovia"
       ],
-      "descripcion": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U. en 5 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 64,096€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U. en 6 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 79,095€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "omnipresente",
@@ -2637,17 +2583,18 @@
       "severidad": "alta",
       "emoji": "🔴",
       "adjudicatario": "SOC.ESP.DE MEDICINA GRAL.",
-      "num_organos": 5,
-      "num_contratos": 5,
-      "importe_total": 74600.0,
+      "num_organos": 6,
+      "num_contratos": 6,
+      "importe_total": 89520.0,
       "organos": [
         "Gerencia de Asistencia Sanitaria de Zamora",
         "Gerencia de Atención Primaria de Burgos",
         "Gerencia de Asistencia Sanitaria del Bierzo",
         "Gerencia de Atención Primaria Valladolid Oeste",
-        "Gerencia de Atención Primaria de Salamanca"
+        "Gerencia de Atención Primaria de Salamanca",
+        "Gerencia de Asistencia Sanitaria de Soria"
       ],
-      "descripcion": "SOC.ESP.DE MEDICINA GRAL. en 5 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 74,600€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "SOC.ESP.DE MEDICINA GRAL. en 6 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 89,520€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "fraccionamiento",
@@ -2836,32 +2783,6 @@
           "objeto": "Mantenimiento de los sistemas de seguridad en emplazamientos de la DRNA Centro Norte.",
           "importe": 137465.98,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZwCegA9F8zd%2FP7lJ7Fu0SA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "ASAC COMUNICACIONES, SL",
-      "organo": "Presidencia de la Diputación Provincial de Cáceres",
-      "num_contratos": 2,
-      "importe_total": 275865.48,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 275,865€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "098/2025 SV PA",
-          "objeto": "Servicios de Mantenimiento, Soporte, Monitorización y Asistencia Técnica de la infraestructura instalada en los Centros de Proceso de Datos  de la Diputación de Cáceres en los términos definidos en los pliegos de prescripciones técnicas teniendo en cuenta criterios sociales.",
-          "importe": 139159.68,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hOlwmCR6cEhrSd8H4b2soA%3D%3D"
-        },
-        {
-          "expediente": "1126.301X",
-          "objeto": "El objeto del presente contrato es la actualización adquisición de nuevo equipamiento de sistemas de alimentación ininterrumpida (SAI) que se ubicará en los CPD01 (Palacio) y CPD02 (Julián Murillo).",
-          "importe": 136705.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nZDRkMRhzdcS7pcxhTeWOg%3D%3D"
         }
       ]
     },
@@ -3260,32 +3181,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
-      "adjudicatario": "PROIMANCHA INGENIERÍA Y CONSTRUCCIÓN S.L.",
-      "organo": "Alcaldía del Ayuntamiento de Carranque",
-      "num_contratos": 2,
-      "importe_total": 258188.42,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 258,188€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "1854621N",
-          "objeto": "Obra rehabilitación antigua Casa Consistorial Carranque",
-          "importe": 121146.41,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2K3CZdQf%2BIlJ8Trn0ZPzLw%3D%3D"
-        },
-        {
-          "expediente": "1918403Z",
-          "objeto": "Obra rehabilitación antigua Casa Consistorial Carranque Fase 2",
-          "importe": 137042.01,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tWDF5hsBH8yTylGzYmBF9Q%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
       "adjudicatario": "Moeve, S.A.",
       "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
       "num_contratos": 2,
@@ -3330,6 +3225,32 @@
           "objeto": "FEADER.- Alquiler de Tractor de ruedas de 240 CV o superior con neumáticos forestales c/desbrozadora de cadenas de doble rotor, pinza forestal, trituradora suspendida y con operario para Cervera de Pisuerga (Palencia). Financiación de la actuación mediante el Fondo Europeo Agrícola de Desarrollo Rural.",
           "importe": 130680.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MqVQ3ML7ATrVGIpKDxgsAQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 4,
+      "adjudicatario": "TRACTOMAQUINARIA MORENO, S.L.",
+      "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
+      "num_contratos": 2,
+      "importe_total": 269181.44,
+      "umbral_legal": 140000,
+      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 269,181€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "TSA0079529-119",
+          "objeto": "Contrato derivado del Acuerdo marco para alquiler de maquinaria de obra civil, agrícola y forestal, y camiones para obras de construcción y demolición, dotada de operario, para las actuaciones del ámbito territorial de la gerencia provincial de Tragsa en Córdoba, incluida las obras con fondos en el marco del plan de recuperación, transformación y resiliencia–financiado por la unión europea",
+          "importe": 133100.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aASj1LSEwrz%2B3JAijKO%2Bkg%3D%3D"
+        },
+        {
+          "expediente": "TSA0079529-144",
+          "objeto": "Contrato derivado del Acuerdo marco para alquiler de maquinaria de obra civil, agrícola y forestal, y camiones para obras de construcción y demolición, dotada de operario, para las actuaciones del ámbito territorial de la gerencia provincial de Tragsa en Córdoba, incluida las obras con fondos en el marco del plan de recuperación, transformación y resiliencia-financiado por la unión europea",
+          "importe": 136081.44,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7Ke26g8pxRqcTfjQf3USOg%3D%3D"
         }
       ]
     },
@@ -4000,12 +3921,23 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
+      "organo": "Gerencia de Atención Primaria Valladolid Oeste",
+      "contratos_en_franja": 11,
+      "contratos_totales": 27,
+      "porcentaje": 40.7,
+      "proveedores_distintos": 10,
+      "descripcion": "Gerencia de Atención Primaria Valladolid Oeste: 11 de 27 menores (41%) entre 12,000-15,000€. 10 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
       "contratos_en_franja": 6,
-      "contratos_totales": 13,
-      "porcentaje": 46.2,
+      "contratos_totales": 14,
+      "porcentaje": 42.9,
       "proveedores_distintos": 3,
-      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 6 de 13 menores (46%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
+      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 6 de 14 menores (43%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -4112,15 +4044,31 @@
       "emoji": "🟡",
       "adjudicatario": "OCIO Y CULTURA LA FABRICA SL",
       "num_organos": 4,
-      "num_contratos": 5,
-      "importe_total": 69242.25,
+      "num_contratos": 6,
+      "importe_total": 83399.25,
       "organos": [
         "Junta de Gobierno del Ayuntamiento de Marbella",
         "Concejalía Delegada de la Presidencia de la Junta Municipal del Distrito nº 10, Puerto de la Torre del Ayuntamiento de Málaga",
         "Concejalía Delegada de la Presidencia de la Junta Municipal del Distrito nº 7, Carretera de Cádiz del Ayuntamiento de Málaga",
         "Concejalía Delegada de la Presidencia de la Junta Municipal del Distrito nº 4, Bailén Miraflores del Ayuntamiento de Málaga"
       ],
-      "descripcion": "OCIO Y CULTURA LA FABRICA SL en 4 órganos distintos, todos en franja 12,000-15,000€. 5 contratos por 69,242€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "OCIO Y CULTURA LA FABRICA SL en 4 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 83,399€. Presencia sistemática justo bajo el umbral."
+    },
+    {
+      "tipo": "omnipresente",
+      "severidad": "media",
+      "emoji": "🟡",
+      "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
+      "num_organos": 4,
+      "num_contratos": 7,
+      "importe_total": 97104.6,
+      "organos": [
+        "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
+        "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
+        "Consejería de Medio Ambiente y Energía de la Junta de Castilla y León",
+        "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León"
+      ],
+      "descripcion": "EL NORTE DE CASTILLA, S.A. en 4 órganos distintos, todos en franja 12,000-15,000€. 7 contratos por 97,105€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "omnipresente",
