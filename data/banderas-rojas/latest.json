@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-17T12:17:01",
+    "generado": "2026-12-18T12:00:28",
     "version": "3.0",
-    "contratos_analizados": 204581,
-    "menores": 130929,
-    "licitaciones": 73652,
+    "contratos_analizados": 206032,
+    "menores": 132763,
+    "licitaciones": 73269,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,16 +15,16 @@
     ]
   },
   "stats": {
-    "total_flags": 138,
+    "total_flags": 139,
     "por_tipo": {
-      "fraccionamiento": 50,
+      "fraccionamiento": 51,
       "concentracion": 5,
       "patron_umbral": 10,
       "omnipresente": 9,
       "negociado_reiterado": 10,
       "umbral_europeo": 54
     },
-    "severidad_alta": 73,
+    "severidad_alta": 74,
     "severidad_media": 65
   },
   "flags": [
@@ -551,39 +551,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "GRAFINTA, S.A.",
-      "organo": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
-      "num_contratos": 3,
-      "importe_total": 42811.25,
-      "importe_medio": 14270.42,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,811€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "586/2026",
-          "objeto": "Servicio de pilotaje para un glider SeaExplorer (SAE074) para el desarrollo de una misión de observación en el banco de ensayos CONDOR en Azores.",
-          "importe": 14380.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1H0crz2Gaj87%2B9FIQYNjeQ%3D%3D"
-        },
-        {
-          "expediente": "757/2026",
-          "objeto": "Servicio de pilotaje para un glider SeaExplorer en el Marco del Proyecto Atlantic Whale Deal",
-          "importe": 14380.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MEmC6GL1ezgzjChw4z%2FXvw%3D%3D"
-        },
-        {
-          "expediente": "976/2026",
-          "objeto": "Servicio de pilotaje para un Vehículo Autónomo de Superficie - AutoNaut en el marco del proyecto SIRENA-2",
-          "importe": 14051.25,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4njxET%2F2lxoUqXM96WStVA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "Jamiaati, S.L.",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
       "num_contratos": 3,
@@ -774,6 +741,39 @@
           "objeto": "Contrato menor puente Profesor de Guitarra Clásica para la Escuela Municipal de Música 2026 (EXP:13202/2026)",
           "importe": 12100.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xNOuQ8oEceQtm4eBPtV6eQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "GRAFINTA, S.A.",
+      "organo": "Dirección del Consorcio para el Diseño, la Construcción, el Equipamiento y la Explotación de la Plataforma Oceánica de Canarias",
+      "num_contratos": 3,
+      "importe_total": 42811.25,
+      "importe_medio": 14270.42,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,811€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "586/2026",
+          "objeto": "Servicio de pilotaje para un glider SeaExplorer (SAE074) para el desarrollo de una misión de observación en el banco de ensayos CONDOR en Azores.",
+          "importe": 14380.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1H0crz2Gaj87%2B9FIQYNjeQ%3D%3D"
+        },
+        {
+          "expediente": "757/2026",
+          "objeto": "Servicio de pilotaje para un glider SeaExplorer en el Marco del Proyecto Atlantic Whale Deal",
+          "importe": 14380.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MEmC6GL1ezgzjChw4z%2FXvw%3D%3D"
+        },
+        {
+          "expediente": "976/2026",
+          "objeto": "Servicio de pilotaje para un Vehículo Autónomo de Superficie - AutoNaut en el marco del proyecto SIRENA-2",
+          "importe": 14051.25,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4njxET%2F2lxoUqXM96WStVA%3D%3D"
         }
       ]
     },
@@ -1640,6 +1640,39 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
+      "adjudicatario": "CONST.VALENTIN ANDRES LOPEZ S.L.",
+      "organo": "Gerencia de Atención Primaria de León",
+      "num_contratos": 3,
+      "importe_total": 108765.65,
+      "importe_medio": 36255.22,
+      "umbral_legal": 40000,
+      "descripcion": "3 contratos menores de obras entre 32,000€ y 40,000€ del mismo proveedor al mismo órgano. Total: 108,766€ (supera el umbral de 40,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "3101-311-0-2026-32376",
+          "objeto": "obras reforma rx benavides de orbigo",
+          "importe": 34945.83,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IBYsWTI9WJd%2FP7lJ7Fu0SA%3D%3D"
+        },
+        {
+          "expediente": "3101-311-0-2026-32326",
+          "objeto": "obra adecuación sala rx la bañeza",
+          "importe": 34852.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QjX7c1BqIRwmMOlAXxDEjw%3D%3D"
+        },
+        {
+          "expediente": "3101-311-0-2026-32693",
+          "objeto": "obra adecuación salas astorga la bañeza y matallana",
+          "importe": 38967.32,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BRi6TtngZk79pbnDwlaUlg%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
       "adjudicatario": "Juan Carlos Ruiz García",
       "organo": "Alcaldía del Ayuntamiento de Antigua",
       "num_contratos": 3,
@@ -2442,11 +2475,11 @@
       "adjudicatario": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA -",
       "organo": "Dirección del Centro Penitenciario de Málaga",
       "contratos_proveedor": 139,
-      "contratos_totales": 152,
-      "porcentaje_contratos": 91.4,
+      "contratos_totales": 153,
+      "porcentaje_contratos": 90.8,
       "importe_proveedor": 454447.86,
-      "porcentaje_importe": 62.3,
-      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 139 de 152 contratos (91%) del Dirección del Centro Penitenciario de Málaga, 454,448€ de 729,211€ (62%). ¿Proveedor único justificado o cautividad?"
+      "porcentaje_importe": 60.8,
+      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 139 de 153 contratos (91%) del Dirección del Centro Penitenciario de Málaga, 454,448€ de 747,332€ (61%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
@@ -3828,10 +3861,10 @@
       "emoji": "🟡",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
       "contratos_en_franja": 6,
-      "contratos_totales": 14,
-      "porcentaje": 42.9,
+      "contratos_totales": 13,
+      "porcentaje": 46.2,
       "proveedores_distintos": 3,
-      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 6 de 14 menores (43%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
+      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 6 de 13 menores (46%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3926,11 +3959,11 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Concejalía Delegada del Ayuntamiento de Santa Brígida",
-      "contratos_en_franja": 6,
-      "contratos_totales": 15,
-      "porcentaje": 40.0,
-      "proveedores_distintos": 6,
-      "descripcion": "Concejalía Delegada del Ayuntamiento de Santa Brígida: 6 de 15 menores (40%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
+      "contratos_en_franja": 9,
+      "contratos_totales": 20,
+      "porcentaje": 45.0,
+      "proveedores_distintos": 9,
+      "descripcion": "Concejalía Delegada del Ayuntamiento de Santa Brígida: 9 de 20 menores (45%) entre 12,000-15,000€. 9 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "omnipresente",
