@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-18T12:00:28",
+    "generado": "2026-12-19T11:14:33",
     "version": "3.0",
-    "contratos_analizados": 206032,
-    "menores": 132763,
-    "licitaciones": 73269,
+    "contratos_analizados": 208008,
+    "menores": 134752,
+    "licitaciones": 73256,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -317,6 +317,45 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
+      "adjudicatario": "PROYECTOS SIETE URBE 2015 S.L.",
+      "organo": "Alcaldia del Ayuntamiento de Arucas",
+      "num_contratos": 4,
+      "importe_total": 54402.4,
+      "importe_medio": 13600.6,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 54,402€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "23062/2026",
+          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de San Francisco Javier",
+          "importe": 14512.8,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z5QWDKM2WHfs%2BnLj3vAg5A%3D%3D"
+        },
+        {
+          "expediente": "22569/2026",
+          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de C. Huelva Hoya de S. Juan",
+          "importe": 13803.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=afZGJyIDb9Cqb7rCcv76BA%3D%3D"
+        },
+        {
+          "expediente": "24264/2026",
+          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de Los Castillos.",
+          "importe": 13075.4,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SMm%2FZZ6efDNrhBlEHQFSKA%3D%3D"
+        },
+        {
+          "expediente": "28290/2026",
+          "objeto": "Contrato menor de suministro e instalación del césped artificial en el parque infantil de Ctra. de Los Peñones.",
+          "importe": 13011.2,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Rj2EMxOPOaU%2B1TMyIiZmzw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
       "adjudicatario": "FERRETERIA FERAYU S.L.",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
       "num_contratos": 5,
@@ -479,6 +518,45 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
+      "adjudicatario": "BILBO GUARDAS SEGURIDAD, S.L.",
+      "organo": "Gerencias de los Institutos de la Agencia Estatal Consejo Superior de Investigaciones Científicas",
+      "num_contratos": 4,
+      "importe_total": 52030.0,
+      "importe_medio": 13007.5,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 52,030€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "110102_26_F11_06",
+          "objeto": "Servicio de vigilancia de urgencia",
+          "importe": 13007.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=skqS%2Fsm2T5VLAIVZdUs8KA%3D%3D"
+        },
+        {
+          "expediente": "110102_2026_F11_01",
+          "objeto": "Servicio de vigilancia de urgencia",
+          "importe": 13007.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q7Rq7zbidWZSYrkJkLlFdw%3D%3D"
+        },
+        {
+          "expediente": "110102_26_F11_41",
+          "objeto": "Servicio de vigilancia de urgencia",
+          "importe": 13007.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B%2BNSiBy0QR39pbnDwlaUlg%3D%3D"
+        },
+        {
+          "expediente": "110102_26_F12_14",
+          "objeto": "Servicio de vigilancia de urgencia",
+          "importe": 13007.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q5fzIEm26%2Fj10HRJw8TEnQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
       "adjudicatario": "FLUIDMECANICA SUR S.L.",
       "organo": "Intendente de San Fernando",
       "num_contratos": 4,
@@ -518,39 +596,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "INOX FORJA MARTINEZ TALAYA",
-      "organo": "Alcaldia del Ayuntamiento de Fuensanta",
-      "num_contratos": 3,
-      "importe_total": 40656.0,
-      "importe_medio": 13552.0,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 40,656€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "1644592F",
-          "objeto": "Contrato menor obras - presupuesto inoxforja martinez talaya para techo piscina",
-          "importe": 13552.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q5tlHXWKbk2ExvMJXBMHHQ%3D%3D"
-        },
-        {
-          "expediente": "1646485K",
-          "objeto": "Contrato menor obras - Presupuesto presentado por INOX FORJA MARTINEZ TALAYA para techumbre bar piscina por importe de 13.552,00 €",
-          "importe": 13552.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z%2FfH9QExk%2B%2FVGIpKDxgsAQ%3D%3D"
-        },
-        {
-          "expediente": "1646482F",
-          "objeto": "Contrato menor obras - Presupuesto presentado por INOX FORJA MARTINEZ TALAYA para vallado piscina por importe de 1.753,29€",
-          "importe": 13552.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k83wAsZ9QfKFlFRHfEzEaw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "Jamiaati, S.L.",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
       "num_contratos": 3,
@@ -576,39 +621,6 @@
           "objeto": "CM Obra acondicionamiento de aseos del RACTA 4, Acto. Camposoto (San Fernando - Cádiz)",
           "importe": 35997.5,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ItF0ygAZhqx%2FP7lJ7Fu0SA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "PROYECTOS SIETE URBE 2015 S.L.",
-      "organo": "Alcaldia del Ayuntamiento de Arucas",
-      "num_contratos": 3,
-      "importe_total": 41391.2,
-      "importe_medio": 13797.07,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,391€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "23062/2026",
-          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de San Francisco Javier",
-          "importe": 14512.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z5QWDKM2WHfs%2BnLj3vAg5A%3D%3D"
-        },
-        {
-          "expediente": "22569/2026",
-          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de C. Huelva Hoya de S. Juan",
-          "importe": 13803.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=afZGJyIDb9Cqb7rCcv76BA%3D%3D"
-        },
-        {
-          "expediente": "24264/2026",
-          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de Los Castillos.",
-          "importe": 13075.4,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SMm%2FZZ6efDNrhBlEHQFSKA%3D%3D"
         }
       ]
     },
@@ -3893,11 +3905,11 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Dirección General de Comercio y Consumo del Gobierno de Canarias",
-      "contratos_en_franja": 6,
-      "contratos_totales": 11,
-      "porcentaje": 54.5,
-      "proveedores_distintos": 6,
-      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 6 de 11 menores (55%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
+      "contratos_en_franja": 8,
+      "contratos_totales": 16,
+      "porcentaje": 50.0,
+      "proveedores_distintos": 8,
+      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 8 de 16 menores (50%) entre 12,000-15,000€. 8 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3915,11 +3927,11 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Viceconsejería de Justicia",
-      "contratos_en_franja": 7,
-      "contratos_totales": 16,
-      "porcentaje": 43.8,
-      "proveedores_distintos": 7,
-      "descripcion": "Viceconsejería de Justicia: 7 de 16 menores (44%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
+      "contratos_en_franja": 8,
+      "contratos_totales": 18,
+      "porcentaje": 44.4,
+      "proveedores_distintos": 8,
+      "descripcion": "Viceconsejería de Justicia: 8 de 18 menores (44%) entre 12,000-15,000€. 8 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3959,11 +3971,11 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Concejalía Delegada del Ayuntamiento de Santa Brígida",
-      "contratos_en_franja": 9,
-      "contratos_totales": 20,
-      "porcentaje": 45.0,
-      "proveedores_distintos": 9,
-      "descripcion": "Concejalía Delegada del Ayuntamiento de Santa Brígida: 9 de 20 menores (45%) entre 12,000-15,000€. 9 proveedores. Estadísticamente improbable sin intervención."
+      "contratos_en_franja": 11,
+      "contratos_totales": 25,
+      "porcentaje": 44.0,
+      "proveedores_distintos": 11,
+      "descripcion": "Concejalía Delegada del Ayuntamiento de Santa Brígida: 11 de 25 menores (44%) entre 12,000-15,000€. 11 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "omnipresente",
