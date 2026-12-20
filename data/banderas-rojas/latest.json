@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-19T11:14:33",
+    "generado": "2026-12-20T11:22:42",
     "version": "3.0",
-    "contratos_analizados": 208008,
-    "menores": 134752,
-    "licitaciones": 73256,
+    "contratos_analizados": 207702,
+    "menores": 134888,
+    "licitaciones": 72814,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -17,12 +17,12 @@
   "stats": {
     "total_flags": 139,
     "por_tipo": {
-      "fraccionamiento": 51,
+      "fraccionamiento": 50,
       "concentracion": 5,
-      "patron_umbral": 10,
-      "omnipresente": 9,
+      "patron_umbral": 11,
+      "omnipresente": 10,
       "negociado_reiterado": 10,
-      "umbral_europeo": 54
+      "umbral_europeo": 53
     },
     "severidad_alta": 74,
     "severidad_media": 65
@@ -317,45 +317,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
-      "adjudicatario": "PROYECTOS SIETE URBE 2015 S.L.",
-      "organo": "Alcaldia del Ayuntamiento de Arucas",
-      "num_contratos": 4,
-      "importe_total": 54402.4,
-      "importe_medio": 13600.6,
-      "umbral_legal": 15000,
-      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 54,402€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "23062/2026",
-          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de San Francisco Javier",
-          "importe": 14512.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z5QWDKM2WHfs%2BnLj3vAg5A%3D%3D"
-        },
-        {
-          "expediente": "22569/2026",
-          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de C. Huelva Hoya de S. Juan",
-          "importe": 13803.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=afZGJyIDb9Cqb7rCcv76BA%3D%3D"
-        },
-        {
-          "expediente": "24264/2026",
-          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de Los Castillos.",
-          "importe": 13075.4,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SMm%2FZZ6efDNrhBlEHQFSKA%3D%3D"
-        },
-        {
-          "expediente": "28290/2026",
-          "objeto": "Contrato menor de suministro e instalación del césped artificial en el parque infantil de Ctra. de Los Peñones.",
-          "importe": 13011.2,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Rj2EMxOPOaU%2B1TMyIiZmzw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 9,
       "adjudicatario": "FERRETERIA FERAYU S.L.",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
       "num_contratos": 5,
@@ -432,6 +393,45 @@
           "objeto": "Adquisición armarios de madera para oficinas b.a. gando",
           "importe": 13145.92,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=w1EWdf0NY8MUqXM96WStVA%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
+      "adjudicatario": "PROYECTOS SIETE URBE 2015 S.L.",
+      "organo": "Alcaldia del Ayuntamiento de Arucas",
+      "num_contratos": 4,
+      "importe_total": 54402.4,
+      "importe_medio": 13600.6,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 54,402€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "23062/2026",
+          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de San Francisco Javier",
+          "importe": 14512.8,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Z5QWDKM2WHfs%2BnLj3vAg5A%3D%3D"
+        },
+        {
+          "expediente": "22569/2026",
+          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de C. Huelva Hoya de S. Juan",
+          "importe": 13803.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=afZGJyIDb9Cqb7rCcv76BA%3D%3D"
+        },
+        {
+          "expediente": "24264/2026",
+          "objeto": "Contrato menor mixto de suministro e instalación de elementos que conforman el Parque infantil de Los Castillos.",
+          "importe": 13075.4,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SMm%2FZZ6efDNrhBlEHQFSKA%3D%3D"
+        },
+        {
+          "expediente": "28290/2026",
+          "objeto": "Contrato menor de suministro e instalación del césped artificial en el parque infantil de Ctra. de Los Peñones.",
+          "importe": 13011.2,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Rj2EMxOPOaU%2B1TMyIiZmzw%3D%3D"
         }
       ]
     },
@@ -621,39 +621,6 @@
           "objeto": "CM Obra acondicionamiento de aseos del RACTA 4, Acto. Camposoto (San Fernando - Cádiz)",
           "importe": 35997.5,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ItF0ygAZhqx%2FP7lJ7Fu0SA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "EDITORIAL EXTREMADURA SA",
-      "organo": "Vicepresidencia y Consejería de Presidencia, Coordinación de la Acción de Gobierno, Interior y Emergencias",
-      "num_contratos": 3,
-      "importe_total": 39858.46,
-      "importe_medio": 13286.15,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 39,858€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "PRM/2026/0000108051",
-          "objeto": "Adquisición de espacios publicitarios en prensa local destinados a reforzar la confianza y prestigio del sistema educativo público como opción de calidad, inclusiva y accesible; incrementar la matriculación en centros públicos; y visibilidad el valor social de la educación como motor de igualdad de oportunidades y cohesión social en la Comunidad Autónoma de Extremadura.",
-          "importe": 12007.99,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tdnoFsAv2Zgtm4eBPtV6eQ%3D%3D"
-        },
-        {
-          "expediente": "PRM/2026/0000122679",
-          "objeto": "Elaboración, publicación y difusión de contenidos editoriales destinados a divulgar las actuaciones impulsadas por la Junta de Extremadura en materia de centros de datos, poniendo en valor la apuesta regional por la innovación, la transformación digital, el desarrollo tecnológico y la generación de nuevas oportunidades de inversión y empleo.",
-          "importe": 13717.67,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=INAZnD%2FUuw0Xhk1FZxEyvw%3D%3D"
-        },
-        {
-          "expediente": "PRM/2026/0000133192",
-          "objeto": "Difusión de la imagen de Extremadura, asociada al talento de la juventud extremeña, a través de publicidad institucional en una revista anual especializada en casos de éxito de trayectorias personales y profesionales, editada por grupo de prensa generalista con presencia en la región. Objetivo: Compra de espacios publicitarios en la revista Ex+, del grupo Prensa Ibérica, destinados a incrementar la visibilidad del talento extremeño. Prestaciones: Las detalladas en la propuesta. Soporte: Prensa en papel. Medio: Revista Ex+, de El Periódico Extremadura.",
-          "importe": 14132.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NIymmWkGQKj5Rey58Yagpg%3D%3D"
         }
       ]
     },
@@ -2523,6 +2490,23 @@
       "tipo": "omnipresente",
       "severidad": "alta",
       "emoji": "🔴",
+      "adjudicatario": "HORMIGONES GRAÑEN SOCIEDAD LIMITADA",
+      "num_organos": 5,
+      "num_contratos": 6,
+      "importe_total": 79826.31,
+      "organos": [
+        "Alcaldía del Ayuntamiento de Salas Altas",
+        "Alcaldía del Ayuntamiento de Alcala del Obispo",
+        "Alcaldía del Ayuntamiento de Torres de Barbues",
+        "ALCALDIA DEL AYUNTAMIENTO DE BERBEGAL",
+        "Alcaldía del Ayuntamiento de Barbués"
+      ],
+      "descripcion": "HORMIGONES GRAÑEN SOCIEDAD LIMITADA en 5 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 79,826€. Presencia sistemática justo bajo el umbral."
+    },
+    {
+      "tipo": "omnipresente",
+      "severidad": "alta",
+      "emoji": "🔴",
       "adjudicatario": "ELECNOR SERVICIOS Y PROYECTOS, S.A.U.",
       "num_organos": 6,
       "num_contratos": 6,
@@ -3123,32 +3107,6 @@
           "objeto": "Madrid / Madrid / Paseo de la Castellana nº 109 Renovación de conductos de climatización fase 1",
           "importe": 120181.96,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NPNtdko2NIV%2FP7lJ7Fu0SA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "Moeve, S.A.",
-      "organo": "Dirección General de Racionalización y Centralización de la Contratación-Junta de Contratación Centralizada",
-      "num_contratos": 2,
-      "importe_total": 231423.04,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 231,423€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "CBA3939/2026",
-          "objeto": "Suministro Basado En El Acuerdo Marco 21/2023 De Combustibles En Estaciones De Servicio Para La Confederación Hidrográfica Del Ebro Lote 1 Península, Compra Directa, Moeve: 1/12/2026 Al 30/11/2028 (Ministerio Para La Transición Ecológica Y El Reto Demográfico-Confederacion Hidrografica Del Ebro)",
-          "importe": 115263.04,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BAVJWsxgjLzL1rX3q%2FMAPA%3D%3D"
-        },
-        {
-          "expediente": "CBA5542/2026",
-          "objeto": "Suministro De Combustible En Estaciones De Servicio. Contrato Basado En El Acuerdo Marco 21/2023 Del Lote 1 (Cedex). (Ministerio De Transportes Y Movilidad Sostenible-Centro De Estudios Y Experimentación De Obras Públicas)",
-          "importe": 116160.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zrVpYIn%2FCPkkJPJS%2BPS9vg%3D%3D"
         }
       ]
     },
@@ -3921,6 +3879,17 @@
       "porcentaje": 53.8,
       "proveedores_distintos": 7,
       "descripcion": "Miembros Corporativos con Delegaciones Especiales del Cabildo Insular de la Palma: 7 de 13 menores (54%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Gerencia de Transportes Urbanos de Sevilla, SAM",
+      "contratos_en_franja": 4,
+      "contratos_totales": 10,
+      "porcentaje": 40.0,
+      "proveedores_distintos": 4,
+      "descripcion": "Gerencia de Transportes Urbanos de Sevilla, SAM: 4 de 10 menores (40%) entre 12,000-15,000€. 4 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
