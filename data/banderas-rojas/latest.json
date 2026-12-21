@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-20T11:22:42",
+    "generado": "2026-12-21T13:45:40",
     "version": "3.0",
-    "contratos_analizados": 207702,
-    "menores": 134888,
-    "licitaciones": 72814,
+    "contratos_analizados": 204480,
+    "menores": 132809,
+    "licitaciones": 71671,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 139,
+    "total_flags": 136,
     "por_tipo": {
-      "fraccionamiento": 50,
+      "fraccionamiento": 49,
       "concentracion": 5,
       "patron_umbral": 11,
       "omnipresente": 10,
       "negociado_reiterado": 10,
-      "umbral_europeo": 53
+      "umbral_europeo": 51
     },
     "severidad_alta": 74,
-    "severidad_media": 65
+    "severidad_media": 62
   },
   "flags": [
     {
@@ -596,31 +596,31 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "Jamiaati, S.L.",
+      "adjudicatario": "SUMINISTROS SANTO DOMINGO SL",
       "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
       "num_contratos": 3,
-      "importe_total": 112959.55,
-      "importe_medio": 37653.18,
-      "umbral_legal": 40000,
-      "descripcion": "3 contratos menores de obras entre 32,000€ y 40,000€ del mismo proveedor al mismo órgano. Total: 112,960€ (supera el umbral de 40,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "importe_total": 41536.74,
+      "importe_medio": 13845.58,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,537€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
       "contratos": [
         {
-          "expediente": "2026/ETHC00005/00000084E",
-          "objeto": "CM Obra sustitución de tren de cabina de centro de transformación, Acto. San Fernando (Córdoba)",
-          "importe": 38000.05,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WnnzeTBKHkB%2FR5QFTlaM4A%3D%3D"
+          "expediente": "2026/ETSAE0226/00008745E",
+          "objeto": "CM Suministro de diverso mobiliario y electrodomésticos para un pabellón de cargo 092019, USBA Menacho (Badajoz)",
+          "importe": 13357.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ctt7SzIYYgyGCFcHcNGIlQ%3D%3D"
         },
         {
-          "expediente": "2026/ETSAE0226/00008088E",
-          "objeto": "CM Obra resanado talleres, aseo personal civil y almacén de materiales de temporada, RMASD \"La Cortadura\" (Cádiz)",
-          "importe": 38962.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iSX06Twb%2BneGCFcHcNGIlQ%3D%3D"
+          "expediente": "2026/ETSAE0226/00008865E",
+          "objeto": "CM Suministro de equipamiento para la USBA Menacho (Badajoz)",
+          "importe": 14079.75,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EheJmdwiqOQeC9GJQOEBkQ%3D%3D"
         },
         {
-          "expediente": "2026/ETSAE0226/00008578E",
-          "objeto": "CM Obra acondicionamiento de aseos del RACTA 4, Acto. Camposoto (San Fernando - Cádiz)",
-          "importe": 35997.5,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ItF0ygAZhqx%2FP7lJ7Fu0SA%3D%3D"
+          "expediente": "2026/ETSAE0226/00011671E",
+          "objeto": "CM Suministro de maquinaria y herramientas para mantenimiento de la Base de Cerro Muriano (Córdoba)",
+          "importe": 14099.99,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vd62JATjt0aqb7rCcv76BA%3D%3D"
         }
       ]
     },
@@ -654,39 +654,6 @@
           "objeto": "200 ud. instalación de 200 árboles de Navidad pequeños suministrados por el Ayto., 200 ud. suministro e instalación de guirnaldas para 200 árboles pequeños, y 1 ud. suministro material de iluminación para portal de Belén del Ayto",
           "importe": 12997.13,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XJUSy9cs4YSAAM7L03kM8A%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "SUMINISTROS SANTO DOMINGO SL",
-      "organo": "Jefatura de Intendencia de Asuntos Económicos Sur",
-      "num_contratos": 3,
-      "importe_total": 41536.74,
-      "importe_medio": 13845.58,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,537€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/ETSAE0226/00008745E",
-          "objeto": "CM Suministro de diverso mobiliario y electrodomésticos para un pabellón de cargo 092019, USBA Menacho (Badajoz)",
-          "importe": 13357.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ctt7SzIYYgyGCFcHcNGIlQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0226/00008865E",
-          "objeto": "CM Suministro de equipamiento para la USBA Menacho (Badajoz)",
-          "importe": 14079.75,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EheJmdwiqOQeC9GJQOEBkQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0226/00011671E",
-          "objeto": "CM Suministro de maquinaria y herramientas para mantenimiento de la Base de Cerro Muriano (Córdoba)",
-          "importe": 14099.99,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vd62JATjt0aqb7rCcv76BA%3D%3D"
         }
       ]
     },
@@ -2454,11 +2421,11 @@
       "adjudicatario": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA -",
       "organo": "Dirección del Centro Penitenciario de Málaga",
       "contratos_proveedor": 139,
-      "contratos_totales": 153,
-      "porcentaje_contratos": 90.8,
+      "contratos_totales": 152,
+      "porcentaje_contratos": 91.4,
       "importe_proveedor": 454447.86,
       "porcentaje_importe": 60.8,
-      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 139 de 153 contratos (91%) del Dirección del Centro Penitenciario de Málaga, 454,448€ de 747,332€ (61%). ¿Proveedor único justificado o cautividad?"
+      "descripcion": "TESORERIA GENERAL DE LA JUNTA DE ANDALUCIA - TGJA - gana 139 de 152 contratos (91%) del Dirección del Centro Penitenciario de Málaga, 454,448€ de 747,332€ (61%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
@@ -2485,6 +2452,17 @@
       "importe_proveedor": 426071.25,
       "porcentaje_importe": 100.0,
       "descripcion": "EXCAVACIONES JOSE VARELA IGLESIAS S.L. gana 5 de 6 contratos (83%) del Alcaldía del Ayuntamiento de Rois, 426,071€ de 426,071€ (100%). ¿Proveedor único justificado o cautividad?"
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "organo": "Gerencia de la Empresa Insular de Artesanía, S.A.",
+      "contratos_en_franja": 6,
+      "contratos_totales": 10,
+      "porcentaje": 60.0,
+      "proveedores_distintos": 6,
+      "descripcion": "Gerencia de la Empresa Insular de Artesanía, S.A.: 6 de 10 menores (60%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "omnipresente",
@@ -2691,32 +2669,6 @@
           "objeto": "JEMAN.-CZM.-CM.- Reparaciones de comunicaciones y sensores en cazaminas Segura y Tambre. 2026ORM00036",
           "importe": 12150.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qi8hA4R%2FNkiopEMYCmrbmw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "Proyectos, ejecución y control de obras, S.A.",
-      "organo": "Presidencia de la Autoridad Portuaria de Castellón",
-      "num_contratos": 2,
-      "importe_total": 237041.0,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 237,041€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "PO-26/0022",
-          "objeto": "Asistencia técnica para la redacción de varios proyectos y su dirección de obra para la mejora de la urbanización en la dársena norte del Puerto de Castellón",
-          "importe": 121467.86,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5Pp%2B%2BIK8sE%2BFQ%2FlhRK79lA%3D%3D"
-        },
-        {
-          "expediente": "PO26-0060",
-          "objeto": "Asistencia técnica para la redacción de proyectos y dirección de obra para obras de edificación y actuaciones Puerto-Ciudad del Área de Infraestructuras del Puerto de Castellón",
-          "importe": 115573.14,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gH7psIyG5It9PLkba5eRog%3D%3D"
         }
       ]
     },
@@ -3159,32 +3111,6 @@
           "objeto": "Contrato derivado del Acuerdo marco para alquiler de maquinaria de obra civil, agrícola y forestal, y camiones para obras de construcción y demolición, dotada de operario, para las actuaciones del ámbito territorial de la gerencia provincial de Tragsa en Córdoba, incluida las obras con fondos en el marco del plan de recuperación, transformación y resiliencia-financiado por la unión europea",
           "importe": 136081.44,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7Ke26g8pxRqcTfjQf3USOg%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "COMPUSOF, S.A.",
-      "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
-      "num_contratos": 2,
-      "importe_total": 250334.48,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 250,334€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "2026/AR40U/00002199 M14078",
-          "objeto": "SINFO.- Suministro de estaciones de trabajo portátiles para la fuerza de Infantería de Marina de la Armada que participan en OMP",
-          "importe": 116354.81,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XC81TG9%2Bc3Hs%2BnLj3vAg5A%3D%3D"
-        },
-        {
-          "expediente": "2026/AR40U/00002912 M14078",
-          "objeto": "SINFO.- Suministro de equipos de sobremesa avanzados para laboratorios de CIberdefensa en las escuelas de la Armada.",
-          "importe": 133979.67,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1EB9JECf07UUqXM96WStVA%3D%3D"
         }
       ]
     },
@@ -3840,34 +3766,12 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
-      "organo": "Instituto Canario de Igualdad",
-      "contratos_en_franja": 5,
-      "contratos_totales": 10,
-      "porcentaje": 50.0,
-      "proveedores_distintos": 5,
-      "descripcion": "Instituto Canario de Igualdad: 5 de 10 menores (50%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
-      "organo": "Junta de Gobierno del Ayuntamiento de Teulada",
-      "contratos_en_franja": 6,
-      "contratos_totales": 14,
-      "porcentaje": 42.9,
-      "proveedores_distintos": 6,
-      "descripcion": "Junta de Gobierno del Ayuntamiento de Teulada: 6 de 14 menores (43%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
       "organo": "Dirección General de Comercio y Consumo del Gobierno de Canarias",
-      "contratos_en_franja": 8,
-      "contratos_totales": 16,
-      "porcentaje": 50.0,
-      "proveedores_distintos": 8,
-      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 8 de 16 menores (50%) entre 12,000-15,000€. 8 proveedores. Estadísticamente improbable sin intervención."
+      "contratos_en_franja": 9,
+      "contratos_totales": 17,
+      "porcentaje": 52.9,
+      "proveedores_distintos": 9,
+      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 9 de 17 menores (53%) entre 12,000-15,000€. 9 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3879,6 +3783,17 @@
       "porcentaje": 53.8,
       "proveedores_distintos": 7,
       "descripcion": "Miembros Corporativos con Delegaciones Especiales del Cabildo Insular de la Palma: 7 de 13 menores (54%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Junta de Gobierno del Ayuntamiento de Teulada",
+      "contratos_en_franja": 6,
+      "contratos_totales": 13,
+      "porcentaje": 46.2,
+      "proveedores_distintos": 6,
+      "descripcion": "Junta de Gobierno del Ayuntamiento de Teulada: 6 de 13 menores (46%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
