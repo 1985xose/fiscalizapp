@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-21T13:45:40",
+    "generado": "2026-12-22T13:14:27",
     "version": "3.0",
-    "contratos_analizados": 204480,
-    "menores": 132809,
-    "licitaciones": 71671,
+    "contratos_analizados": 204724,
+    "menores": 133833,
+    "licitaciones": 70891,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 136,
+    "total_flags": 140,
     "por_tipo": {
-      "fraccionamiento": 49,
+      "fraccionamiento": 51,
       "concentracion": 5,
-      "patron_umbral": 11,
+      "patron_umbral": 13,
       "omnipresente": 10,
       "negociado_reiterado": 10,
       "umbral_europeo": 51
     },
-    "severidad_alta": 74,
-    "severidad_media": 62
+    "severidad_alta": 76,
+    "severidad_media": 64
   },
   "flags": [
     {
@@ -1714,6 +1714,39 @@
       ]
     },
     {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "RICOH ESPAÑA S.L.U.",
+      "organo": "Subdirección General de Gestión Económica y Oficina Presupuestaria del Ministerio de Inclusión, Seguridad Social y Migraciones",
+      "num_contratos": 3,
+      "importe_total": 43744.98,
+      "importe_medio": 14581.66,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 43,745€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "202601GE0061",
+          "objeto": "Servicio de impresión gestionada para los Servicios Centrales del MISSM.",
+          "importe": 14581.66,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xvD1sWWOm%2FucTfjQf3USOg%3D%3D"
+        },
+        {
+          "expediente": "202601GE0051",
+          "objeto": "Servicio de impresión gestionada para los Servicios Centrales del MISSM.",
+          "importe": 14581.66,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p7oluCnVl29VkTabT%2FRM8A%3D%3D"
+        },
+        {
+          "expediente": "202601GE0032",
+          "objeto": "Servicio de impresión gestionada para los Servicios Centrales del MISSM.",
+          "importe": 14581.66,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wrBzt0WeiPHzAq95uGTrDQ%3D%3D"
+        }
+      ]
+    },
+    {
       "tipo": "negociado_reiterado",
       "severidad": "alta",
       "emoji": "🔴",
@@ -2468,6 +2501,23 @@
       "tipo": "omnipresente",
       "severidad": "alta",
       "emoji": "🔴",
+      "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
+      "num_organos": 5,
+      "num_contratos": 8,
+      "importe_total": 111624.6,
+      "organos": [
+        "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
+        "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
+        "Consejería de Medio Ambiente y Energía de la Junta de Castilla y León",
+        "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
+        "Servicio Público de Empleo de Castilla y León"
+      ],
+      "descripcion": "EL NORTE DE CASTILLA, S.A. en 5 órganos distintos, todos en franja 12,000-15,000€. 8 contratos por 111,625€. Presencia sistemática justo bajo el umbral."
+    },
+    {
+      "tipo": "omnipresente",
+      "severidad": "alta",
+      "emoji": "🔴",
       "adjudicatario": "HORMIGONES GRAÑEN SOCIEDAD LIMITADA",
       "num_organos": 5,
       "num_contratos": 6,
@@ -2603,6 +2653,39 @@
           "objeto": "5  anuncios (162 mm alto x 256 mm ancho) color, laborables, y Robapáginas doble (300px*600px ) en la edición digital",
           "importe": 14900.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jYt3wOMyPzCIzo3LHNPGcQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 5,
+      "adjudicatario": "CSG REFORMAS, S.L.",
+      "organo": "Presidencia de Gestión de Infraestructuras de Castilla-La Mancha, S.A.U.",
+      "num_contratos": 3,
+      "importe_total": 41914.4,
+      "importe_medio": 13971.47,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,914€ (supera el umbral de 15,000€ que obligaría a licitar).",
+      "contratos": [
+        {
+          "expediente": "2026/041829",
+          "objeto": "Obras de rehabilitación de una vivienda en la promoción de 148 VPO en Toledo",
+          "importe": 12245.2,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QpWLtQJryx2S81gZFETWmA%3D%3D"
+        },
+        {
+          "expediente": "2026/043128",
+          "objeto": "Rehabilitación de vivienda de la promoción 148 VPO de Toledo para su entrega.",
+          "importe": 14834.6,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Jzy5yH5jcQG7JOCXkOhcDg%3D%3D"
+        },
+        {
+          "expediente": "2026/044678",
+          "objeto": "Rehabilitación de vivienda previa a la entrega en la promoción de 148 VPO de Toledo",
+          "importe": 14834.6,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S3Lgmwv7hF2cCF8sV%2BqtYA%3D%3D"
         }
       ]
     },
@@ -3832,12 +3915,34 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
+      "organo": "Consejo de Administración de Servicios Turísticos de Ceuta, S.L.",
+      "contratos_en_franja": 12,
+      "contratos_totales": 30,
+      "porcentaje": 40.0,
+      "proveedores_distintos": 11,
+      "descripcion": "Consejo de Administración de Servicios Turísticos de Ceuta, S.L.: 12 de 30 menores (40%) entre 12,000-15,000€. 11 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
       "organo": "Director Gerente de la Fundación Canaria Museo de la Ciencia y la Tecnología de las Palmas de Gran Canaria",
       "contratos_en_franja": 10,
       "contratos_totales": 25,
       "porcentaje": 40.0,
       "proveedores_distintos": 10,
       "descripcion": "Director Gerente de la Fundación Canaria Museo de la Ciencia y la Tecnología de las Palmas de Gran Canaria: 10 de 25 menores (40%) entre 12,000-15,000€. 10 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Consejería de Salud de las Illes Balears",
+      "contratos_en_franja": 5,
+      "contratos_totales": 12,
+      "porcentaje": 41.7,
+      "proveedores_distintos": 5,
+      "descripcion": "Consejería de Salud de las Illes Balears: 5 de 12 menores (42%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3860,22 +3965,6 @@
       "porcentaje": 44.0,
       "proveedores_distintos": 11,
       "descripcion": "Concejalía Delegada del Ayuntamiento de Santa Brígida: 11 de 25 menores (44%) entre 12,000-15,000€. 11 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "omnipresente",
-      "severidad": "media",
-      "emoji": "🟡",
-      "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
-      "num_organos": 4,
-      "num_contratos": 7,
-      "importe_total": 97104.6,
-      "organos": [
-        "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
-        "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
-        "Consejería de Medio Ambiente y Energía de la Junta de Castilla y León",
-        "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León"
-      ],
-      "descripcion": "EL NORTE DE CASTILLA, S.A. en 4 órganos distintos, todos en franja 12,000-15,000€. 7 contratos por 97,105€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "omnipresente",
