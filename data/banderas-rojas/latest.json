@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-24T13:27:42",
+    "generado": "2026-12-25T12:55:03",
     "version": "3.0",
-    "contratos_analizados": 208127,
-    "menores": 135503,
-    "licitaciones": 72624,
+    "contratos_analizados": 207377,
+    "menores": 134768,
+    "licitaciones": 72609,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -485,6 +485,45 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
+      "adjudicatario": "REPSOL BUTANO SA",
+      "organo": "Departamento de Salud de Elche. Dirección Económica-Gerencia",
+      "num_contratos": 4,
+      "importe_total": 55633.21,
+      "importe_medio": 13908.3,
+      "umbral_legal": 15000,
+      "descripcion": "4 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 55,633€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "CM54/2026/521-2026/26169",
+          "objeto": "Suministro seguro y eficiente de 5.001 kgs de gas propano al hospital de elche, destinado a satisfacer las necesidades operativas del edificio UIAE y de las cocinas del establecimiento hospitalario, garantizando así el funcionamiento adecuado de los servicios asistenciales y de alimentación. / Subministrament segur i eficient de 5.001 kgs de gas propà a l'hospital de elche, destinat a satisfer les necessitats operatives de l'edifici UIAE i de les cuines de l'establiment hospitalari, garantint així el funcionament adequat dels servicis assistencials i d'alimentació.",
+          "importe": 14173.75,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XQrymD61DHBVq4S9zvaQpQ%3D%3D"
+        },
+        {
+          "expediente": "CM52/2026/521-2026/26665",
+          "objeto": "Suministro seguro y eficiente de 4.618 kg de gas propano al Hospital de elche, destinado a satisfacer las necesidades operativas del edificio UIAE y de las cocinas del establecimiento hospitalario garantizando así el funcionamiento adecuado de los servicios asistenciales / Subministrament segur i eficient de 4.618 kg de gas propà a l'Hospital de elche, destinat a satisfer les necessitats operatives de l'edifici UIAE i de les cuines de l'establiment hospitalari garantint així el funcionament adequat dels servicis assistencials",
+          "importe": 12683.7,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=C8PKApn3VREzjChw4z%2FXvw%3D%3D"
+        },
+        {
+          "expediente": "CM55/2026/521-2026/27145",
+          "objeto": "Suministro seguro y eficiente de 5.001 kgs de gas propano al Hospital de Elche, destinado a satisfacer las necesidades operativas del edificio UIAE y de las cocinas del establecimiento hospitalario, garantizando así el funcionamiento adecuado de los servicios asistenciales y de alimentación. / Subministrament segur i eficient de 5.001 kgs de gas propà a l'Hospital d'Elx, destinat a satisfer les necessitats operatives de l'edifici UIAE i de les cuines de l'establiment hospitalari, garantint així el funcionament adequat dels servicis assistencials i d'alimentació.",
+          "importe": 14377.97,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5ISPRTaz6%2BE36J9Lctlsuw%3D%3D"
+        },
+        {
+          "expediente": "CM59/2026/521-2026/47001",
+          "objeto": "Suministro seguro y eficiente de 5.000 kg de gas propano al Hospital de Elche, destinado UIAE y de la Cocinas / Subministrament segur i eficient de 5.000 kg de gas propà a l'Hospital d'Elx, destinat UIAE i de la Cuines",
+          "importe": 14397.79,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TnuSLxwgOXVWhbmkna2nXQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
       "adjudicatario": "THE BUS ONTIME S.L.",
       "organo": "Secretaría General del Instituto de Salud Carlos III",
       "num_contratos": 4,
@@ -641,39 +680,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "ACEINSA SALAMANCA S.A.",
-      "organo": "Alcaldía del Ayuntamiento de Santa Marta de Tormes",
-      "num_contratos": 3,
-      "importe_total": 42027.81,
-      "importe_medio": 14009.27,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,028€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "4863/2026",
-          "objeto": "Accesibilidad zona deportiva María Santos: 147 m2 suministro y colocación de césped artificial previa colocación de malla antihierbas, preparación de soporte y relleno donde sea necesario",
-          "importe": 14094.42,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PVc6ky5c8DE7%2B9FIQYNjeQ%3D%3D"
-        },
-        {
-          "expediente": "4962/2026",
-          "objeto": "Subsanación de hidrantes en Santa Marta de Tormes, según presupuesto 2026164",
-          "importe": 14936.26,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qqZWmPkJpRU36J9Lctlsuw%3D%3D"
-        },
-        {
-          "expediente": "5023/2026",
-          "objeto": "200 ud. instalación de 200 árboles de Navidad pequeños suministrados por el Ayto., 200 ud. suministro e instalación de guirnaldas para 200 árboles pequeños, y 1 ud. suministro material de iluminación para portal de Belén del Ayto",
-          "importe": 12997.13,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XJUSy9cs4YSAAM7L03kM8A%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "PC TENERIFE SERVICE S.L.",
       "organo": "Rectorado de la Universidad de La Laguna",
       "num_contratos": 3,
@@ -732,6 +738,39 @@
           "objeto": "Instalación de conductos de ventilación y de aire acondicionado y techos técnicos Comandancia General de Melilla",
           "importe": 14493.58,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EkUzTgszmJ0%2FbjW6njtWLw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "ACEINSA SALAMANCA S.A.",
+      "organo": "Alcaldía del Ayuntamiento de Santa Marta de Tormes",
+      "num_contratos": 3,
+      "importe_total": 42027.81,
+      "importe_medio": 14009.27,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,028€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "4863/2026",
+          "objeto": "Accesibilidad zona deportiva María Santos: 147 m2 suministro y colocación de césped artificial previa colocación de malla antihierbas, preparación de soporte y relleno donde sea necesario",
+          "importe": 14094.42,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PVc6ky5c8DE7%2B9FIQYNjeQ%3D%3D"
+        },
+        {
+          "expediente": "4962/2026",
+          "objeto": "Subsanación de hidrantes en Santa Marta de Tormes, según presupuesto 2026164",
+          "importe": 14936.26,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qqZWmPkJpRU36J9Lctlsuw%3D%3D"
+        },
+        {
+          "expediente": "5023/2026",
+          "objeto": "200 ud. instalación de 200 árboles de Navidad pequeños suministrados por el Ayto., 200 ud. suministro e instalación de guirnaldas para 200 árboles pequeños, y 1 ud. suministro material de iluminación para portal de Belén del Ayto",
+          "importe": 12997.13,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XJUSy9cs4YSAAM7L03kM8A%3D%3D"
         }
       ]
     },
@@ -996,39 +1035,6 @@
           "objeto": "Suministro e instalación de marcador electrónico en el pabellón del centro deportivo municipal Antonio Díaz Miguel.",
           "importe": 12354.1,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=a%2FjHdkia4tWqb7rCcv76BA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "REPSOL BUTANO SA",
-      "organo": "Departamento de Salud de Elche. Dirección Económica-Gerencia",
-      "num_contratos": 3,
-      "importe_total": 41235.42,
-      "importe_medio": 13745.14,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 41,235€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "CM54/2026/521-2026/26169",
-          "objeto": "Suministro seguro y eficiente de 5.001 kgs de gas propano al hospital de elche, destinado a satisfacer las necesidades operativas del edificio UIAE y de las cocinas del establecimiento hospitalario, garantizando así el funcionamiento adecuado de los servicios asistenciales y de alimentación. / Subministrament segur i eficient de 5.001 kgs de gas propà a l'hospital de elche, destinat a satisfer les necessitats operatives de l'edifici UIAE i de les cuines de l'establiment hospitalari, garantint així el funcionament adequat dels servicis assistencials i d'alimentació.",
-          "importe": 14173.75,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XQrymD61DHBVq4S9zvaQpQ%3D%3D"
-        },
-        {
-          "expediente": "CM52/2026/521-2026/26665",
-          "objeto": "Suministro seguro y eficiente de 4.618 kg de gas propano al Hospital de elche, destinado a satisfacer las necesidades operativas del edificio UIAE y de las cocinas del establecimiento hospitalario garantizando así el funcionamiento adecuado de los servicios asistenciales / Subministrament segur i eficient de 4.618 kg de gas propà a l'Hospital de elche, destinat a satisfer les necessitats operatives de l'edifici UIAE i de les cuines de l'establiment hospitalari garantint així el funcionament adequat dels servicis assistencials",
-          "importe": 12683.7,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=C8PKApn3VREzjChw4z%2FXvw%3D%3D"
-        },
-        {
-          "expediente": "CM55/2026/521-2026/27145",
-          "objeto": "Suministro seguro y eficiente de 5.001 kgs de gas propano al Hospital de Elche, destinado a satisfacer las necesidades operativas del edificio UIAE y de las cocinas del establecimiento hospitalario, garantizando así el funcionamiento adecuado de los servicios asistenciales y de alimentación. / Subministrament segur i eficient de 5.001 kgs de gas propà a l'Hospital d'Elx, destinat a satisfer les necessitats operatives de l'edifici UIAE i de les cuines de l'establiment hospitalari, garantint així el funcionament adequat dels servicis assistencials i d'alimentació.",
-          "importe": 14377.97,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5ISPRTaz6%2BE36J9Lctlsuw%3D%3D"
         }
       ]
     },
