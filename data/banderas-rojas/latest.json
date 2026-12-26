@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-25T12:55:03",
+    "generado": "2026-12-26T12:07:54",
     "version": "3.0",
-    "contratos_analizados": 207377,
-    "menores": 134768,
-    "licitaciones": 72609,
+    "contratos_analizados": 206993,
+    "menores": 134385,
+    "licitaciones": 72608,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,16 +15,16 @@
     ]
   },
   "stats": {
-    "total_flags": 143,
+    "total_flags": 144,
     "por_tipo": {
-      "fraccionamiento": 50,
+      "fraccionamiento": 51,
       "concentracion": 5,
       "patron_umbral": 15,
       "omnipresente": 11,
       "negociado_reiterado": 12,
       "umbral_europeo": 50
     },
-    "severidad_alta": 79,
+    "severidad_alta": 80,
     "severidad_media": 64
   },
   "flags": [
@@ -1761,6 +1761,39 @@
           "objeto": "Servicio de impresión gestionada para los Servicios Centrales del MISSM.",
           "importe": 14581.66,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wrBzt0WeiPHzAq95uGTrDQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "CONSTRUCCIONES CALDEVERGAZO, SL",
+      "organo": "Alcaldía del Ayuntamiento de Redondela",
+      "num_contratos": 3,
+      "importe_total": 102850.0,
+      "importe_medio": 34283.33,
+      "umbral_legal": 40000,
+      "descripcion": "3 contratos menores de obras entre 32,000€ y 40,000€ del mismo proveedor al mismo órgano. Total: 102,850€ (supera el umbral de 40,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "4286/2026",
+          "objeto": "Mejora del pavimento y red de aguas pluviales de la carretera da Aldea, Soutoxuste, O Viso, Redondela.",
+          "importe": 37268.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ADkfArDZYlVrSd8H4b2soA%3D%3D"
+        },
+        {
+          "expediente": "4472/2026",
+          "objeto": "Mejora del pavimento del camino Verdeal, Quintela, Redondela.",
+          "importe": 32065.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UbPn%2FCUEGKyLAncw3qdZkA%3D%3D"
+        },
+        {
+          "expediente": "4169/2026",
+          "objeto": "Mejora del pavimento del camino Miñoteira, San Martín de Ventosela, Redondela.",
+          "importe": 33517.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dDPrgNnioYMQyBAnWzHfCg%3D%3D"
         }
       ]
     },
