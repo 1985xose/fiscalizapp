@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-26T12:07:54",
+    "generado": "2026-12-27T12:20:17",
     "version": "3.0",
-    "contratos_analizados": 206993,
-    "menores": 134385,
-    "licitaciones": 72608,
+    "contratos_analizados": 206015,
+    "menores": 133951,
+    "licitaciones": 72064,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 144,
+    "total_flags": 142,
     "por_tipo": {
       "fraccionamiento": 51,
-      "concentracion": 5,
+      "concentracion": 4,
       "patron_umbral": 15,
       "omnipresente": 11,
-      "negociado_reiterado": 12,
+      "negociado_reiterado": 11,
       "umbral_europeo": 50
     },
-    "severidad_alta": 80,
-    "severidad_media": 64
+    "severidad_alta": 79,
+    "severidad_media": 63
   },
   "flags": [
     {
@@ -672,39 +672,6 @@
           "objeto": "Contrato menor de suministro de material repuesto MJP para embarcaciones del GNP",
           "importe": 13344.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tXec5C9I%2F2ozjChw4z%2FXvw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "PC TENERIFE SERVICE S.L.",
-      "organo": "Rectorado de la Universidad de La Laguna",
-      "num_contratos": 3,
-      "importe_total": 42877.83,
-      "importe_medio": 14292.61,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,878€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/MEN0000390",
-          "objeto": "Adquirir material informático de características especiales para docencia e investigación.",
-          "importe": 14745.35,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QCM3iwd7zUh%2FR5QFTlaM4A%3D%3D"
-        },
-        {
-          "expediente": "2026/MEN0000560",
-          "objeto": "Prestación del servicio integral de mantenimiento preventivo,\ncorrectivo y soporte técnico para un parque estimado de 172\nordenadores portátiles, incluyendo asistencia remota y\npresencial, diagnóstico y reparación de incidencias de\nhardware y software, actualización de sistemas",
-          "importe": 14982.46,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SzHi6KomYI%2BcTfjQf3USOg%3D%3D"
-        },
-        {
-          "expediente": "2026/MEN0000452",
-          "objeto": "Suministro de mobiliario para las diferentes zonas de la facultad.",
-          "importe": 13150.02,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7ufgMboe0YVVYjgxA4nMUw%3D%3D"
         }
       ]
     },
@@ -1798,6 +1765,39 @@
       ]
     },
     {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "HEREDIA PRODUCCIONES, S.L.",
+      "organo": "Alcaldia del Ayuntamiento de Argamasilla de Calatrava",
+      "num_contratos": 3,
+      "importe_total": 39809.0,
+      "importe_medio": 13269.67,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 39,809€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "1825/2026",
+          "objeto": "Actuación artística (fiesta Crazyfuck) el día 7 de septiembre de 2026",
+          "importe": 13310.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FloneX%2FdubEUqXM96WStVA%3D%3D"
+        },
+        {
+          "expediente": "1820/2026",
+          "objeto": "Equipo de sonido e iluminación para los días 5 y 8 de septiembre de 2026",
+          "importe": 13189.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pNSPWSVweiVVq4S9zvaQpQ%3D%3D"
+        },
+        {
+          "expediente": "1425/2026",
+          "objeto": "Actuación artística (fiesta Crazyfuck) el día 12 de junio de 2026",
+          "importe": 13310.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=et4%2FpaEgzH4l5NjlNci%2BtA%3D%3D"
+        }
+      ]
+    },
+    {
       "tipo": "negociado_reiterado",
       "severidad": "alta",
       "emoji": "🔴",
@@ -2328,37 +2328,6 @@
           "objeto": "Adquisición de combustible a granel península-Baleares Repsol lote 1.",
           "importe": 1750000.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HVHjk%2F1%2BGTxxseVhcqrkhw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "negociado_reiterado",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 3,
-      "adjudicatario": "NUNSYS, S.A.",
-      "organo": "Jefatura de Asuntos Económicos del Cuartel General Terrestre Alta Disponibilidad",
-      "num_contratos": 3,
-      "importe_total": 701785.0,
-      "descripcion": "NUNSYS, S.A. gana 3 contratos por negociado sin publicidad del Jefatura de Asuntos Económicos del Cuartel General Terrestre Alta Disponibilidad por 701,785€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
-      "contratos": [
-        {
-          "expediente": "2026/ETSAE0304/00000474E",
-          "objeto": "Suministro de sistemas audiovisuales para las salas de planeamiento y conducción de operaciones del HQ NRDC-ESP",
-          "importe": 149795.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=06oOJMx9Gs%2BAAM7L03kM8A%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0304/00000547E",
-          "objeto": "Suministro de equipamiento destinado a la Expansión de la infraestructura proyectable operativa de comunicaciones de la arquitectura NATO Secret del NRDC-ESP",
-          "importe": 120000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f%2BMIk9rkwFWsNfRW6APEDw%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0304/00000677E",
-          "objeto": "Suministro de servidores para la infraestructura NATO SECRET desplegable en alta disponibilidad para redes clasificadas del HQ NRDC-ESP",
-          "importe": 431990.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JpA7myDLaCEQyBAnWzHfCg%3D%3D"
         }
       ]
     },
@@ -3904,19 +3873,6 @@
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TOJd6YIAya7L1rX3q%2FMAPA%3D%3D"
         }
       ]
-    },
-    {
-      "tipo": "concentracion",
-      "severidad": "media",
-      "emoji": "🟡",
-      "adjudicatario": "CANARGA, S.L.",
-      "organo": "Alcaldía del Ayuntamiento de Frades",
-      "contratos_proveedor": 4,
-      "contratos_totales": 5,
-      "porcentaje_contratos": 80.0,
-      "importe_proveedor": 500238.0,
-      "porcentaje_importe": 77.2,
-      "descripcion": "CANARGA, S.L. gana 4 de 5 contratos (80%) del Alcaldía del Ayuntamiento de Frades, 500,238€ de 647,823€ (77%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "patron_umbral",
