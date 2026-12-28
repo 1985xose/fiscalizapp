@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-27T12:20:17",
+    "generado": "2026-12-28T15:04:37",
     "version": "3.0",
-    "contratos_analizados": 206015,
-    "menores": 133951,
-    "licitaciones": 72064,
+    "contratos_analizados": 203744,
+    "menores": 132818,
+    "licitaciones": 70926,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,16 +15,16 @@
     ]
   },
   "stats": {
-    "total_flags": 142,
+    "total_flags": 141,
     "por_tipo": {
-      "fraccionamiento": 51,
-      "concentracion": 4,
-      "patron_umbral": 15,
+      "fraccionamiento": 50,
+      "concentracion": 5,
+      "patron_umbral": 16,
       "omnipresente": 11,
       "negociado_reiterado": 11,
-      "umbral_europeo": 50
+      "umbral_europeo": 48
     },
-    "severidad_alta": 79,
+    "severidad_alta": 78,
     "severidad_media": 63
   },
   "flags": [
@@ -317,51 +317,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
-      "adjudicatario": "FERRETERIA FERAYU S.L.",
-      "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
-      "num_contratos": 5,
-      "importe_total": 69325.67,
-      "importe_medio": 13865.13,
-      "umbral_legal": 15000,
-      "descripcion": "5 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 69,326€ (supera el umbral de 15,000€ que obligaría a licitar).",
-      "contratos": [
-        {
-          "expediente": "2026/ETHC00004/00000067E",
-          "objeto": "Suministro de cristales y mamparas a la Base Militar El Goloso",
-          "importe": 13772.28,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0U7dsyk2%2Bul%2FR5QFTlaM4A%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0038/00004418E",
-          "objeto": "Adquisición de una transpaleta elevadora eléctrica para la Agrupación de Transporte Nº1.",
-          "importe": 12723.83,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=krUxTV6hQ83ECtSnloz%2BZQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0038/00004787E",
-          "objeto": "Adquisición de diversos electrodomésticos (lavadoras, secadoras y calandra) para la Academia de Ingenieros.",
-          "importe": 14995.98,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yJibJbzXGaOopEMYCmrbmw%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0038/00004240E",
-          "objeto": "Adquisición de equipamiento de taller del Grupo Mantenimiento de la Agrupación de Apoyo Logístico nº11 de la Base San Pedro.",
-          "importe": 13491.35,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IGBoyx0k17o2wEhQbcAqug%3D%3D"
-        },
-        {
-          "expediente": "2026/ETHC00004/00000088E",
-          "objeto": "Suministro e instalación de mobiliario de oficina para la Base Militar El Goloso II_26",
-          "importe": 14342.23,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qVS9D8LK6YU%2FbjW6njtWLw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 9,
       "adjudicatario": "GOROHOGAR MUEBLES, S.L.",
       "organo": "Jefatura de la Sección Económico Administrativa 14 - Cuartel General del Mando Aéreo de Canarias",
       "num_contratos": 4,
@@ -524,6 +479,51 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 9,
+      "adjudicatario": "FERRETERIA FERAYU S.L.",
+      "organo": "Jefatura de Intendencia de Asuntos Económicos Centro",
+      "num_contratos": 5,
+      "importe_total": 69325.67,
+      "importe_medio": 13865.13,
+      "umbral_legal": 15000,
+      "descripcion": "5 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 69,326€ (supera el umbral de 15,000€ que obligaría a licitar).",
+      "contratos": [
+        {
+          "expediente": "2026/ETHC00004/00000067E",
+          "objeto": "Suministro de cristales y mamparas a la Base Militar El Goloso",
+          "importe": 13772.28,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0U7dsyk2%2Bul%2FR5QFTlaM4A%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0038/00004418E",
+          "objeto": "Adquisición de una transpaleta elevadora eléctrica para la Agrupación de Transporte Nº1.",
+          "importe": 12723.83,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=krUxTV6hQ83ECtSnloz%2BZQ%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0038/00004787E",
+          "objeto": "Adquisición de diversos electrodomésticos (lavadoras, secadoras y calandra) para la Academia de Ingenieros.",
+          "importe": 14995.98,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yJibJbzXGaOopEMYCmrbmw%3D%3D"
+        },
+        {
+          "expediente": "2026/ETSAE0038/00004240E",
+          "objeto": "Adquisición de equipamiento de taller del Grupo Mantenimiento de la Agrupación de Apoyo Logístico nº11 de la Base San Pedro.",
+          "importe": 13491.35,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IGBoyx0k17o2wEhQbcAqug%3D%3D"
+        },
+        {
+          "expediente": "2026/ETHC00004/00000088E",
+          "objeto": "Suministro e instalación de mobiliario de oficina para la Base Militar El Goloso II_26",
+          "importe": 14342.23,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qVS9D8LK6YU%2FbjW6njtWLw%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
       "adjudicatario": "THE BUS ONTIME S.L.",
       "organo": "Secretaría General del Instituto de Salud Carlos III",
       "num_contratos": 4,
@@ -672,39 +672,6 @@
           "objeto": "Contrato menor de suministro de material repuesto MJP para embarcaciones del GNP",
           "importe": 13344.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tXec5C9I%2F2ozjChw4z%2FXvw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
-      "adjudicatario": "KUBICA SERVICES SLU",
-      "organo": "Jefatura de Asuntos Económicos del CG de la Comandancia Gral. de Melilla",
-      "num_contratos": 3,
-      "importe_total": 43714.56,
-      "importe_medio": 14571.52,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 43,715€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2026/ETSAE0287/00000787E",
-          "objeto": "Reparación de un tramo de vallado perimetral (zona sur) de la Residencia Logística Militar García Margallo (BAD Tte. Flomesta, Melilla).",
-          "importe": 14398.96,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=LBhVoMZZ%2Fg5Vq4S9zvaQpQ%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0287/00001702E",
-          "objeto": "Suministro e instalación de focos RGB para iluminación arquitectónica en fachada del edificio del Cuartel General de la Comandancia General de Melilla (BAB Tte Flomesta, Melilla). Aplic. 650",
-          "importe": 14822.02,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cexCOA7uE1G7JOCXkOhcDg%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0287/00001932E",
-          "objeto": "Instalación de conductos de ventilación y de aire acondicionado y techos técnicos Comandancia General de Melilla",
-          "importe": 14493.58,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EkUzTgszmJ0%2FbjW6njtWLw%3D%3D"
         }
       ]
     },
@@ -2523,12 +2490,12 @@
       "emoji": "🔴",
       "adjudicatario": "INBONIS SA",
       "organo": "Dirección General de Inteligencia Económica y Comercial",
-      "contratos_proveedor": 6,
-      "contratos_totales": 7,
-      "porcentaje_contratos": 85.7,
-      "importe_proveedor": 92565.0,
-      "porcentaje_importe": 89.1,
-      "descripcion": "INBONIS SA gana 6 de 7 contratos (86%) del Dirección General de Inteligencia Económica y Comercial, 92,565€ de 103,870€ (89%). ¿Proveedor único justificado o cautividad?"
+      "contratos_proveedor": 5,
+      "contratos_totales": 6,
+      "porcentaje_contratos": 83.3,
+      "importe_proveedor": 77137.5,
+      "porcentaje_importe": 87.2,
+      "descripcion": "INBONIS SA gana 5 de 6 contratos (83%) del Dirección General de Inteligencia Económica y Comercial, 77,138€ de 88,442€ (87%). ¿Proveedor único justificado o cautividad?"
     },
     {
       "tipo": "concentracion",
@@ -2584,35 +2551,36 @@
       "tipo": "omnipresente",
       "severidad": "alta",
       "emoji": "🔴",
-      "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
-      "num_organos": 5,
-      "num_contratos": 10,
-      "importe_total": 140664.6,
-      "organos": [
-        "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
-        "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
-        "Consejería de Medio Ambiente y Energía de la Junta de Castilla y León",
-        "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
-        "Servicio Público de Empleo de Castilla y León"
-      ],
-      "descripcion": "EL NORTE DE CASTILLA, S.A. en 5 órganos distintos, todos en franja 12,000-15,000€. 10 contratos por 140,665€. Presencia sistemática justo bajo el umbral."
-    },
-    {
-      "tipo": "omnipresente",
-      "severidad": "alta",
-      "emoji": "🔴",
       "adjudicatario": "HORMIGONES GRAÑEN SOCIEDAD LIMITADA",
-      "num_organos": 5,
-      "num_contratos": 6,
-      "importe_total": 79826.31,
+      "num_organos": 6,
+      "num_contratos": 7,
+      "importe_total": 94043.81,
       "organos": [
         "Alcaldía del Ayuntamiento de Salas Altas",
         "Alcaldía del Ayuntamiento de Alcala del Obispo",
         "Alcaldía del Ayuntamiento de Torres de Barbues",
         "ALCALDIA DEL AYUNTAMIENTO DE BERBEGAL",
-        "Alcaldía del Ayuntamiento de Barbués"
+        "Alcaldía del Ayuntamiento de Barbués",
+        "Alcaldía del Ayuntamiento de Torres de Alcanadre"
       ],
-      "descripcion": "HORMIGONES GRAÑEN SOCIEDAD LIMITADA en 5 órganos distintos, todos en franja 12,000-15,000€. 6 contratos por 79,826€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "HORMIGONES GRAÑEN SOCIEDAD LIMITADA en 6 órganos distintos, todos en franja 12,000-15,000€. 7 contratos por 94,044€. Presencia sistemática justo bajo el umbral."
+    },
+    {
+      "tipo": "omnipresente",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "adjudicatario": "EL NORTE DE CASTILLA, S.A.",
+      "num_organos": 5,
+      "num_contratos": 9,
+      "importe_total": 127972.3,
+      "organos": [
+        "Consejería de Agricultura, Ganadería, Medio Rural y Política Ambiental de la Junta de Castilla y León",
+        "Instituto para la Competitividad Empresarial de la Junta de Castilla y León",
+        "Consejería de Medio Ambiente y Energía de la Junta de Castilla y León",
+        "Consejería de Movilidad, Transformación Digital e Inteligencia Artificial de la Junta de Castilla y León",
+        "Servicio Público de Empleo de Castilla y León"
+      ],
+      "descripcion": "EL NORTE DE CASTILLA, S.A. en 5 órganos distintos, todos en franja 12,000-15,000€. 9 contratos por 127,972€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "omnipresente",
@@ -3047,32 +3015,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
-      "adjudicatario": "Elecnor Servicios y Proyectos, S.A.U.",
-      "organo": "Gerencia del Hospital Intermutual de Levante",
-      "num_contratos": 2,
-      "importe_total": 256498.51,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 256,499€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "HIL/2026/03/075",
-          "objeto": "Obras de reforma, renovación e instalación de nuevos mostradores en plantas de hospitalización del Hospital Intermutual de Levante",
-          "importe": 126541.26,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hN7XTuInBaaqb7rCcv76BA%3D%3D"
-        },
-        {
-          "expediente": "HIL/2026/01/086",
-          "objeto": "Suministro e instalación de una enfriadora para el Hospital Intermutual de Levante",
-          "importe": 129957.25,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mXJZwIjwMUhQFSeKCRun4Q%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
       "adjudicatario": "EXCARBI, S.L.",
       "organo": "Alcaldia del Ayuntamiento de Ponferrada",
       "num_contratos": 2,
@@ -3221,32 +3163,6 @@
           "objeto": "Madrid / Madrid / Paseo de la Castellana nº 109 Renovación de conductos de climatización fase 1",
           "importe": 120181.96,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=NPNtdko2NIV%2FP7lJ7Fu0SA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "JAVIER ROBLES ALONSO",
-      "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
-      "num_contratos": 2,
-      "importe_total": 257730.0,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 257,730€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "TSA0080317-201",
-          "objeto": "[UT3] Alquiler de una Miniexcavadora de cadenas de 61 CV o superior c/ pinza y desbrozadora de martillos y de una midiexcavadora de cadenas de 71 CV o superior c/ pinza, desbrozadora de martillos y clava postes hidráulico para Cervera de Pisuerga (Palencia).",
-          "importe": 127050.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9QKmWGPMFwBt5r0ngvMetA%3D%3D"
-        },
-        {
-          "expediente": "TSA0077001_102_PA",
-          "objeto": "FEADER.- Alquiler de Tractor de ruedas de 240 CV o superior con neumáticos forestales c/desbrozadora de cadenas de doble rotor, pinza forestal, trituradora suspendida y con operario para Cervera de Pisuerga (Palencia). Financiación de la actuación mediante el Fondo Europeo Agrícola de Desarrollo Rural.",
-          "importe": 130680.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MqVQ3ML7ATrVGIpKDxgsAQ%3D%3D"
         }
       ]
     },
@@ -3875,6 +3791,19 @@
       ]
     },
     {
+      "tipo": "concentracion",
+      "severidad": "media",
+      "emoji": "🟡",
+      "adjudicatario": "BUSQUETS UNIFORMIDAD SL",
+      "organo": "IMAS - Direcció de les Llars del Menor",
+      "contratos_proveedor": 4,
+      "contratos_totales": 5,
+      "porcentaje_contratos": 80.0,
+      "importe_proveedor": 2106.12,
+      "porcentaje_importe": 9.3,
+      "descripcion": "BUSQUETS UNIFORMIDAD SL gana 4 de 5 contratos (80%) del IMAS - Direcció de les Llars del Menor, 2,106€ de 22,740€ (9%). ¿Proveedor único justificado o cautividad?"
+    },
+    {
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
@@ -3906,6 +3835,17 @@
       "porcentaje": 50.0,
       "proveedores_distintos": 5,
       "descripcion": "Alcaldía del Ayuntamiento de Sant Joan de Alacant: 5 de 10 menores (50%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
+      "tipo": "patron_umbral",
+      "severidad": "media",
+      "emoji": "🟡",
+      "organo": "Alcaldía del Ayuntamiento de Carbajosa de la Sagrada",
+      "contratos_en_franja": 5,
+      "contratos_totales": 12,
+      "porcentaje": 41.7,
+      "proveedores_distintos": 3,
+      "descripcion": "Alcaldía del Ayuntamiento de Carbajosa de la Sagrada: 5 de 12 menores (42%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
