@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-21T16:34:28",
+    "generado": "2026-12-28T17:29:09",
     "fecha_revision_manual": "2026-05-20",
     "ventana_dias": 120,
-    "casos_con_noticias": 43,
-    "casos_a_revisar": 22,
+    "casos_con_noticias": 42,
+    "casos_a_revisar": 27,
     "nota": "Noticias recogidas automáticamente de agregadores. No sustituyen a la cronología verificada de cada caso."
   },
   "casos": {
@@ -13,49 +13,49 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-20",
-          "titulo": "Julio González de Buitrago, exjefe de cocina de Moncloa: \"Las hijas de Zapatero, Alba y Laura, bajaban a la cocina constantemente, siempre con Mónica, una joven psicóloga que las atendía\" - Semana",
-          "medio": "Semana",
-          "enlace": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQUmhTMWcwQ00yREJ6aUNIODB6anZjc3lidTVZMTMwVGt6WV9NYW9kU0FyWTJOSzFvNC1DYkRFa3BUUHV6MVRMR1p4WThZc01mOHhVQ0RTdUpTNlZ6OXBYSUhVOGNpZl9ySmVLaEQ0YkFNM3JpazF3VDN1dFhjRE5zWU9tVTQ5d3dWTDNienRGNHYwZ0Jsc3FScWs4UlBDcVc3QW1vcTBJYVUxWFNOWFRfU2llRmMwUjVZck9MOGY2OC11VmZSUWlYZ2pVNE9vUW1xLTRKVl9uc1hFY0wxMU5qZVdld0MyS2N5LXhzc2Nzcl9tSTlabDdHelFVSWhyZS04bWU5T0ZrcndibzZOR05kTElRUEYwdGFBY2hKU0lCQlFNSUgwc3RkQm5pMWFnTUh3YXY3U2w4Slk3SktpYWc?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "Anticorrupción quiere apartar a Calama del caso Zapatero y tropieza con la ley - ESdiario",
+          "medio": "ESdiario",
+          "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmlhcm0zZDByc0ttTUxLLWJJRDFvUnlJaGV5ei1fZjJSdk4zQnpETGNUWVd3TXhWclgyREpiU2c4Q1FlUEd2OEFaWmJETS1sUFE4SU5nYUpkTTh5VnZ2aE1oTk0xOTF3bUxSd1JmQ2dISHpIWFRZWDg2MGFDQ0ZVWlN0aHhiS2JYN2dldVFXZlpwS01ZX2xGU09xX2R2V1Q0ajVnaFI3b0F3R0hZY1NTV3FHdFp1V2_SAbwBQVVfeXFMT1d0SGdCNXNfRFhWTHI5QXFDQWY1cS1FNndnUmxTQ3ZQLTI4OWp2RWEtTzl5OW01bjRmYm8waXg3WnBMem1yd3E0eUZ0V0ZQaU5nUWNJblNXR0RhRFhlR0VOdVc1YmloY1hVWGduWkZ2NVBCMWJ5eS16RGhpcnNSSGN1RmpnTW56N21ZS1VCNFVMdi0yUTllMU00S1VKYll3eTJaNTJueGFGZUoyVWZSY0VOZndaNnZOSUMwU0c?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-19",
-          "titulo": "Las hijas de Rodríguez Zapatero entregaron 127 facturas de unos venezolanos al juez que investiga el caso Plus Ultra - Emisora Costa del Sol 93.1 FM",
-          "medio": "Emisora Costa del Sol 93.1 FM",
-          "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQlItT0htODM0WXNrWVIwcXpIQmFKbXFmbHNZRG93b0pxdEQtNHFBVmxmTjNEWjZXWnhDMWY5eWtLT2s5MF9zZ1hEYjJXSmdjZ0V3N1FISUJlMnpXYUJtMmNXeTliMTd3NmdVRGdlQ3NaRVhubHR4S1RqNHFhMUt0MFgzdDM2dVhWNThvelBDSzNiNE1RMjFJaTVOWVRnWEs1ZWlNX084czU3cGJfMnVwV3NrUVlUVGJ4SVY1MThPVkxoV3lsTXRwaVZDa3lWNnZEc0w5SGlTdDQ4N3p6MTVQRnJ0dy01MUg0UHow?oc=5",
+          "fecha": "2026-12-27",
+          "titulo": "Las gestiones de Julio Martínez con Delcy Rodríguez para resolver los problemas de Plus Ultra en Venezuela - Demócrata",
+          "medio": "Demócrata",
+          "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSDBESk1JTWo4SXNyVWpkSVhDYlV5VHBxMjVvRDROdFpJUVpkeVZHcmh5NDIxdk5NcmJYbjlrTlpLamtNVEEyRVRxZ21RLVVzSndiSmxId3J5ZEpGdHJDQ0FmUW5GNVFNS2M5UGM1a3Y4OWJkVHpTVFQ0R3J4ZzFRSUdNckl6Y3NjNHppWWlLbDFvSGloc0FLNVNHaU9NckxYN0NfUTVlcjIxYlo3NlNmZFJfS3ozRm9LXzU4T2UyMm5Nd25qTzUwX3lFOFdFMWlYby1hczhPWUZMNlnSAeABQVVfeXFMTjVlOW1yYXFRdktjZmU3OUJTdWZTTFJnaXV2QVdacElVTDRMdjZmSjBSTGY3d0FSUHllMXNhUkZfZFk5NlFxVGNJbXBzYWpRWjZuSU1KcjNMLVRiYVMtV2JLNkl4NnhVWVotd1hoeXBCdGJfb0p0Z0RSZUduZEZMUm9FdlFvTzk2Z1VkSHpXNHhhc3ByOGZDLTBQTFE4cDB5OVREWGhud2g0aUJEUFpWS0JGdUdLNTF4VjhZWTFDaS1yYllMQ0F1U29vMDQyX3FiZkJZRXItSkVlbGpsQld1OVc?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-19",
-          "titulo": "Las hijas de Zapatero entregan al juez facturas por 1,08 millones del rescate de Plus Ultra - Qué.es",
-          "medio": "Qué.es",
-          "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRZlFlcmdab3IzZXFOTzFfd2V1WEluUm1uZGt1eG9lWjgxcVpHeU9pMllHbzl0TWdYOHV1MzFFZ25jdk4yY3pVVEd4YVNndHFnYkliaWxKcTlpVkFidWlUTGR2X2NJSUg5aFVaZ3NVQWJwR3M?oc=5",
+          "fecha": "2026-12-27",
+          "titulo": "Zapatero prepara una nueva declaración por el 'caso Plus Ultra' en pleno pulso entre el juez y la Fiscalía - Servimedia",
+          "medio": "Servimedia",
+          "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObkNuU2VMWl9PTGo0Q0w1WU54d013ejM3WElQenZOZTQxdmp6MTJOM1hDVzZVeHh0Q3A3QnF5MXl2MlU5d1pEYnhrbkYzTFNfQzBaa29fY2VYUDZNdTMxem16alZDZlVzNDcybkR6d3Vna1hRUWFXcUJ1NXFBU0JWS2R0TVo4YndZeWxncFdMbFBhN2lNUjhXaXcxd3JaUEYyUWdCNkE2X3pCMVdubWRuVmRyUnNiUlB0MlpBNUNlOUhwU0FveWM1Qk9iNG4?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-19",
-          "titulo": "Hijas de Zapatero entregan 127 facturas al juez que investiga el caso Plus Ultra - Diario Versión Final",
-          "medio": "Diario Versión Final",
-          "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZndoUWlJWWhxVTJFckF5S1FoN0M0dHhLZFk4SkhTNTVQNGluUDBIa0t2bllVVzJUNm5ONW1EZWRVSThqalJ1YlFmWXIxcC05QzhwNzdOMWYwbUJfenl3UHBYT3pWWDRPR0Y1M2NTUEx6a0VuV1Q5ZnRyaFNGOHE5UXVuNUZuUVNzdEdGVzVPSHkyS0hMTXR6M1dMQVoyd3VrTkZDU3pKM2lCU2VMNGRYdGZzNlUtZEJ3RGdSQ2Q0NVVRWW5Ja3ZsMHQ5MEk5VkQtbm5JZFNRSE9jc2hJYmtaSDN3?oc=5",
+          "fecha": "2026-12-27",
+          "titulo": "El testaferro de Zapatero confirma sus contactos directos con Delcy Rodríguez para resolver cuestiones... - La Gaceta de la Iberosfera",
+          "medio": "La Gaceta de la Iberosfera",
+          "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPbkthYUU5RXFEUGJGQlpNdDVJWjRXRmtKckl0VUk2V1lfM2FZUWRGVWtqZ0oxaTJEUEdCaDdvLUNXd3NXZTl1UC1Db3ZaTGY3Vm5zS2FhOE42RUdIcTZFblBGRkhJbFJjamg3LTFrZVVTdDN2U0dySWpzUWlyWnVpdW42czF6aFI4b05WQm84ZWRCNS16b1VYRnpoR0JGY3dTMHZyeXdESVFYeU9Ed3ZGSFlGME1LYS1NdFdfMUZNQ3hMOE15bUJwaF9jejBkMk5IdDg5NTdOeTZiUzZ6Mi1ZVktTYXV4eE5HOHI2aEJpNFlQN3FtZmMwZTlxb2VsLXJIZllvZTdwbWg5Mml3ZGc3RNIBlgJBVV95cUxPa1FBSDNTV195SEdnQWhackYzZTZHcGlQRGdHRndCNnRUdWVfU2FhZHRhLWNwa2s2cU1ocDdfeHh6djV0a2ZhQ3M1dXVXaUVDeWFoYmEtR1JxUnhEd25qUG9JLTdDWmhzQ2sxNDBDR2h5MzlBcXJ2S0tQaU9lNXBDWTY5ak0tbkMzQi1SNVFRLXBTcy01aEVWVTZqSWVGMGw0WlZPSlhqdWdraFdBeUhVOGREN21pcG04WjN3VnRDM1JTb3hHdUdkTHNNVDMyZE8yZF85Sm5LZFgtTEtlNWc0YVJ2N1piZTJ5TU9iY05TUHZpTHpvODRhMGZOVGpYb2xMSTlucUoybUhIeFFVRHJPNGRnNzFQdw?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-19",
-          "titulo": "Las hijas de Zapatero entregan al juez del caso Plus Ultra las facturas que acreditan los trabajos que realizaron por más de un millón de euros - LaSexta",
-          "medio": "LaSexta",
-          "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSXBZajlvS3BEUkI3eURHWnJlZ2ZTTEFHUmk3a3I4bVRXWU5JWF84WVhZckk4VDF6WHM2ZDZmMEtkUTR1cWk4T1NuQVZwU3g4cDRkM2YxV2xkSHhVSXpHTXp3NXhVWk9leVZWMTNjblhPamNlQXprTEgzZGZYUjdMY3JNdmNBbWdpNjJ0TjdmNjlQNW5CVUNSY25PX1BUY3p4WFNUYjBpUUVzNnpIeHRRZGZ0bVVWcy00X3RuUkpnTTdUVTlBQ0dNRG9pOWpTank2dDZEcEVUMkpxZlFHTDhlWWJrZGxkNmlTWGc5R2tqVmRiYUZiYkhocFlaWjd5OVBseWx5SUxRbXpiQdIBigJBVV95cUxQNnVnODVKanU0Z25hcnZQWlNtUEM2Z19pOVFRWkM1Mzg4czJ3MkYyNFFsUEdUM1Q0TXlFY200Njk5b25xRjhXaUtvMzVudHpnYTR2QjlBUXNSOVYyQk1nN0hHUl83WWF6RkJ5OUFEU1VkY1pfLXBNZWFmVzB6NkRpaG9xTkMxYnZRanA5Wjdkbm9qU0RiV0w2VTU3ZkpVRzJTTFRBdGZScUJBa2drYjR2cnRmc2R6cmxrbVdFWkotcV80aXl6RUZXYXB1S2lxREtDZlJ3bWhtSHZPblZITDMyVkhJQWwyMHY3YWNlR3gyaWFnNFhoZmpKaU5FT1Z5RU9fb3FxS09zeGdidw?oc=5",
+          "fecha": "2026-12-27",
+          "titulo": "Caso Zapatero: Julito confirma que gestionaba permisos aeroportuarios y hasta los precios de PDVSA con Delcy Rodríguez - Libertad Digital",
+          "medio": "Libertad Digital",
+          "enlace": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPYjd0MkJ1bW5KeXI3Z1F6TmJWSkxkVlQwSXZGMnNzLVc4UkRjRFpBVXg1SzUxVkFmNmtGZ1BTajJZTENudDRrZlpPQldlbm5TblotRVUxZnJTcGhhYlN6bUlzMXl0MjBlTXFWSEd2OWoyMUtGU3VGd0tFU0tvLUJDTFVWZld6MkdUZlNESVNKOFhDMl9saHhhUXJIVTNCRFIzZDUxVmNjRkNEVUtsbEhGNGpWMTVyam1wdVFCRVBQUGlMN3VFdkJjT1h3VWpxaGRjbjFZX0pKQjJuVEhEQ3Mwa3hhSTQ3dFVXcmpJUDNEcVJxc3J2VXVnd2ktQ00ycjFjV1NPMWFka9IBkgJBVV95cUxNQ3lkLVlUWno3Z09RMG1jWHJnZG5VbFRKYUlOV092TGM3R0R4d2UtcEdGU1lhdmdpcU1lODJwNmtYUWZaVVdaNW9CQzBDbmV0ZjI4OEhmOWJwbjNFaDNiazdTRGNpSG95bHZySkM3X1lnZW5TaS01MVo2WGtYa3N4LU5QeXBmUll5R0xxZjVNMTV6dmltTWwzZmxZLVItUC10dHYwNG5ubDd2dzNTc19UOU9LaGVGaTZuOE9ScFdFQzJPblczbGJOX2tKS1VxSTBTRjlZU1B1Z284eUJrbm1laHdPbjdsS0phUjM1cmUyZloxQWlYYnBMWFFyUlFwNXBtY1VrNEh2R0NtLUpibmt3elF3?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-19",
-          "titulo": "Zapatero y el caso Plus Ultra: las facturas que buscan aclarar los ingresos de sus hijas - MUNDIARIO",
-          "medio": "MUNDIARIO",
-          "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkUzeGZVMDVsQ3Bwcm15cTE1Z1g2TEc4SENaMWdQcVp0UlJhOFN5ZUUtUW56bFJuZ0Q5VVkzcXZkUlZBeFdCLWF2MUQ1b2RmTnZLRHZmMnd2NFE1MDQyZlA1alJ1bElwQ1BPd2NDS3pRME9lTXVZOWN0azMwOEI2Ml9zTzB4dXNZU21URDFaNUE0eGItd2tyUHpGTHBDanQ1UnAzU2lRVkRSSEh2R2NaUGVhSFVBaUlYNU11dEZSNDhnTjhaS2xN0gHMAUFVX3lxTFBYLU15Ny1zc3U3Vmh4OXV3ek1NUDBuQkluTmxoM0xSWjg4UWZIQ2paM2xFOU5acmxKaUxqSFlLOWpuQXdvYXhVbVBDMTI4RmliUVZzQV82bEwwOXVkZTAyRnVwOFNzM1ZxMmMySU5XZ1dzbVlER25hcnlEWFVyVlVDOXV6NGJacFpKSkFJdV9nM2F0YmhXVE5lRmNXWU9TdmZMZ3pETHE3UmlYWDVTc2FtOXBKZ2E3bjUyMi03NURoZWRkYUVvQUZ1LWhWeA?oc=5",
+          "fecha": "2026-12-26",
+          "titulo": "300 días del «falso de toda falsedad»: el caso Zapatero se agranda más allá del rescate de Plus Ultra - Las Provincias",
+          "medio": "Las Provincias",
+          "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSm8xYU5CUVhoS2JqZHM5RzhMUllscjV4NGdfc00xbi1CUFQ2dncycHhoTE5vdlhrZjROSW1lR3hOczJvWUMzOWt2d2YwdUtndEpFd09qMjg5MlVVdGF0LXNZY01uRWtUdUxZRWNyaU80dF92b3lodDlGV0pjT05IckpuaGk2YVJqVmlUUnRXRDBWdzh4LV9RWkg0dkRjX0pZaldONnhkeUdqT3dB?oc=5",
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-20",
+      "ultima_noticia": "2026-12-28",
       "posteriores_a_revision": 6,
       "revisar": false
     },
@@ -64,54 +64,51 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
-          "titulo": "La trama Leire se convierte en una hidra de consecuencias imprevisibles - La Voz de Galicia",
-          "medio": "La Voz de Galicia",
-          "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZEJzNTUtT3RDc2ZvS1hqV1loVzJqRDhNUVZHQU82QkR3eGFwcGFEaTZHOUxaUzRMSEwzbXlOdlBfQXg1ek1Nb1BXLXVielRtXzRiUlVCaGRpLU4zd3hrYVZVUFdJbWVydlpkemJ5c3g2VHd1MFBDYzNqVF9oM1hDNUVudEQyQzFLTU9hSXl2M2s1d05SV1k1dVB4enNUY0JBaUxvZzJrZ0kwS0pKclEtYzc2R0x4OHlieGxYcm1JRXVPYkdwQUktTmp2clZ3TjZnaVE?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-18",
-          "titulo": "Ismael Moreno, el juez que investiga las cuentas del PSOE y supervisará las pesquisas de la Fiscalía Europea sobre Vox - Onda Cero",
-          "medio": "Onda Cero",
-          "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOSGxMNmtXei1vTlpjcHM3NUdoU2tSRnlici1GWFluWE1seV91cldkY245ZGJZbVZQNFNJeEFtcVBFcU5kRmlwYjNaU19Ndkd0NnpCbzFCU1NKUWNsZzM1ODVTcVFIem1xVVF6NG1mdVlQQUR6bV83Y0g4bE5OMUNlcFdwSzhMU3A4VlZiZWx2MjhwTjVOcHJBeDVMNDR4d21kTG1BcURtVFdWZGdRT2lNMHZEc1RKdHVsRjVaSnRVU1ZNT2M0bTJucnNvemwwR2I0T0Z0U3A1bkdlOTNpTFBJQ3pKN2pmekgydkVmdHFIdnZKTnp3ZkdiUmJB0gH6AUFVX3lxTFBiQ3BXekhtbWdVd0RKNDdsaGxpQ0tDc0IxUHFmVmdTbmQ0dUZBNUtaanB3NFdublFKa0dnajdfQ1B6MDhISnVIdFlEeTBzN1N6TGNFa3JoWnNtXzF1VXpOY19NZU00MS1mcjBZQlZPVWlsUFR1MjZFYVdtNE5hRHpxcl9vWW55RVRKVDhWRk1meTBlRy1VT0VnaGl0V3R4M01YT01leE5hSHI2OWREanphd1puckRfV2ZOODVYR3BfekFlNEEwY3R3cWp3ZE82OUstM1pLRElIX1R0RnNNNGlja0M2bnEzS3p5TjRVQThtOVV1MVAtWU1aVXc?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-17",
-          "titulo": "Ignacio de Lucas, el fiscal europeo hermano de un exsenador del PSOE, clave en la denuncia a Vox - Demócrata",
-          "medio": "Demócrata",
-          "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaVNHcWw4SmVzdjBhb1Y2VnlucDVxLTNzcE54R05JVjN6Ny1TTWhCSlRIaGxScG54d1B2dm1veTRjbnhKY2Fra0JtUnpEWVotQTNOcG1IV2lKT1pjN3FnZy15aF9wVTZiRXd6cGY2Q2lEcWJBZTFwbll5Vi1iQURKMkU1MkZlT0xSdzdJNzZwczZaTzF6X0VVOGdmNVVLTERScXRubGx6N0lsYUgzYjNYNDFkQzBKMzV0b2Nvc2I2bVFUelBMNnIxQ9IBzgFBVV95cUxPaFkwNFJOZWlmc2lENWc4WWZDOHphZ1dGUEFUNHNwSk9lSWVjOUpsUjN1WUc5SHB3MWNIUmZnV0d2Z1Jma1BuQkN3ZjY0ZS14TGVvU253c05ha1VLMDU0VGUwSlN5dEhQMTdXelZHcE9mME9TQjJHSEZfbEhGSk5Tdk5vNHJxTVpYVGNuYU5IV1U3Y04xYU12Q2YwNzJiVTRRM2tNT3Z3Mms2UzJUZ01Nbi1FYnFBU2FIRWo2VGFjNW56OE9HWV91YUpFdm5iQQ?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-17",
-          "titulo": "Aldama hará el año de trabajos comunitarios en una residencia de mayores de la orden de Santa Teresa de Calcuta - El Confidencial",
-          "medio": "El Confidencial",
-          "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNVByM1lMekJvUjBRcnVHMURaRFlrWERubXFZRzBHalJTdlZCMnJOWkd1bmVZWldWZXFXQnZuRG42dGlJVUpJZjc5S2JoYlVaVm1jTGV4U3VYQmxERXEzSHVra2gxZ1ZzaGQ0SVlrZUI2WDh0NzFYbTkyLW1Dek8tZVlZSVpDZFlCQmxfT0tJaGs5YjNXbHl1V3Z2ZENJdlhwQ3BzRjhjOGc5TGZJLU0w?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-15",
-          "titulo": "El Supremo estudia cómo cobrar las multas a Ábalos, Koldo y Aldama: el exministro ofrece su pensión, el exasesor su casa y el empresario liberar su dinero retenido - Infobae",
-          "medio": "Infobae",
-          "enlace": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOcG9pOGhBMG1ISjZ5eHN2RGFTNjZHNTNodU5DNXEtdTdZVlVRcEhLZ3lTU0tER2E0RjBaZFZwNU9XLUQtZW5iZUxXQlNQQy05clB2UzhLMXppX3J5VE4ybzBrN1IxZ19CTE4wSTNYbnBnV2o0UmxUbWNwRkNBX2VkU0NHRTJXQ3A3TUlFVXJVUGJxcVotbHNRRXUyY0V1TUV0b0ZSM29Wa1BjMnl2YjJBcEROVGREXzc3bHVrZlFGcjBfUWY4N2FjWGZLeElpQk9Mc2tmc2lYRE9TZVpPZkdRdlZoQmNpTC05VkZLQ1V5Y0QwT1FtSHc4UHlfeHp0UmxZSy0yZE9jdGRCMHkwSjhVUDI5QmNUSW1tdE05dmxtdVlGSk9GZk9GMjMxc9IBxgJBVV95cUxNblI0SFk3aUpESHRaWktZUmE0dWpLbmt6c3lJWUxsYno1WlVPdXdQMDVwM3ZTM1hDTnpmQkExLUFVUHltcWNjNFpmTTA0ZGFEWmo1THNhdkdIYXJ6V0VmZUotTEM1NV92bmJNVEoySmxMeHlHSjBFSUFMak5BMW9icTllSk9OQXZUMFZoSHYtb1hfUXA2TXFXdUNsTmRYSXlQRzhkQkhGRkIxRzQ1dEFWN2VNOEFqNGZFVV9fYVVXX3RrSWRFR1ZWOGNZVEJIZm9ONzNoZnQ2QmlkYjNUbHFJbjNNWFdzRUJqQ1RiM3NUSXk5Q0pxNmpwVUoxXzJ5ejBuLWNucUZZWW5zX1doVVp0cXd2cXhfX3h5M3VSb3FSVkh4SEgwNU90OEtlNXJaMGd2RU5IQkwtZVN2T3ZNQXVpVEh0SlYydw?oc=5",
-          "claves": [
-            "Supremo",
-            "multa"
-          ]
-        },
-        {
-          "fecha": "2026-12-15",
-          "titulo": "Ferraz rehabilitó al edil PSOE Forestalia detenido en el caso y señalado en el entorno de Koldo - MONCLOA.COM",
+          "fecha": "2026-12-28",
+          "titulo": "Caso Koldo: el juez y el fiscal no se creen al comandante de la Guardia Civil investigado - MONCLOA.COM",
           "medio": "MONCLOA.COM",
-          "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWnNYMDRtajA1YWZSY0loYTh4UTRNQXRmRzBMZktaOEppcHlqT2QySEh5eC00WkpKeGlQUVZ3TkNOeXdaSlkwN0RweXJFNUo3NDE3RFdySV9TemY1dXpyU0x0RGpvY0l4NXBGZE5kNHRPS0VGYjBOR0lsanJGekJWY2dNUQ?oc=5",
+          "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNODBaRDhDbjV5Q0R0OXh5T25xZDV0M1hqV2pUa0FZcVNaMDNvVk1PR09yY0ZOM3pCUERlaUJ2TTBsMk5JWGhTMzY4M1BzZWVNTWJtZzB0NkRUa2dKbGtWdTYycHpkV1IxY1U2dmRlelVFQWpHQWZ4cG1QQ0hReWhuTzJB?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-27",
+          "titulo": "La exabogada de Koldo actúa para que la Audiencia Nacional pierda la competencia del \"caso cloacas\" en un momento clave - La Razón",
+          "medio": "La Razón",
+          "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTVZicS1jMkwwTzZ5Y01RM3E0RmhCUjU5WDROSWFWMmVKVVBPaGN2MjdlRGFWSnRWX2N3WUpWSXRRak9hTzkwekp2Yy1HVlEwcENnNnBIVXVCR21vVWxnZkdCaklSMUVqaDJPT2M4SzVjbUFUQzZTdlk5N0JCNnA2U1hvZlRwYmN3NUZHUzVCRXVmMzM2bEZOR2I5LWFQaVNrNWM1d3NvdExUTVpFV0JmTG03Z05panRWRFdLdFBvR2Z2YUs2M2RqMEw4RVVVVm1OcEstR0pWazhtUlpoSmFfR3FaZVZfVUhRdEZReXNiVdIBgwJBVV95cUxNVkRsWUNISVNheUF3NnBQOVVYN2ExdUluc240c1NqS25XOWUtV1dHeEQwWFVCQkZFNnZsbUs3U1BralloY3k4T1B5RWxleFNSamlrbVItc2RsdnRYRWN0THU1THpaaDRBdi04S1ZET21yYjdablBDUXpsbkw2Y2pwejFsRlRqY2cxaGpLWEFZckpEUEtobFlBRk1RdWdUczVyOUNPZmlYd0Q0X1M3SS1pWWtrWGhIa3dsbTBYQWVMNE1aMjZIc3pURkQ4SWpnTDhwUEEwMEhrNVRVQ3NZV3BxcmlQbHliSzFGMEczZVBCMVNrd3ZfYjE5TGJOUnNrMDNXT2xN?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-26",
+          "titulo": "300 días del «falso de toda falsedad»: el caso Zapatero se agranda más allá del rescate de Plus Ultra - Las Provincias",
+          "medio": "Las Provincias",
+          "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSm8xYU5CUVhoS2JqZHM5RzhMUllscjV4NGdfc00xbi1CUFQ2dncycHhoTE5vdlhrZjROSW1lR3hOczJvWUMzOWt2d2YwdUtndEpFd09qMjg5MlVVdGF0LXNZY01uRWtUdUxZRWNyaU80dF92b3lodDlGV0pjT05IckpuaGk2YVJqVmlUUnRXRDBWdzh4LV9RWkg0dkRjX0pZaldONnhkeUdqT3dB?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-26",
+          "titulo": "El año 2026 en Navarra: del eclipse y las olas de calor al caso Koldo y las elecciones - Noticias de Navarra",
+          "medio": "Noticias de Navarra",
+          "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXVsMERpTDdsSzFuX2FKb2FDODZiRmliQlpfTFRNNGdRQlZId3AzR2JTNktxVXZtbTNMcENWNjBOTUxtS015Tlh4V3BiWjNvYVFZLVpYeGJ1VnpzVUpqTF9OUjdsaTVUWlJrMHU4LXNGM180R0JMUkFVVWx0R3JoTXIyRU1CdVFKRXpLajZqamxXY0JaYlREV3pibHlHUkxXenpMdnYySUd5Zl9lYVoxSFlnM1A4am9qWEtTdjJIWdIBxAFBVV95cUxNczcteHpZTV9wVUJYM1BPcmZzZHVucTRVQjBPWUhaUTgwaGRIR3pUU1YzclNEcnp5WlpHbTc3UXA4VHdNcWRweVhMTm5lbUszbTlhMTZsUkJGTllZbHFkVldMTGQyX05adnhHVDBCYjJmS3pTLV9TUEJ1NEhwYXFmU0JoOGNJSk9uS0s2TUVGRHcwU0xVRXA3WEZxS0xycF93UGd1TlBZdHpVcEZNaGFiWUZpampiejNHTWk4TlJPd015aFVx?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-24",
+          "titulo": "Acciona tendrá que indemnizar con 1,85 millones de euros o readmitir al directivo que despidió tras ser vinculado por la UCO con el caso Koldo - Noticias Trabajo",
+          "medio": "Noticias Trabajo",
+          "enlace": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQUWUwdlJsSU5xUk5RNm5vOVI1QVU1OUtMY01DcElYdEs1SGlCZUxMRmxqLTJMcFU0aWFxQ3JlYzFnX3VBR0h6c1dCMWZ6RVNaX1BtdlhrY0JqYVBnODU1ZkRyQlRPVERNVHR2a3pSSHpaMjRDS242ZWtyQWRlcjlCWUNpc21lYkdTMENZSlFvd0lRRUFjaWQxZ2JGRXpBdEUyaG8tMFlBQnFyXzA2bmFobW1aNDlvS01PUGJMZWVDR0RfR29YRnpiVUhYWGY4N29HTUU3Uk9lcjUtMi0zcVlrVng2dTh0b3p3ZXJfQ1JZSDBfd1NrSF8wTE9QN0pIa1NyMUNxLU1Vb0ZGTk5iejRIamxmY3cxQUR5NzM0UzBXeGxiWm5xNEVR0gGsAkFVX3lxTFA2QTI5S2p5U01Oa1loejloUkJYMjExSndKVE1hUVVoRzU2V2dVdzNmUDZUY1N0dm9sZmZOVUoxYlJSeUZMMDI1SWtyTW16dTBuSVJ4bEdNQ3lMYUk3dENzOG14dFNnMXlIVjAtck5pSHFCWVl6b19QdmhlTDd0VkZHNjVEYVlob1NLUVppVUR0bVpBcWliaVZnWUlyTGtPaHA3b2c2VUZBdW1hMG5TQnhFZjNUMm9ib015NDlYVTJXM0JuYTRnT3h0T3VPSmZxa3Q1Y0hSYUJ3MVd6RVlqZ1laS2dETWFVWkV1MXg0MkdteXIzLTI2Tk9HT1lGMDQ4UjljNkY2LWxuLUY3VHlncDY1WGZNOWF1UTZMaTBPd2JuUHJUT2tvaFdxbDdHXw?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": "El juez del 'caso Koldo' seguirá investigando al comandante Villalba: rechaza su petición de sobreseimiento - El Mundo",
+          "medio": "El Mundo",
+          "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBwYXhESmpWMTZ6WE9DVGZHVjEyd1NWMUpPb0V0dkFTMzEybm5xSXFpTzIyMWZMQlc3ckhPRUFsZHFVWTFPLXo1cDF1bzdkM1paVnV5X2xFRWVIX3QydEVPMXZvLUFPSlBwY0hwaWxxcDRORmQ0OGVpSERR0gF6QVVfeXFMTVg5azhNRUlaU2dfUGpzYi05aWM3Q2I1MGlGb0FRNC1meE9qcDhFMTA5TXl3d1Ixa3ZteUY2Y0hXTmxscXVSNmFXb0trZS1lMEZRQjdXMUxJVFNyN1h1YWRURjZOSlZqR1ROb0xxOVN3alFwU3AzRWpTTFE?oc=5",
           "claves": [
-            "detenid"
+            "sobrese"
           ]
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-28",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -120,62 +117,67 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
-          "titulo": "La Audiencia de Madrid ordena subsanar deficiencias en la causa de Begoña Gómez - La Vanguardia",
-          "medio": "La Vanguardia",
-          "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV3B1UFZTVV85dmJKMUV0WXR0bU0zVXNnWHMxLWk1U1VhalpoM1RKUTQ1Yk90ak1OaWFRVGM5dUhvWk1lM2otc3ZaLUREeFVwQmpaN1RrSU1UZkJncng1b1MwczlHclpSeDl0VkFlYVNaMW9peThKd1ZQWEdZcm05VFRsNmw4VDlHVml3MXZJdlE4T2trZWJEaGxURTZObHJQNWxBRkF5eDYzUXZVRkM4dmNMSDVPRHMyVE80RWl6aFpIanfSAcgBQVVfeXFMT21iNEZGVFo0VE90WHN3X3B1ZGZ3VGpTdzFEbzhwb2VIZW82Qk5FWl9xZnUwVjBHbFRkY1R2VnZaVlUwdVFpc0hIWWtsTFNwU19hdnpPSVVxUnFjVGIzd3IxTjJweUhzOWdISjdCSUhudXpweVN4VjYya1o4QVprWFpHbmNlWW51X1ItRXFkb3h4bHppaFZuTG5RaXpfVzZZb3k1YlQ2cEJ2QU9zc2VsdDVhZDk4alpiVHF4VWo0b2k5WXgteWdrbGM?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "La jueza sienta en el banquillo a los promotores de \"Expediente Royuela\" por difundir un bulo sobre cuentas de Begoña Gómez en Marruecos - LaSexta",
+          "medio": "LaSexta",
+          "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOdG9FYkl2dl90eS1MWmx4MTFaSWtyYlBpUTU1Q0hMejkzX1ZtZVJKV2N2Z0ZmY2hjazdyVVNaZ0FpblQwMF9TOEE3b2drdlJCQUYtQ19Fc2VreHNuLU5RN1ZrNHY2VGxDbUtHQUVYZzB3YWl4R2w2c1RGbllBRUgzQ1pqcmtBZFhvdk9kWkpTS29zOWNEbGtzaDNJZEJTcFI4RUk3WmpnOUQ3Ym5KQzJiMGwxV0lUVXA2Zm1jTnlvMXRySXRYNVd5SUJiay16bVV2WUhINlpvS09ieXZDTWVOTnhlSm5QYzU4c196ejNZcm50em5EWDc4Uk92VDB0bU9TSEc4NldsV2vSAYgCQVVfeXFMTlFQdGdVSHFrbXFYdENJV1BLV3laMUxmSnFBbURKampQR2FINnFjU3VkRzdaZ0RjUElUMFNWOWhOUlgwTFFtcjdxakk4QVhaVEJJMUo0UF9aZllvSkZVU0QzRWpDSEZPOWl4M2Z5VDNBVmRELXdlNWo0anYxWmlaaEJHVVNfd3pZUWdxT3d3aEplSWh0MW5DVm5tUmRGd2FiTVItVUlKSFpZNmhmcEF6SDhBVDBqcjduTUJSdjhVTUtGYWxYQnZyZVVPWGlJaEVqT1YxbkNZM2dFYkFFRzhYd3N3WVJIQUt2S3hlaHJ5SEZlWUlBbVhaaXFITHZoNDh6TWFtbGVGV1Br?oc=5",
+          "claves": [
+            "banquillo"
+          ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "titulo": "A juicio los youtubers que lanzaron bulos sobre cuentas de Begoña Gómez en Bahamas y Marruecos - El Periódico",
+          "medio": "El Periódico",
+          "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOem5rZGJGNnZybXdmS0MtTzAxVGt5Y2toSUU0UkhTd09obDQwUkZzWDhMVHlLWGFKRk1ycFhyLU9uNjlQMDRHSWhfUWlwMkxDaHJKUW5RUjRlLThVZkpteWF3YUxPZXdhYVR6d3FtT0ZPSjdLZGp5dmNjMWFWSkZpdDRpUUpvbk16YkdJRWgxMmJEX2tpSEtxTG0tdkotV1lZVWFuWkxPeG11TGF5aHM0UdIBsAFBVV95cUxQVU82SVlZMWZwMmVVN3hFTmRuRThqWG5hY1V2dklKN05mVUcyY0NNNmFvTU1FZlUyaGQ1T01lcUNXX2g3MWdsaHB3NmdBbk94cXlkc1EydmNSdEZjbHF5RXhkYW41VWxMZkh3QXdLV1RNY0lpQkFWU04yajU1TUZQZE05Z2hiV2xYWm5HMFBRODBORlUzbVdLS0tiaTdlN090LXg4UTdaa0pmM0FMZWJBUw?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "La Audiencia de Madrid ordena corregir deficiencias en la causa contra Begoña Gómez en línea con lo solicitado por su defensa - El Cronista",
-          "medio": "El Cronista",
-          "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOd19hLVI4aFpUUDc0MFRQeGZxa3o3Y0V4bHdOLS00aHZkc2JLZkVkcmM3SXJ6cV9WRmFXVTNzSHQ1SE5VRzhnb3FzQnVWbjlTU3pLTHA3dWE2QnlwdEh1Q0tBV19yNVpLMU5zNWxDVkg0WGp5QlJLd2s5WVZ4VjQ0NS1JVkhGVC1pWEY1TzB0Yy1FaVUxMHl1QnFEQ1pRWFU5WXY1eWhkZ2RMU3lMeXpsVjctTk9PRXVfUmVYOUoySHpYNU9EeFZOUDJhOV82cTNxOUQyTmRERHhQbFp5SWUtV0JPYl96Sl9NU2VqcjRkM25hQ0lNbXhXNjduNzBleGvSAZoCQVVfeXFMTndXQUliZGUwR3M5aWpVSlhTUU42YkVVNDlhZTBLRzhPNW9sY0R5OEFVQXpwZUZWcmhhVFE5VzBiMmg2RDFTY0o1TFJnZ2FBWHk4RU1HSjMwd2x4amlYeENvMnVCVjR4a2E5OGIwS041VEN2UVNmQXFIcXBhSldCSWt6bTlZWWE2ZVQ1NTRXV2FudlZETkd3NWQzWlFMWjAtMl84MDN4akdva1VITUdERU90cTR0ODB6MU9TMzVtMGZmOXN0b0ZOczlFVjV1UTFFNHRaaTZUU0pSSzJfeDBJbXFycmYwQkpvWEJpdTl6enJTMFlLTVhQQkttX0dnYnI4N2RZMnNDNS1UXzlha2NicnY2b1draVJ5VDhB?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "La casa familiar de Pedro Sánchez y Begoña Gómez: luminosa, a 15 kilómetros de Madrid, isla en la cocina, piano en el salón y decoración maximalista - Heraldo de Aragón",
+          "medio": "Heraldo de Aragón",
+          "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYXZmZW10WmxnZ1dTNk9xdENydXl6WWl3UVZsNmJwaU10YnJsbmoweHRIRHlZZWRicWo2YnQ3YUVBeTczMkdfUmhJemVUQUVfS3A0OE1XUExCY3VxSzZvWkdVQUk5VHBPcEtGYm1rQTcyUkdtd0lqMmdYMmxQTEZRYUZEWG9iU29wM0dVUlVjSnNIVm53UkZsa0FNTElxVWRGRWNFR3dWRVpqZXFOano5MGxWWU8wRGMyOV9ZeVcwYWFCSlZ2RXdKVUlPNWpRQzZlNkQtS2d2U09MT04xV2gtbTNtWVdSZTlCUTJKdmk0Wkt5eHIyLXlDOWdIX1JGaWg4WkZQejVudjRpcVVXbnfSAZMCQVVfeXFMT0NzTlhHckE0S1VNM2JrbFV4TDdNVTFfRmJTTlUwUWRhR2VWMzJNMFFHZUd1eDRXM09lSmI0aFpUUlFUd3g3ejVCeFBIemstVVdiYXFTOHJ1NUE0ZHZ4bzhQTlRPa29jYkwzajJvbWtrdkFvcERoWUUtVTgxd0tsM1FxeVFkM1M4anlSRzNZd3Z4bGZDTmtxY01rWUVrbm9Ca1d0UW9rbDB2NlJ5WFlYNUltOFF0UmE2WFFtNUIxV282NU9RN0dNaklycVhya2xLbXEzNFRDcGRUal8zYUl4aHQ3azM0S1M2YlBPU2NkRUQ5VWFBZnN3c3JqS0JBQmtwVEp2NlVROVN4aWkxNzVLamVQUTA?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "La Audiencia de Madrid pide corregir las “deficiencias” en el sumario de Begoña Gómez antes de señalar el juicio - Diari ARA",
-          "medio": "Diari ARA",
-          "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV0FTdkY1NFNveGtaT1JwX1NtTWFWVnZaSUdJOXM4Q084amduSDJkNGFKM2RUd1ZNa2hFdldMSFhnRXN4TG1nZ0NxaFJ5WTN1TzJzZW1lZXZFMUJHN1luMEpfTnhwM0ZRWnQtYWR4RVFSRUFfOXMtYXdwam82X0Nmb1J5OFlmUi1ydGdLM0FRQm1fcGFEalQ5SjlnV0hNVnFtbmMzS0R2NUFoYU1OdjZoaHpObGFkOFRWY21LcGlwS3c?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "La Fiscalía Europea amplía la investigación sobre los contratos de Barrabés - Elplural.com",
+          "medio": "Elplural.com",
+          "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaFRGSXVrTGlpLWVzdHpMSU1fdk1KZjBnZXd0aGxrMnF6QUx2cndJSmwtQkxMVk9PVTI4bGNoMmRTNnRyWGlEVllSeXVLRFB0dWNJakE2NXRReUN0NHRpWXhTMHVJemxyMDRjRFRFNVRQX1ByYVBjWXh2WGZJU29vM2I2blptUElFeDl3V1VrVWxmOTF3Z3Jnd2RwbXR5ekZqRFp1UVpCVVpISTVOd04yN9IBtgFBVV95cUxQWlA1ZmMwLVFpTC1YMmF5SlpZeVd0b0lQX2FtaGNNU0dvcnpCcW40WUlqcDVDR0JwLS10c0FVcVFaUmxUcXUwekt3Njk0MHBHMlpZT3ZUcWlobmtjNExjTnB0azdrcnRrTE0yN3A0WmlhR09tQ0FtSHZ4WFUyZFZROTdMLTJac2t1Rk1udjZ3bnlPX0hOZEM3Yi05Y1ZKLWJNZXZHY0JmWXhVZ1VfUWc0aFN3RWNGUQ?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "La Audiencia de Madrid devuelve al juzgado la causa de Begoña Gómez por las «deficiencias» detectadas en el expediente - La Voz de Galicia",
-          "medio": "La Voz de Galicia",
-          "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQeklQVUZGcjdqdXd4OHBVNTU2NDFxQnNrTTlJcXdpbV9DTFF0QnM3MkRNOFNRQlp6bU1oUzg5MWVHc2w0bEs2Y2J0d19rcVhmRVVjdjBrQmszaTBuTzlnaVpjR05ZN0JjclhHOEpVcGE1SWZuWEk1VFpSSlJXX3ZKcFVUUkI2cjNjSFd0V1JoMi1hSDBVWERFNXFaS3F3MGY3MWhHdTVpUlZaeEV3OWRfR3BVcEs4eWNYVXBNOS1IdEl4MUQ2SUlQeUVXc0RUU0l3cllqYkNiZGNJRGtVLXRpNndyNkY2ZDVtYnY5M2E3ZHJJTmZVYkMtaFN0eUFzVTNW0gGcAkFVX3lxTE1CNkJOQUlmLTdDc1IzVkhXbDJsdWpYN3lSaE43ci1vbEgzSVZ1ZGZqNTQ3V2k4Q1lqVjR0Ym5pdFVabGVDaUFzVzlXWTJDZnpWNjNyWVNCYjlxSHpScWJOU2RTRkI2ekNIVHROQkM5dVg2aTV4TlIwcW1wSncwXzdHaHpRMWN5TFgtbW1oaGNCaG5sYXNnOTlkXzV0eUtBanYyS1h1ZXM5Q0FvWWVvU051VlZ2MlpNeV9CN1NOSGt3X25FX29ZMV9UcGx5dUZaRDNDaGVZa1Uwb2MtWFZmempOY2pHcFB3R0hhZVJjaU91Tm1PTWFhWHpmUnlPbGJiaElxQmJUS095V3BoYTV3QmxNMXprc1RvSHRTWUty?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "Exclusiva: Begoña Gómez será contertulia de 'Horizonte' junto a Iker Jiménez tras salir de Moncloa - El Economista",
+          "medio": "El Economista",
+          "enlace": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOMGxOZENqVEZDVFcyWVcxbkR4eldEa1dEMDNZRkhHeUVLa3poaHd4M19ESWxUQUp3ei1wdUJrU0dWcGk1N0RkX08wdndNZXhsMmNIT2ZfVWdkVzljVHhiWjZmWGc4UnpYSnFPZ0pkSFpkOGNSWnM2SVJXNjVZMXVxaGhFd1BnU0xMb3NFWndWcS1Eb2xCVnk2Q0ZOZjZuQUswem82Qlc0TDZOakhSZHUya01iV3psTk5XbkhYY1hfSHJYRUd2QUxSWVBSaWhSZGZfYllIalVDQTdpNktuaGFIX1dzcXpaM1hSdkM4NWp3YmtUOFdtSmlLTS1QM1VmckRLSTVVUNIB7wFBVV95cUxQRUk5SzExWGYxcVZKOW9TSjJ0OGlURlRsQkZJeERTZmk1ai13eDJkQ040cDduOU9fbVpiVHdIdDluMWZVX1NGUWF0QzQ0WDJzbUl4bDhGNG02S1ZaUnZhRVNkeThDczM2N1RGa29sSVV1THU4WjI3VVJZdDF3VWhmbGRlc2FVcEdFTE9DREl4UGpOeXB3TGVHdDlyelhHUXQzT2lJcVVsc1VlNmQtMjZSUmxnMXJpTnZoZlF4Nk1NaG1uRjU2Y1VtREpKRTFPRTRkZlB3SGRQRDZuX1R1ejhQUTg5MmdvYUxabm51LUF6dw?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "La Audiencia Provincial de Madrid detecta deficiencias en el sumario contra Begoña Gómez - Diario Versión Final",
-          "medio": "Diario Versión Final",
-          "enlace": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU0NETDlNbFZzZ1dmdzJXZjNfLUs1WTB1X0tGSTFaMjc1YlpIaXJiMXNEc3FWQ3lyTGFwaWk3T3VfY0VBdG1oRmhRcElDb2NGSEk0Q1NIVzg1c1RxbnlKYjdyMnVhcHVuWTVjcjR3T3NISkszUkJZeGtQUFFXbFZPVWd0czFLRXpONEswWGNINnFJYWxSSzRScVVpc0RQM3JfY3FUU1JELVhPSFB3bVQtOWpvYTlMNXo2NXppN2J2NzlGQmI4?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Madrid court remits Begoña Gómez case over procedural 'deficiencies' in file - todoalicante.es",
-          "medio": "todoalicante.es",
-          "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMjZmRDZRTU1pVXA1MlFRV21lWXBCd1p4aW1VN2JqQTVUVWN0d29ORV8wU2NlZFZ1TGtEc1BEbU1VTzNVTWlrNm1FYUxyb0NxUGx5LU9TTXZNVmVzbVZ1ZFBDLUlTOVBSa010WDJQYy1icHVPQWtzM00xVXp1WVJLMU9jbWVnMzY5eGJZa3JR0gGTAUFVX3lxTE5YVnZUdFJQNUJKeFF6Z0h3Qi1wYm1LbkhOVmtBd01rMi1vVkdJbEhVeHhIckRLLUoyS2Y0YS12NmpBX1kxV1ItUWRITE84eUtudENKTUJvUng5UHdjR0gwdDJHZ0lBaTNHSHpfd2dFVHlQOU1xVWNKallGZ2lBNGNkcmpmUmh5dGVSSEw2enZnZHdNcw?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "El refugio de Pedro Sánchez y Begoña Gómez en Navidad: finca de 7.000 hectáreas con helipuerto en un pueblo de 5.700 habitantes y Bien de Interés Cultural - El Español",
+          "medio": "El Español",
+          "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPTHFUZ1JfMWR2NjhEQ0pOLThrVFM1bjU1RlE1U3c3dEp6NGdtSVNzbjdXV0RpT3NnOEdYZnVkakc3ZXZjdy04NGN6SzUzaUtCUG9SbWJsM0xTT2NacjVnNWpST3MtQnpNR00wVnEyeEZjWmtfSVQ1aGVxdXNhNmtfbktRWmJHd3NReFk0WnhIc05uM3JLZTBxem12eTBMb0RwSUdIbXlLR21hTXBBbWVvaTd0VXJaR2dTa0VRLVVidE15Tk5lZXc4MTVVTkZKS3hzTGpCVFlSdnVRR3lyQlVFRndqbjQ0TU5fQnc5eWJ3OF95QnNIOThQeG5iNjlWRXpLc19N0gGIAkFVX3lxTE5wODZHQWhua2pwcjVZZ3ViajNJRm5tMmJ3VDJSSFVvSkVDcnE0U2JQeU5xSFY4a1NqTkZwcWsyWV9HSHlPTUZ3RWtXeWVGM2lNNlBEYm5sLTZRamRsb0hNd1l6T0E0N3dnVkxVdG9KV0hRM0lpdUJ3bXY1ejgwLVhueUktbm1VYVV4RW5vV001Ukl4WXpBQ05oZUxlRkRDSWZNUkRvWmdBNm9qNU1VSm5DOUx6VFZzSzg4U2dxS3dzT3pYVGwxZGdJTTFfSmhSLTlEOTdFaS0ycndyeENTR21aMEJoLW1NSVNKdGZzNkc2YW90YzF2ZkhWRzRITWFvWUdORWFKUmJEbA?oc=5",
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-28",
       "posteriores_a_revision": 6,
-      "revisar": false
+      "revisar": true
     },
     "david-sanchez": {
       "consulta": "\"David Sánchez\" hermano juicio",
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-14",
-          "titulo": "Badajoz abre diligencias contra Gallardo por el amigo de David Sánchez - Estrella Digital",
-          "medio": "Estrella Digital",
-          "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR2U1dGF1cC1OeGxXaFJKOTlYMWdrNWZTMUtGcHlqcVFQYjZxQUVDbHlrcjRVOFJ4YkxqQTUyVlpUM3BNMXlldUtlNU5xenVnRXFoYml3T2pRc2RVRDByelZlcmF5YVl3ejhncGhycWtMdWs0b1o5N0xzYnpFRmt3bGpqc1d2eXVHZURKc1lTX0tmdnhVUTRuZnpyaTg3cHZ2NC1VbExvX0FvWFRPQ1BkRU9wcDJEaXVYRkZNT2djRldNcXdXUzNGdFB5MXhUYW9sVE1qMzBVT0tuenJCVUNhLXpSTjJrNHJRTllNMVpn0gHzAUFVX3lxTE91enBCVDJoMlc1QnZzNGRjOHdiVWtZbG9Ra0xkYXpZM25MOTVFWEo0NUxhV3NIdG1tN00zZ2FwYVdnaEsxZHQ4azE4R01Iem5ZeklOenRxdlNtR2pqcGhmY1h4TWhjaUVudWxyN3EyN3h0bGZGMUtQVjRwSEFFNEVsdGpVa2d3TVIyUGpLWWt1cmN3V19zTXNBanJuclNYeHV1R1o3amFTeHZlamdmNC1LUmwyUzNSSDBPT1F2dDAwU2xoYUxvYWFSRjktMjJNVHA2NkFKdEs2U2ZnT2F1b0VqRlJaMHphdEg0Z2U0M1RaUVphZw?oc=5",
-          "claves": []
+          "fecha": "2026-12-22",
+          "titulo": "El caso del hermano de Sánchez, cinco meses después de la condena: los recursos y las nuevas derivadas judiciales - Vozpopuli",
+          "medio": "Vozpopuli",
+          "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaHVBejNkZFVXLVhhaWpSc25fVlVLOFUyTFZCWDhVWGktdmx3cnpjRWZKQ1psY1otek5yVlFCNzZBRlA4MHdhV1RrWlF6c2Z3YVM4OWpJU1ZZN19xY2dUNWtWdDEyVHVhQkJ6RU91ek0yMEE2dEplbVd5emZOSTA1aExvclpzdWMzUUsyQkdqZldnM2tsTDJodm1WS1FhT1hYWmRJQ0ZFdlZxZmJMaXN3aHY1RlVKS2ZjQ1EtRWpPWGZCRUZIY2lDMkswMTAxd3hVSy1wNzI5Tm5nM3NoZEROLVo3VWdZVXpmb3dwMlowZ9IB9AFBVV95cUxQWHc3ODZ3cjR6TUJxbUZ2MlJ2TFdwemE0Nm44YkhLZ2NHQlpZLTN0cG5va1hMX1FuRy1jaEVIQlRzYVRsR3ZQeDlrWWpvZFRFV19jblhSR3M1UEg4eUczS1RpdVRIVTJNRjdhd3QtV0tmWXV2TFRIUkhKQ3JSMktlS0RselV6Z2dTQU5rdmxWNkJIc0FYNmN2QjR5cXloSWZ2SlZfeGEwOVBXbHNaNzUxOWpQTy1wSGVmdGZMd3hWZ2ZrNzU5ZTBiNHhhamFYc3VvRElkaFVVZF9ZSVhpRVVSQm5fajlCQzZwLS1keXJNZ3o0Y3Rk?oc=5",
+          "claves": [
+            "condena",
+            "recurso"
+          ]
         },
         {
           "fecha": "2026-12-14",
@@ -200,9 +202,9 @@
         },
         {
           "fecha": "2026-12-14",
-          "titulo": "Un juzgado de Badajoz abre diligencias contra Gallardo por el 'hermanito' del hermano del presidente - Hoy",
-          "medio": "Hoy",
-          "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0lNcG56ak9UYUh5WnhWa0xpU1d5UFUyY1JJa1BfSllMc1RyM1hodmYxQWdvSHhLOFZubkRIN0I2UEYyT29kRnJMTmRSNjY2T3dBU0ptWUM5aHE1dmFNUDIwVlZGWXhaUWg3Q1FHRk5Ld29sLWJBNkhsTUw0NGROZWlpOVZ1ZHBYdGd3UUluSEV2SUJlZXBHV0UwQ0x0U1pwRkdQWmZKbjJxZzAyNkNjUmw4QdIBuAFBVV95cUxNNk9YckxqNGxoMTA5bDZWaWlfc0FULUQ1Q0pYRFlDS0NrdzRuRDh1MVNULWtoX1M4NF82QTZzdTJGM3YxRzN2elMwb2hZdW9nVzdRQWZHZVlwUnhGbDloLUxnM0FVMHFOQkdDNFFWY2hsanQ1ZlV5aGVSeEtEamVaaFZId0NNOU5yaUx1S2ZmWlBoREVVNGhFbElNNURKTi1VVnVDeHh3Sy1IMjZ1WW5NSlVpMlZyNkRt?oc=5",
+          "titulo": "Gallardo, expresidente de la Diputación de Badajoz, niega que se contratase a David Sánchez para \"congraciarse\" con su hermano - La Razón",
+          "medio": "La Razón",
+          "enlace": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQXhVR1RiUkkxOGswNEtoSXN3dmxrbFlZal9MWEFOQkFGYWRJZ3RzYWVvTVVDSFNLRTd3OTMzaU5XSGE2RmNWT0ZyWUFRS2lCSGQxVld4RWgzb19nMGFlYkZYelZZRFo0eUhBSExENVhybDJiTE5pb21ueGJEMDhJZE9JUl9KaTlfUVZvdTM1MEJYb1UxdlJSZmktY1U1WmJNSk1TNS04aUpRQzBSODVYYkNiYXptclpCX2x2TUIzREdta1lickZCU2pELWdhRmNHWk5fV2JVSVpWNDZRb05YSlhqSXVJaXRFOUNxem9FSUd6ZzJxcEFB0gGLAkFVX3lxTE4zRTI1RFVhRjV3QXlZbnlmbEFWdURkWVRXX1hRazZuaExJT0FiY240eU4zZFJNLXdYbkpCSVNZNXRlUkg1SFY1cG11NnNsLTJMeGpia05CZGpVUjBnLVpyMWNXS2cwT29lWFhlQ2NkTTExeFh3M3NyYXFwWjU3REluMXUtX1Nja0dsQzJnc1k1aTlVN0czMmFkQjFMdmRJa2hQcER5Q0czb2NXWmdpUG0xSUt6N0FtZWk2a2xTWHFzdkg3VkxxYzJMeEpLeEpYSktQRF9ZTGdnM1IyamtKdHQ2OHBXdVlQSXo2U2Q3VF81MmJIVlg3NF95dm1ndFlUaktXbEVjYU51SExkdw?oc=5",
           "claves": []
         },
         {
@@ -216,7 +218,7 @@
           ]
         }
       ],
-      "ultima_noticia": "2026-12-14",
+      "ultima_noticia": "2026-12-22",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -247,13 +249,6 @@
         },
         {
           "fecha": "2026-12-16",
-          "titulo": "Quién es Jaime Salmerón, el joven testaferro de Aldama: estuvo en busca y captura y la empresa investigada en el ‘caso hidrocarburos’ le reclamó 1,8 millones de euros - Infobae",
-          "medio": "Infobae",
-          "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNS0s4MUloYklWblZxSzVITDk3bHBzX3ZxTS1NcjZfZzFkSVRyYUVOTEU0WlVYZ1N1dUdLRVM3bUpPaHBHRmh4UC1NSGE4cFRESDJXeU1LNkVWRklVaUgxS09fY2FQVGhwbW43c1FENEF3MXF0ZVBzcnMyYXpKUFRUWFNNUFVqUUtWeGEyR3ZIV1RnbkF0RUhGTzBpbzV4bl9pNG1yRDVYeU80b1FnY2FHbXFXbFBJYWUwa3lJQVdscnFLNUhia19QVzRURnhJS2JYMGNzaXdwLS1BU29PanFMNWhWd0RlWk53TW5fbjFiQzVidEZrUzZRbnF4MXBBbmVkdDNlSWlHNGVjdE1PZHQ4b0h0UWxZRmsyVWN2VEZHaG1Wa0Z5ZXpQTTl0R0rSAccCQVVfeXFMT1YxRmNWdHJoWHhpcl9EUmtqUDNUY0JJSXFVeXdPUWdFSnFYOGVQZXBnMGRBV01ZeUZsMkNuZXBzWDlZSndnN1ktbHlxSDVScDRYbk5CYWctZ1VBcHZKeW9Ib2w0Q25ISHRhQjhyd2taM1VaUnRuT1lLclpfUDJnSTl5WHQ1cTVObzUtaEtSMzVvWG9pX0J2czU0Yk4td0NCeEJXLUsyc2pYMG9NaFRuWFlfUnNzczJMeThvNWYyOEJkUm02cGdGd1FkNjhXMW0wQ19udGpPYzJrcXY0MWNJTklJb19iSmh0RFVFNHRRdkFKbUwtZU9DRVFCSV93RVIxRElXWGdDaHhQdFp6YzRDRGVHczJkTldUN2ZvTXlPTFdjMHdnYVRNbmVtT25Xc3BuWWF4Rjl5OHlYamZtMFlLYjdPSU9pNHo0?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-16",
           "titulo": "El presunto testaferro de Aldama declara en la Audiencia Nacional por el fraude de los hidrocarburos - Diario de Sevilla",
           "medio": "Diario de Sevilla",
           "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM1VWZHVYZ2JfSWhDWDN0a0VMQkZEbEJ0Sloxc3RZa2syaFh6UWFYdGsxQjIyUWdkRmdQU1pyQ0U0WXRQQWkwX055WERnS1J4SHY3czVjMkxfYnU3Nk9zTzdnOGhkVktkYXJLVnJFM2MwYVo2TGdqWTg3X3BOdDNwYzJyWjhybU9hNGotYWQ1bWd1d1luMC0xS1pYN2k0S3dqSnfSAacBQVVfeXFMTzFtcWUzajM4QWNDLUI1UWdZdW93cDJPRVN4TGd5a3hqSnp2a0dZXzF3aTEwaWRaZEd1cGE5dmV5SU0wcV9IRWg2dW5fYzVIOEtRenlNWXJwaE13RXpFUmMwai1OMUZIbVJ2Nm9KSmpOdEJ3YUwwbGpDLWc5SF9aOUFzWDZLWW8zMk55X2h4UTJmNkVFSDhnVFRMaTNWTlQ4Vkc1MmpWdEk?oc=5",
@@ -264,6 +259,13 @@
           "titulo": "El presunto testaferro de Aldama en el fraude de hidrocarburos declara el lunes ante la Audiencia Nacional - Diario de Santiago",
           "medio": "Diario de Santiago",
           "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObEo3ODVib1NnZE5VMGNkbFFtLUVwNDhYTWdzUVV4cTJham5pcHJxS0RFdEZXQnVqRDNYVXBOUkJHV3Vfak1kNTNFT29ka3RNVXdKenEyWjhzeE1UOGZJTUMzVlRlN0FfSHJSUURaVTJ5OWMxckJDYmd6WGMzLXFwazBrMEVEMDg1SUsyd2NRZUhKdUM2X3FQTF9yOW1DelRScm1qOWwwaVpLMVQtTG9UN0pseDh1VFZMRVJtWHRzcERPVkZBQzJVZW5LaFZGWkFTYVRSbENLMEh4TDZOMFM0?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-16",
+          "titulo": "Quién es Jaime Salmerón, el joven testaferro de Aldama: estuvo en busca y captura y la empresa investigada en el ‘caso hidrocarburos’ le reclamó 1,8 millones de euros - Infobae",
+          "medio": "Infobae",
+          "enlace": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNS0s4MUloYklWblZxSzVITDk3bHBzX3ZxTS1NcjZfZzFkSVRyYUVOTEU0WlVYZ1N1dUdLRVM3bUpPaHBHRmh4UC1NSGE4cFRESDJXeU1LNkVWRklVaUgxS09fY2FQVGhwbW43c1FENEF3MXF0ZVBzcnMyYXpKUFRUWFNNUFVqUUtWeGEyR3ZIV1RnbkF0RUhGTzBpbzV4bl9pNG1yRDVYeU80b1FnY2FHbXFXbFBJYWUwa3lJQVdscnFLNUhia19QVzRURnhJS2JYMGNzaXdwLS1BU29PanFMNWhWd0RlWk53TW5fbjFiQzVidEZrUzZRbnF4MXBBbmVkdDNlSWlHNGVjdE1PZHQ4b0h0UWxZRmsyVWN2VEZHaG1Wa0Z5ZXpQTTl0R0rSAccCQVVfeXFMT1YxRmNWdHJoWHhpcl9EUmtqUDNUY0JJSXFVeXdPUWdFSnFYOGVQZXBnMGRBV01ZeUZsMkNuZXBzWDlZSndnN1ktbHlxSDVScDRYbk5CYWctZ1VBcHZKeW9Ib2w0Q25ISHRhQjhyd2taM1VaUnRuT1lLclpfUDJnSTl5WHQ1cTVObzUtaEtSMzVvWG9pX0J2czU0Yk4td0NCeEJXLUsyc2pYMG9NaFRuWFlfUnNzczJMeThvNWYyOEJkUm02cGdGd1FkNjhXMW0wQ19udGpPYzJrcXY0MWNJTklJb19iSmh0RFVFNHRRdkFKbUwtZU9DRVFCSV93RVIxRElXWGdDaHhQdFp6YzRDRGVHczJkTldUN2ZvTXlPTFdjMHdnYVRNbmVtT25Xc3BuWWF4Rjl5OHlYamZtMFlLYjdPSU9pNHo0?oc=5",
           "claves": []
         }
       ],
@@ -276,51 +278,53 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-20",
-          "titulo": "Rebeca Torró acusa al PP y Vox de corrupción y recibe un correctivo: \"Tus antecesores en el PSOE acabaron en la cárcel\" - ESdiario",
-          "medio": "ESdiario",
-          "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNEZPcXdQOS1HZldYNVpKT1h4WUd0Xzc5MkZtajBNaVFDMzVLNDgxeTE0UzNESkh5MzdRMGdBNy1uaHZHa1VkeTdUcUNVMlA3QWpMbDBFbXlhdlI0ckNvdjduTkx4Sms5Vm5LeTdFVGctUTY0SXVBb3JOanRGUTFXQVJ6V092Q21oWTB5V0ZzZ0J6THlseHRXONIBngFBVV95cUxQRHNPNi1SR1V0LXZhdmRUSTh6WWMwXzcyRmZwSXYwOEcyRUF6QkZUM040MTFVTEhtTTZwTDBvTm1VWkdaeWFoaDZOWjZEbDR5QjFKLXRkNURqeHZCU0Z1T1ZWYi1KZ0lUb0FZWndZOEdOaDl4bHFzVFRTdG1iZkFrRU9SQ1RKaEFHWF9ZODFORnZtNUVKRkNVb1dscDhJZw?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "Las segundas oportunidades de Alegría a «Zapatero, Ábalos, Salazar, Koldo, Cerdán, Lobera y Gómez Gámez» - ABC",
+          "medio": "ABC",
+          "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSG1tYnZZUXFzcDIwck82OVZtRldyTGF3Q09ZRzl1cER1SFBMRFFHSlRrMWlNMjhMMEJmbVV1ZUNZV2hpSVdLakJla21DU3V1LXpROWxPa0w3WkJmT19jTk5tVmJSZ3BYU19CZlBmdlV4bFg4a3NmU3dQVnRIczRJNVl0c0s1Z205NFhJeDA5SjBKZ2xZOFU2Y0hEcUVPckk5dnYwUGIwVkxLVXFzSzhkamtiaUMyeUnSAbwBQVVfeXFMTnVTSGwtM1pBQ3B2RnF6cF82MTVCczh4UVZRM1g0UHZIbnR1b0thU3ZoVjV1cG1NdGVyYlZ4YjdhNGFzRUhQNng2ZjVBOTMzbzNIaVpUcVBWUno0OW8wQ2NScTFLRWo1VVFSdGJVMlpySWJwamFhRzNlLXhPS01VRmN6d05TclN3X2JvMkJsUlJ0RVk1X0NRajI4dy1QcXZYbEpob0lxYU4xZVZ3N1g4MWltOEtMWTJVX1hlWE8?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-28",
+          "titulo": "El PSOE infló un 30% su financiación privada al incluir fondos de origen público - The Objective",
+          "medio": "The Objective",
+          "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamc2TWZpYVpPcklnQlZBWDFYdVo1SFBobjFrbnd5RThFMVJwQUNUcTBCbUtpVWZaRmtfYl8tVVRMZE80NllaSUREU3lmSmNsVkwyNVdzazNuUmFOSlVfX0RmRlJRQ0hyWmFXS0VTVzM2R3loMDMwRmVJRE5WTmZyUmJmSUcxcklHY0l0bVdTeDJwdGdpdzFZQTRn0gGfAUFVX3lxTE00aHRqVUNFdlRDNXpZOHlXeW9TMUwwNW50YVlydC05VDZUQXlKQmY2SFlHNHUyVV94RTJzektCT2hJRVdGRHVNMlAzVW1vandnQXpnbU5iNm5GLTAtejl2UHh6aHZGUGlVTFQ4cUFvczFfaldQdVY1Vy1CQi1heEdpcUtNRmlyQjdtYTdXZDFaM2dhcmJtdGM4dnZwM2lrdw?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-28",
+          "titulo": "La causa de su ex número dos multiplica los frentes judiciales de Chivite en plena renovación del PSOE - El Confidencial",
+          "medio": "El Confidencial",
+          "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcEpVYlFhUzFoZDBTUXBtZ2lBdmxlaGR5MUYxRXI3Z1A2WHZESVJIZEhtUU01dk8zOG01UmFNb2FxY1p3cXJvSEx1LWxKTUZ4bEdkdC1lSzRJUkZfUENDY25PYmowVUpIVnU1aWRoNWJhUHMzd0FFS2xuZVdmQVRLODNvTXNPNEZzeVEyaXJzenJ0bUJfdFVPR3FxZUhDNHpLVkluNGZtb1k1V3BubDVxVlBHZFdvYlBRS09fZGo2SndXZ2J3S1dGWWo2MVRGbUdaSkNEM2stSG01c3NnUkc1TmFZM09MMzNwbXhrTmxwTmkwTnJzQmNUV0V6bw?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-28",
+          "titulo": "Tezanos, Cerdán, Salazar, Serrano y Begoña: cómo el 'Manual de resistencia' hundió a Pedro Sánchez - El Confidencial",
+          "medio": "El Confidencial",
+          "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMHR3NW9YMlRDUV9BalJmckllaVFzUzBldkFJa212RndpM3lHbE1faUN5Z05wVHdlRUwwY3JydlpxcmFRMWZRbnBPOHZyaFlibG11NjU5RVFZb0lWU2hNaGZST25HNVc2cFJFUFdCUk9ZcmVaVTgyay1wc1RPb3EzckdaZnFvSF9hV2ZjZTdmYld4b1JuMEltZVNNZHJDS2c5QmFqdUZVd2dmSmxnbkZaempDeVRQTnI2a29qSUNlSzAzTF9KdUxFUjBRc2l6ZGFLOWlUU3dmWlJpdTRZeHZXRE1VVm04ZGNXdk9B?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-27",
+          "titulo": "La imputación de Sánchez, más cerca tras las declaraciones de Leire Díez, Pérez Dolset y Santos Cerdán - navarra información",
+          "medio": "navarra información",
+          "enlace": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObmxtUmU4WHBmT21mcFF3RG9td1gyc2NEM01LRGFJSUZJVEd4dmhBV1dGV2dKcjFlcWZWSm5vRWNTX1ZzU3lwZUI3T2lRYmp2NkhhYmRvNGg3OG5tQVN2aEY2RDAxbFFNZFZZSUVsUVhtQ2tVS0ZJN0RYd3J1TUVHSHlEd2pUVnpPUEN0QjM5aFd4NHI1bDFqMzBpdm8zem5ZQm5RamN3am9lX0hGemp1cHNEY1k3eTYyTGZibWJCWFdab2JYZzNoU3ZiR0I1cm5BRHJrdG8xZ0ZLbFRsTkE0?oc=5",
           "claves": [
-            "cárcel"
+            "imputa"
           ]
         },
         {
-          "fecha": "2026-12-20",
-          "titulo": "Los pasos para investigar a un presidente - Diario de Ávila",
-          "medio": "Diario de Ávila",
-          "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONHc2aVdvNnNnUTNQQW5xa25rNW1LV3V4V1ROY2Y0N2FLcWpONlFDdnVub1llNGFCbnlWUVBUYjRodHdqQWVqZ2l1enlOZl9aVkVsQWZrUkxraVBpYVV2TjlsdnZYemdUVkdORDZNM1ppYXNLRmZ3dzM4LXVhRmFaN1FkZEpTaXhTVEZEME05NkprZ2EzWVNRSXRPSGpWSlRBY1BEQ3pZY3psWUxHVllkTnlYVEFzTThkUXcyNkRMZw?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-20",
-          "titulo": "Los dos días en los que la cloaca prorrogó el sanchismo: Dolset convierte a Antonio Hernando en el eslabón clave - El Español",
-          "medio": "El Español",
-          "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOU1F0d2VNc01takgteGdyM0hCQzdMazY3cG1OYzh5eUw3VDJvOG9QbnRyNWxFY0s4RFZxYXZWaWVydjRhVDJpX1JrTFZUODdnR25rcTM5M2VCQ0tkREtGc3VhelNqU1g5dUlnWVpGb0VNaGU3LUw4VVFMdkliVS11VnkxUG5veGJBQWhuTkQ3UC1SX0xubDMwY2t1dGhaczNOcEVOcDYzOFV6eThxREtIWjhvTFNtd0t3cTFxcGdTaEZoMll3ZFdqZ2RqaU0xT3B6RmhMOVR2bW4tX1BZb1pQNNIB5gFBVV95cUxONzJYQml6ckVZWVg1czh3eXd0dlBxOFExZzB3MlRWeHBfUnY2eFpla0VGV1VZOTRtUzVrMXZMR3ZOd1BtdzB6dDVnRHlUZXJnelVGWk9FeU1oNUszaFFnQVpkVHhMV3NkX2RlWUdDSlJuT004b0t3UHlfWnBEa2FmdmtMMjVta19udnVOaEVaUTJ2U05iU1VnbHQ5UXoxZGJlS0Q3VGVOblduZE5yZGllQk52X2RiUkdjdEE2VjFfUVVKSTNJbXcyeEVxazJxYnR6cWxEejRFTmJXZmxic0wxSzFmdlJldw?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-19",
-          "titulo": "Juanfran Serrano, que fue mano derecha de Santos Cerdán, anuncia que deja la política - Canal Sur",
-          "medio": "Canal Sur",
-          "enlace": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT2swX2FRLU9mMllIUERJLUpwNHNCN2NFMG8zbTlBUThiSVJaVV9LNWM2aUVQQURLdkJaMkRqTTk2Wk1PUzJWVWdFMmZwUHpHZXo2SERXdUZXamltQWtWT1RRQ2REZ1ZPMU5GZHF1OXJteWl3aGF5MmVLR0xtdDhsc08yS2l5LVlHQ2h3d3JEa0ZadGdRQ1JLY1o5SXAwSlRF?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-19",
-          "titulo": "Chivite da cobijo en Navarra a los ahijados políticos de Cerdán salpicados por la corrupción: de Juanfran Serrano a Alzórriz - El Español",
-          "medio": "El Español",
-          "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcXY2ZFlkM18ySzZadlZPTFFsb0dpWTNNX3l1WkpBSGt6SDA3YzBLcm5ia1JSWFpnYlJBbUl2MW43bjItanFoY3ZpeS10VHZwdHUwX0otMU80WTFPZDRCdW5QSThDNTFEY3pBMDdkMVZ5dWoxX0dJM3RnaVBxNDRkY1dVR05pVHhmLTJraWV5cXBnRW84S3gxRVBRUE5La09WU3VCUkVpMnMzNkRlRTZjdUgxRFdzSnhydzE5OV9SdGZWRWdsX1YzMGJEMmNmMDh3cUxaQzREQWdDY0ZXRDgxaU9mc0RGUFJkRlEwWlh6Tl9UbVctdU16V21icnJ2cjNy0gGGAkFVX3lxTE0xRm10QUVMb2FwdGFyQ3pDZF9idHhRS3l5RGdsNlZCbktkNV8xQTlCdVgwNjdDZlFha1g1RnRSOXRLbTJQY2drMFJLMGczLWRXWF9kTDVhcXNRd3FxSVpvcU50VXQyX0N1NTd2T05IbE5mdnh3djVDeTh1WEVITjFHT2tiRXRTaHVONmFzQ1JJZWU5dDJWT0tKOTN6Q2ZrbVRVYXQ1MzJQNzlWbzgzR203TjBfTjJBaWQ2NjFzQm1jaVc4V2Z2LU1ZX2Q4SkRWQlAwa1M0WEZvRHYyWUQ5cDV3cmpOdF9xTlFVVzlHN1JILVZQaUNuVHFfN2ZvY3pZYTVYX0NsTWc?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-18",
-          "titulo": "Deja la política el diputado del PSOE Juanfran Serrano, la mano derecha de Santos Cerdán - ABC",
-          "medio": "ABC",
-          "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdi02cXM1SDlyQ2JFMUxzQlB1QUtiTjI0Xy1kMS1zNHljcnUyYi1GbEltaU9uSVZFVUFOR0Z4QXN0MzgxNDVZZHdhbTdfUEFBcmFFZEp1VXRyVFZLVlNVcjFJblRhQUMtX2FzZ0pHVU5SRnh3S0o1Sy02aTJJWDZaRDRjSk5NYmZoaDJGcm5QSXBpSW15WkpPY25Vd2VTUUHSAaQBQVVfeXFMTlY0VERLSVBZdlc4YzBUdUxYSDROVTEzRFFHSmVoQ0tVc3N6aVdpMlA2YVRkRVBQc2NjXzNRa2toVEQ3QmQwQk9ld2xGLVRTbi1ieHFIM09NQVFMbkRBQ3d1dVdrQXZnQUF3T0JzNmRoNFpxYWJ6Y3huMmdrVldSVXRBRDlNemFmOTJEdVBSamJkbGxfa29DcHhZM3NWck9jdlJwSTQ?oc=5",
-          "claves": []
+          "fecha": "2026-12-27",
+          "titulo": "Justicia habría frenado el acceso al expediente del indulto del perito de Cerdán - ESdiario",
+          "medio": "ESdiario",
+          "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd0l0T1RaXzFRbEVpZzJ2anh6ekhqTGljSmRVRGlBN29KeWRDa1NHV2lIMFc4b00zS2FINFNzSXVGekptdjF3U1NMNmdoeUFlQ0ljazJZa2k4Q2c1UzA2ZVJLbS1udDJzMVhDQnBVSzVpZFVxRFBMOFRfMTR1c2RseURYZV9iSTdUeGMwRFdwbUVtaHZvb3dzT0hPRkk4bGdiWFRpMW5pXzR6aDlzM0tVN19EX296U0XSAbwBQVVfeXFMUHVoY1kyS283NnVTMUFXUzFUWV9BYlFDMlFuWGhpa241cDVNcUhvSEoyVU1UdlBLTFA3TkF3czFrZmtyMHJwcmxSOHkwRktDNDFFNXlYR2FMV0tOTy1qSlBsd0NxdUtheTB3UnhwOVdKSlB1Z2g3MmJwY3FlaWZkMi1KNm9lbExDdHZzQUlxWUJta2poWkVVVGE3NFBGcXljTVllb0w5R2NEMnlhbzBSX2Q1Y1NCV3Z3NVhmdE4?oc=5",
+          "claves": [
+            "indulto"
+          ]
         }
       ],
-      "ultima_noticia": "2026-12-20",
+      "ultima_noticia": "2026-12-28",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -329,55 +333,55 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
-          "titulo": "Las dos magistradas que exculparon a García Ortiz también absolvieron a cinco ex altos cargos del PSOE en los ERE por malversación - ABC",
-          "medio": "ABC",
-          "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2RIZHhlMmlzUnNoVDdXNnNzUV9SLTBtQjVMLVNHUlBLTU9VMzFXd1hmSWt4cGdITGUtbFNWT1lHTlhYZk9pZWk4WmhBOFpmVnY4V0JULXFKQjB3ck52M3piZFNlUWhxWmY1YkNtaVFjOTAzMVVQNm05NWpxa21pYUpQeDBvd3pGRGNzLWJoZUdHdW5yM1NjM0FMaVRHdTN3OWREQ3U1bHFJZDZqRnNSVGZvNGNzbXFf0gG-AUFVX3lxTFAtMG93UVU4Ui01b3lsNk9vcVRxSzZzWlNCSTlGMnFwLWtLZkplWUo0dnVkWlFhdDl3Y3lnWi1NdlBTMFJGODlQekpaY1lUVVRCOUpPQ2pBalJiOUJoVFZsTVRoMXhZNUI5SVFfbnkwbGJGd01qMUtQTVlwQTdrUHdKVnRMT0VIQjJVd2FoaXhPVEw2RDFzOTY4WmZJcUlMcHZxUHVrQzZpQk5sTGtDeUV0UnBOMjVYa1dab2E0Rmc?oc=5",
+          "fecha": "2026-12-27",
+          "titulo": "El bucle infinito del caso ERE: vuelta (casi) a empezar tras el borrado del TC avalado por Europa, pero sin final a la vista - El Mundo",
+          "medio": "El Mundo",
+          "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qQW51M0ZHVjZ0MVQ0S1hPNnpUdGVFcG1mbUFGMndXZDhFdzRacUtSTnI0YkxwS2VZdzlwcVU3QnRuR3ZScm4tc1RYMXp5c2dJczExalYxSXdzd2RzQVZzUFdHRWw0VWpuU3lDR2N5ZXFGYks0Y2FDV1lOVnE1UdIBfkFVX3lxTE95Z3BrREpKOTM4QXpvYnJKN3pWUTJidUtPeGx1YnE1Z25PRlJYNUVzY1RBUENpcnVtX0tEQ0hXLTZUTzNkNXlVME1DMHI3V2F1UHMxMWcyaFVVQk5ITkF5dGMyWHdhV0Z4Z0EyUjYxaXMzSGJaQlZNU0tzYXJ4dw?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-18",
-          "titulo": "‘Alonso’, el perro de la Guardia Civil que encontró los 23.000 euros de los ERE de Andalucía - Confidencial Digital",
-          "medio": "Confidencial Digital",
-          "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeFloRURCT0lfZ1djOWxRd1pzSTh2Y1ZHNldpR25NRmczOU13eUZNN3M2S244cVJVSVJfS1M0T1JjUmV2X3diYlgzeDJpbXlNa0V5enZpMm02aGwxc1ROUkx5VW9xa0tGYVBXenlFeTBfeGFvMmlfS2JQVFF1ZHI3VUlwRFJDbkZwZ1dtcmhySEhIRW9nTk5kRG5GYy1kdDRZcFpmdGhzNDBfS3pMaFF3MXBR?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-17",
-          "titulo": "Susana Díaz aconseja a Feijóo que pida perdón por el caso Kitchen y recuerda su experiencia con los ERE - Onda Cero",
-          "medio": "Onda Cero",
-          "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWlJfVWxxMFlGQ2NVdTFwWDlJT0FxVzBNUjYwX2s3bXRHZzdHLWFRYzcwVEVKUDdHdU1nX2FINlNwZm5XMlNLX21fVVVXRnN6a2VaaDJ6SWJId21MbjZsUDJKWnhqVWtROE1XNnlIc01hbHdpV2swRmFmNDBHaFdUbXd3Q1RueEFLaWp1cDlEelhzTDJhWlZiYTNaLTBTRVRuSkd1Y0cyNlFqajJzVGF4cVc3VXFXZjJ2ZndKR2xaVTV4WVhsNV9sZFVYVEF1MFVpUUo4dkEzRzdUZm5KWVNFZVVJQnkxaHhuM0k1VnFqSnDSAfABQVVfeXFMTmk2eTRGRWFCSjB3OUJCYWY2ckVKc2ZiS2ZvTlNSc1JMaUJFenFqbFZhbXRBcko0c19LcEFJYWxuX01yYm5na2Z6OVh3a0J2Q2ZVR0k3X2RVeklwMmtsSFAyM3FTTm9hcnd1ejBQT280U0NybFdZanBWRHNXdGd1dndEUkh3UUFZSkRMTWtIR0tUVmJVc0hqM2ZuSzFxS3ZfbmlvXzFWamZBWERUNHRwVnNra1RwLWFTVEdReDhjUy1MWUtJTjBPcHZLZWFBUkFIYUVaVndxTG1fVzA3TFJfTGcxNDlQV3Y1ajk2LW5oQzRQ?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-05",
-          "titulo": "Una magistrada del Constitucional premiada por el PSOE vació las condenas a Chaves y Griñán en el caso ERE - ABC",
-          "medio": "ABC",
-          "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeU1saGxCZDFSb0RTVFIteUdqWTh2aXQ4Zm5qdHd3U0swZW1oVTNZSzdaak1fMHAzN1FTMWZ3S1RtV0hyekZIdXpDaHNqb0hQWjRLSC1KemtDZ1BnZnNDX0VWOTF0X1NzajY5VUdqVGpueXZIUlpBb09MVFRqQmU3cW5acFlPY0FPbjd1aWhlZFp6WmVLOV9RU21zZGNDSzMzeDJhaW1tV21vb19kRld0R09OYjZhTm56aWlfX2xn0gHDAUFVX3lxTFAzMTNNVkw4cEdRMW5JRXlrQmtLQ3czRk9JaWhEdFUtMlF2SktiVWUtdVhtcDQ2NURfSE83a2RZNjN5d1RKWTJEU0pnem5Pc0RqSVpHQldhZDhWbXNaQUkzVko4SUQxNUNqcFBMVDNqMnR6X2pCd1lPNktmWUtsemhMem5JVk1mSmFTRnhhMS1UREc2MnA0d0Z2dXlXTTBFdEVMNV94OXdoWDlxa3lMUVhtZUNHQzk3TmVUYmxUT2s2Z0JCaw?oc=5",
+          "fecha": "2026-12-23",
+          "titulo": "El tribunal de los ERE activa la revisión de las sentencias de Chaves y Griñán tras el revés de Europa - El Debate",
+          "medio": "El Debate",
+          "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSmY4Y05jZkNLZERrMmxDQ2E1ZGN4TmpJelhndjhUTjZ1bUVoVFdMMFlneFkxOUg2cktLQ3A4YkhyVnpDUmF6YXlpazlzQWNVZmIyQXFYbi1rcHY5RXVGWDI0d3hNYS1mUFRxV3dQUWVlaXczcDhISDhKb2lxUTZFejRuT0RZdDZjY2JXMHB1U0p3aFcxMFltQ3VVT195ejdQdkx1YXhDTzRrTVJBQk9POTZSWXI2bHRDbFBUZ2I3bWlsQzZ4dkFhWG81X3hlZTlxOTN30gHYAUFVX3lxTE1nQ0ItVWFSVU5GTGxsU1hqSmdlUEJRdzZJVkxna2F0SWwtaGd0a3A1NGVtVlZVNUVCSzNtRmItekJhRWZZeVRTNlVhS2xmSExyN0cwOERoR0lIUFNlbWRsOUI5M0pER2p6WFdZaHFUVXpsMDRiZXBJMUVOVXI2bFo0dzBIaXc0RUlZektIWUptRWs5ZlUyYWxOdWgyR0hUSXlmX2pHMm5CTGVVcExMMWVScGZQVWc1WXBVTVFCa3NiMU1jcGE1eFNic005VnkwVzBUSUxjUW1sNQ?oc=5",
           "claves": [
-            "condena"
+            "sentencia"
           ]
         },
         {
-          "fecha": "2026-12-04",
-          "titulo": "Varapalo de la justicia europea a la Audiencia de Sevilla por el caso ERE - ESdiario",
-          "medio": "ESdiario",
-          "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNUIxa0VlR2h6bjhZb21haWZ0S3M1OVpwOTZkdTdqMXV5MTl0RmF1ZjdDcHdQTFl4ai1iTjhRdHlySXhTVENvQXpBRUVrMjJSNFFnTnFWdlRIYm5yWlkzN2x5S2JKSTFnZE1FNkhvejFiM004RXVYWDFOVGRhbTl6X1FBdUZmalBBMnFndEp3Q1ZuNFFPdXoyazA1dk1FQWFsdG5HdkNrTlNfUdIBrwFBVV95cUxOQ1M0dnFQSXlMQlN6UVJxSmNzMDdQYjZSZmZndWNhOU14UnEwVUhDS1Z2RjlDOGVxTmhWNk5qSlB5Z3BEaXJxNlRoTnpaVGk0VWdRWE5pZUEzZGZMVjdkZUJFckpxRWp3SDRvaVlNTkkwWEdXdFFLYjU4em90NkNfRllILVdTdUVNX0xBaHphb29nWEJKVWhTNGhNN1dJeVFTSGVuZ3NZS0dfallOVTdF?oc=5",
+          "fecha": "2026-12-22",
+          "titulo": "PP pregunta al PSOE si también defiende el indulto al ex fiscal general tras \"blanquear corrupción de los ERE\" - Teleprensa",
+          "medio": "Teleprensa",
+          "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbFg4WUUtVTNqYjZRbUtKakUxVDZQOHhvekRaQkhMZXF6Yk1HMmh6eFdKM1RYWmxkVER2UFllX3pCMXVLcUtjZlp6OGUtaElmOXdRRjkxdmhHak9JWjZvWEU3UWxIZlpVdmM4MW42NmNxV19hZXExNVBGdmhETnZ5Q242Y1Vlem5CVVotQnV1M0RyZlUzbkpEckw2ckZWVk0ycndtc1VscmlKM0gtXzhxNUhsVHZlVHJPNjFaMTdncGFma0Y2Snk0YWRfRmtudzVzdDJWMGZaMUx6cnlwX3RmOWRvVzkwUzRlNTJz0gHwAUFVX3lxTE1XUGdBNEtJRGVWM0dUWGZfY0xxZ0YycENiOU1DZFNlRkd4WmRLX3J3ZjNwd2IySkVkQWt3UFc1TVNvQ1ZfQ093c2E3d2s4aGRMSVhBVEEtb2ZZaWhLVHRQYi03S3dGUjZualB2OXRnOTJOWTM4aVlnZmtGV1N6VWFORjc2N0phbWM2a0p5MDFzYTZWU2pwdFQ3T2l2VGxsWHJaRFFMQTlsbW8xV3lVcWl4d1FTOExaSm14LUlPcE9DVVpzSGE2NldCN3BWSDRlcS1GcUVZT3RXMUwzQ3BLMS1Edl9VR3hsaWlhd0ZpMGZ4WQ?oc=5",
+          "claves": [
+            "indulto"
+          ]
+        },
+        {
+          "fecha": "2026-12-22",
+          "titulo": "La Audiencia de Sevilla tramita ya la reescritura de la sentencia final de los ERE tras el varapalo de la Justicia Europea - ABC",
+          "medio": "ABC",
+          "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRnlLRGJTUFJhWXBKS1BlNm1MLS11Yzc2VWFGbC1XeVF5SzlPbkZ0REw4VTQ1RTFWU1dMckRfT1R2ekhISTlvbDRMX2gtYmxRY3BtNkwzVllEZGZ2MHlaaEh2Zk1XZE55TGFMd3lxSnVOeHBPYXJwWTZ3OUpzUHhGLUpSVUdtcmlHQ3BEYWZiUldoUE1ZUFFNUFJQemwzckxWME43NGp0eWVlVG1TWHloZ0psWjBLa3dn0gG-AUFVX3lxTE9telI5TG1wc2U1eXY5Q0czQkdGOTNRNWw2NE9uYlVBSWVVaFoyQVNZZnVhZS1hSWQxWTFyUlI1Mi1pRVpPdHR6OFVUTjZnU3Mwd2otRGQ3RHVYQllIZjdPbE90S3plX1BJLVRtMXFraFpBU01EV05DRFF6akRHbXZMeFdfRk9iQ1FXRVpNYTFlazBkNkJaZmVUbEE3MFhWVEFybDE1ZTFCRUQ4cndWMG4tRERZb3ZyX3NoZGo3NkE?oc=5",
+          "claves": [
+            "sentencia"
+          ]
+        },
+        {
+          "fecha": "2026-12-10",
+          "titulo": "El juez avanza con el proceso al exdirector de Trabajo andaluz por ayudas a mineras en causa separada de los ERE - Córdoba Buenas Noticias",
+          "medio": "Córdoba Buenas Noticias",
+          "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYWFZd0pmMWxBdVdGemZYbVFQdHRYZFhWM20xUUROUHgxdnVuUGNYbUZ1NEF1VWEwOVk3MlpfaDN6MGFyYzdOVmNIMnZpemZsWWM4dTBvai1BS2dhSExjUzVRbkdYTnhIUnM4cWVPT2Y0dzNOcW9ibkdTNy1xQXhKLXB4WHppV2pVUDFpM3lnQ0tWNnhseTlVX2tSdE5nZjRhTmdyMDV2bGt0WlhrYU9aQl94MS1oR2xaNE1ZSlBUSUlPdlpkVkM0YkFqWElQLXJ3a2dIMHhtOVbSAd4BQVVfeXFMUFZHT0NGUUU4Uy1hcUhMLXdfMUlZN2g2RXJ6Nl92TTUydEtjZ3NCaHF0ZHlreTBwamJzLTJ4Qlc4VXgxei1OTEdEOENvcEhzNHRDWncwSHZMczEtd0M2blJFZ1haZmlqZmZ1anpnbjlqcFR0NDI4M09zZ3BMYnhfMEt1MGpqVmlCOEQ3Z2JscHlBVlRlb1dSbXpfa0VYS0ZMOS15SmJDR0w4d05YS2FHTDd6S2xSRkhqM2dxTnNNRXJVTUZsR3ZhOU9abTNKaGp4ZlQtUWN2d1Nrd2Z2TTNn?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-04",
-          "titulo": "El Tribunal Europeo obliga a reescribir la sentencia del caso ERE y rebajar penas a ex altos cargos del PSOE condenados - ABC",
-          "medio": "ABC",
-          "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRVRwWEhPaTNSeDRDYmJuWTN2TUkzNGhUbXJjbVo3Q1NoNndldG9pdGY4UkdydkZVYzdtMXAyU2Y3OUxOVVJPZ01WSmdSNVc3WEJkdk5CQnBkc0YyZ0JsdzBhcTJvQ0hmNUotc3JicTljZVBGVGFJeThlZFpPck1xeC1LRExZbENhYkw3eFZJSGZFNVNSdTNrNFptNEdMNU5iYUdqOHdFWXRDZzJDcTctNnJkU0ZXZ3PSAbwBQVVfeXFMTWZud0FKaG56bVphQ011NHBUTWJIb3pGUFhuYzZVTGlGRmtfdXFfaGR0eHZISWdTQnFydkRnbnNxaW5seFNfRDFLdzJlWVUxa3RiekE0YkZoVzVzVENsQVlRYlVFUkNxSFViRUZNS2l3ZFZRSmhXTjRNRTRhM3BJbm56Z2VCVzE0c3JOSkNxNDBFUGszMTJ4V1REWm5WV25RLVIyNHBleVhaUFZwUnVuSVB2ZXJXOG5xTjkyWm0?oc=5",
-          "claves": [
-            "sentencia",
-            "condena",
-            "condenad"
-          ]
+          "fecha": "2026-12-08",
+          "titulo": "Varapalo sonoro del TJUE a la Audiencia de Sevilla sobre los ERE y mensaje a Marchena, Llarena y Macías: \"España no es Rumanía\" - El Periódico",
+          "medio": "El Periódico",
+          "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSHZjbGV3NVlPZ0FrdDgtU25aTVNXc21scFk1WW9hclV6YkdlT2VNRzB3UHhJOElXOWdyUGdNWFlqNU14eGpveWJmV2VxVHRvOEM4OHJ4YThiSDFsbHhET2ZZYWdyYlJZUXoydnhEcl93ZE5qYlJnOEpiT3phQTZ1cmN1czJyRGYzbUVEUDMxajhSR29UbUFUSHRhc3hHQWN6R2dNZ1c5b1FlcWkyZ2xqWlhvdDdFSzlUV2hrSkx1REQ2ejNpVS1tQTNR0gHKAUFVX3lxTE9wT2FlXzVHZWwxVXRDSFM1aDdIOVpWdHdhNk8yeWFTVTB4cTBxemVHb0FlVmZvZWdjMTFDSjBETlBnaHIzVFlwVkpKX2pKTFAxOXVpdERRanlsNGZmTG1hckk5ajR2R0ZUalVldVlvbnZablNkTE9GV2c2eUlZU3NJQ0RKY0ViR3dwQ2o1Zmp2R1BQcTk0bkhoMTRXS3RfX1gxdnQwNDk3ZHVxYUtxRFoxZ3hwcldiRTIwT09qaGtWckRaMkRjUEFjNHc?oc=5",
+          "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-27",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -494,55 +498,66 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
-          "titulo": "Un nuevo audio de Villarejo con Correa apunta a que Rajoy \"ha pillado lo que no está escrito, todos los meses, un sobrecito\" - El HuffPost",
-          "medio": "El HuffPost",
-          "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV3FUTHF5aE52RFFnSlZ0RjlBUGFvQUEzSllNb0lUY3ptaGVMTVRxbjlGcHV5dTJ6S2dRLWxHWUpKMk5vRWR1SGRLU3YyUzlrVG44MmhqVDNaQ0ZlbHhhZFF1YW12SGcxTHVxMlNfWkRqTURLREViWkpuRmFDa1JNaHVVZ3lZRlltMC1sSWRUT0ppam5LYm94VkNTSENFc19OWC1ITnRZcm9GTWwyZ0t6T00tVWk5enRWWHoxNE16RWNLOTJHc2dwNVotMHBEYVBzM0ZWTXVaSFdzQdIB7gFBVV95cUxPX3lTYzFfd2NRdlY5NzNqS0NpZzUzOXZQTVpxb1FkU2NrVXIzQTM4blphbW1pSEM0b1RFRF9WTlI1YkhldjI0eEpheTM5ZzJoRDlPX1VIRzFUd2lYS3JBVjRVeUtneGFNWjJSR2xaOS1jS1YwcTAtX2t1NVRiU09FUkhfRk5lTlhURDFORG5vOGVGdEt2dVJ5ajVTODlDMUlDb2JLakF5cWdsT2c2Y0VqY2JzTWlxc1NmRGR4U2RrcTJnSkxpSnY0UWV4dkZDMUV0SmJYb2M4eV94cFRnZWVtRkJnbGhwN1loVjN2X3pB?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Correa le contó a Villarejo cómo se repartía la caja B del PP: \"Rajoy ha pillado lo que no está escrito\" - Elplural.com",
-          "medio": "Elplural.com",
-          "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUZBMXFEN2NkNzVRejVEd1Z6VHBONzh5eG01UEYzZmlfcmZMeVdsT3lhVkgzai00dUtDOW9nZ2ZLZlVuaWUxckZab0FHRm5OVkJLYWZfU2tyX2ZzSms1VVpORHlodEpJV2gwVThrTVpUc2FiamZBc0IzZjg3cnF3WldDS2tKZFF5SEUxblZlUzRuMXAtTFlSTmMxczRNMUpoYkJyMmJpT0x6Xzd0Q0F4RlNuWGtEVHR0TV9HMXROMGI2QW1iNzF2RmU0M2XSAdIBQVVfeXFMTjE3TzR4bW16aUpnODJiSjVHdDJXLUl2OTdsM0lmTG81MmQwUHpYZWVqS2YtaUdDWjQ1aTRzQVkwMl9mdFdwZi1pWlo5cm05d0VyUnktZHVSQUNOeGt2NjFoRmx5S1VRWDZVNDk5UEZTejRDc0VkVm1CREowTEV0OGFGay11eDdrazkwd1dGSE55c1J1b3RiQUtDRUVyNno2eTBfVC1IdFJKcVhmcUN2RzJaZHd0Sk1CdWlsM0dNelRsZWhyYjRnSzQydG5BNTNYUVN3?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Villarejo tapó el Faisán: “que los acusados digan que no sabían nada y hacer llegar lo mismo lo mismo al juez - ESdiario",
-          "medio": "ESdiario",
-          "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zVm5STk8zck9JVm8walJDRlhiRndQX1BhM3lQTVAzRmdINmNDWWUySzRmZEFXdkxSRzVESmpUc0MtcXpLd29adnA0UnE3SXV6TkNISU9NVjlhY2NRQjB4RTlzYmFDT3dUb0RzMG9mSnRhWXPSAXhBVV95cUxOQkM1MEg2OFZHbUJreDVQMmhHanIyY3dRWWZUYkRzZHFhOVZha1dRNG1Kd2RoeGQ4RklhMmFLWUg1cHFZRW1SZGhjM210bEtFUGxxTHVpMnI5djlUbjMxNWd2UHM0S3V6TklxcWJwVGpOM0JhQm9LTWI?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-18",
-          "titulo": "El PSOE solicita imputar a Cospedal tras la sentencia de Kitchen y sostiene que ordenó a Villarejo la \"destrucción de pruebas\" de la caja B del PP - El Constitucional",
-          "medio": "El Constitucional",
-          "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeDYyek5GOXY4eWJnUFF1ZTh0MGFqdEZrQzJaTElTY2lDWlFrNlVMRG9kVzlaWXpmZmpWc2ZsbXJCZWYxdU1vSkVWdXZmdU41OGszZk1tUVBuS3pJSWxKbEx6eUJnSFB6THk4cHdwSXBLZXY3eHFYLTFpMVNmM0hTb2JtVGpJUURDTmFmQmgxN01fZkNIbDdfaWROdUNOM1pkOXdNeEt3dmpzREdzTUpaYTZuLWlLMmJ4VFo3Y0JOa1hkTnVQc2lsaGZxQ3NfRGR5bVc2OXRfZmc2dkRFUGoxSTFTM2d6c2gyVzN2Y3paNjBqZXlmOUdtbXBFQzJDcy13UHc?oc=5",
+          "fecha": "2026-12-23",
+          "titulo": "El PSOE pide prisión para Fernández Díaz y Villarejo por Kitchen - Estrella Digital",
+          "medio": "Estrella Digital",
+          "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUWdrNERYWGZ2cTlzYXhJc3RuZlBsUnc3RE9rSjY0TmFRTVRnX2hOdHRwblVPczgxVG9RbFJ0ZnlJWENCOWRHbjBoOUdKRTgtZlBPRm15V3lUWFJjNDFsS01RbkQ3RnZOTHFGTUlYdUVMNmV2MUlkRUh0a1RwWHhQeWpsN1JCNjhlZzdPeUNsT2ZWb3JNQjhuRTQ3ZU12UVoxaHZnRVIzaUpVNG9iRGpDY2s1aHgtMU9sRXFHT09ldjdKdklyUTFhZWtQaXF6eTI5MjJaQVJZcUxpZUhZSDN3UllnZU80MUJtN2VXTdIB8gFBVV95cUxOUU52WkZlR3A0dEJJc3ZjTXRHNWxqa0IxdExuMGl2TjMzcnVuM1gyVW4zbFdrd21mSWZhVGVvNXFkQ0JaX0tHRVNiQjBXamhrb1VIYU9LdWVYRUxvSmtCek1zd1NSYm8yZzRUYWEzci1OZC1zOHZJemZaNFVMS0paeG8tSW9qdC1aSkkxTThkb2kwXzRjbUFJeHVrZ0x4WW9NYzFGWGNqVU9DNlRPdHRXdEN2cG5lXzg3dVJPeG9VT2steXNKOVFKY05OM000bFhNQlpnS3B5WFU3REM5NE12RVVMQ1RTdEl6NlVpTExaUEEwQQ?oc=5",
           "claves": [
-            "sentencia",
-            "imputa"
+            "prisión"
           ]
         },
         {
-          "fecha": "2026-12-18",
-          "titulo": "Los audios inéditos de Villarejo: \"Me piden que se pierdan los papeles donde se demuestra que Rajoy cobraba cada mes un sueldo\" - elDiario.es",
-          "medio": "elDiario.es",
-          "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX09pWUluOUJKekVMUm1OZFdOTkpSUVA4WlVnc0UxRnl2WndVMGF5Y0VrS084b2pFVGVPNTRiT0JubjVMWlJtcWpWUGlkbVBsZXF0aENaWFA4bzg4aHFBaGxVMTRBb0VtWXoyN2g4MUtTOHVPakdpNlk3RkVoMnlwQ3RKMXRaVmxtUEZ1X0FUMTVzb0FFdURCZ0p3cGJfWVlHbUxlWWJpZlQ3N0JibVQ3clRtSDhNTU1lZzVnZDJyS2NxRnZGTHZYdHg4d9IB0AFBVV95cUxOTTN2RGU1YjRydjVoVjFNS3pBNGtyeFZYemEya2xqR0hUbS1RN0xYblR3QlE2ek1nNUp6aHZVMVZHNlFrNWlOUFdWQm03cFJ3LThKRlNRSXV2WTcyRDhEWnN5YWgzV3NuQTVNNG5CdEctOTdIZk5fd0RhQlAta3QtSi1vWTU5OGhmYVhlcEhZdjZwcm9yclBDdlhCbXhyRUJUMXExMG1haGVmMTRsbFdBTHVieTMxWFRhV0RteFU5ZDNZUzlLQTlrdmF5V1VJd2tH?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-18",
-          "titulo": "Una ley franquista impide retirar las condecoraciones a los tres mandos de la Policía condenados por Kitchen - EL PAÍS",
-          "medio": "EL PAÍS",
-          "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMkU1Qi1qTGV4Z2JoWkVzSS00VUJ0Ui1GYVJUUFFDcm5rNGszUWZ5cWZPS19YT1JvMXpRRGVKZ1NTUi16M1BCeWV2OHBhYUZydkpIQ1pRMS1XVUZOc0dTR1dQMzlWUmpRdEZfWWptV09CZ0FRSHVycndzU1FvV1lTT251V1oxQUVyVHhWSTYxU1ZIVW9KVDJNR3BuUHVxWDJROVhfTUVtZFNVX2FHeUlJbFBLNnp3YjVfeFQyNmZUcjJBeEtwd0JRaGdIVkRwVXhPTjdDSkQyWkpFWmVSTlZXS3pnSXTSAfgBQVVfeXFMTUZ2OGc0a1lXZUZUc19ZY0Z0WmljRmkyWVhkUjItTl9ZQTBBWXFLSjVtLXY4dkZjUkpWcWhqSWNYUlRncF8zc1F6N1EtRmN2ZHFRZDJuSV9YMVhIZzgza2IyVzNaVjZrNW5idnFHM2pxcUl3VVJXMXdQZ282ZVFzbGlGczVza1FyNEJaaUx5Tjg3SmJtOTd2N01hVDdtN2w0djJsMk4zU0VZamFwd0lkdXpIaTY2cjNwYWI1c1B5emxXcXNZQ3FnVmFXTng2aFdxQmd6RzJLZlVDZEM1VzUyNUt6dzhBeUtTbDYwNTluX1MtcmZXcEpRX3M?oc=5",
+          "fecha": "2026-12-23",
+          "titulo": "El PSOE pide el ingreso provisional en prisión de Fernández Díaz y otros condenados por el caso Kitchen - Diario de Pontevedra",
+          "medio": "Diario de Pontevedra",
+          "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTTVoUE1MdFFzZk4tbVhNU3hkVWRJU0Z6X3c3a2JNSnljRWhBS2E2NlJDZjFjVEZMNlJfeC1hT0FyTU9NWWk5TjhoZzdoRmNjZE94QzNBVmhkY2d0czNZdjVteFQ5OFJKUDdjdG9OMENJbEJyZWFlUnMxb3V3bEw5X0lKSW9pVmVrN0JxeVZJUUJjdlFNMmhEa1ZYTHZEaHZieWtEaWRWNUF4UjdRN2hDb2g0cHNoYVBYZHZDR0QyWFBnQTJUQU4zbm9VTEtTdFh6UVlDUEthRTBoLVN4YUgybm52VC3SAeoBQVVfeXFMTk5QdkJwOHRpRmh1aHRYYmw3QlRVU1lEVm9SZUR0blJuZHV6YTRYZzlpWjVUVmhwMzdyd2g2YkE3LUNxaVVaMnNMRG5QT3o2WUNSWU9yMlI4MTdYNHlWNmc4NlVwRHdqdjVHRm5FbjY2c0RBaFhMMHVlLXROeGgzY29kbXF0VWFFTmxFdmI4a216cGppQkc3VlBZTV9ZSUdfRjIwbzE5TFdVU3Ytb015WmxMVThhTEMyUDhocEJ1MnpTYzdsQVlqSFpycVUxMEtyQkZJZ1I1VUtvdWVQYmFRNlRuQVFJVHhXUWtn?oc=5",
           "claves": [
             "condena",
-            "condenad"
+            "condenad",
+            "prisión"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": "Villarejo recoge sentencia por la Kitchen y dice no tener miedo a la cárcel - ABC",
+          "medio": "ABC",
+          "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHdCbXVjcE5tai1KaXNWT2ZLbXhiY0o1UDdxVEhJYWFUMGltZy1xU3plMG56ekx2cHpvQi0zSG9sUUdvZ0ZjOWFVazRHQUx4ZXV0bFRFNEdDU1pVYU1ZMC1ZSnV0OFp3akw2UEQ3ZXRVQ19PMFR4akMzVXJjckpRM0g2LVBjS0FrUDFQSDlfUW5JNjJVQkN2U2JuZmcxU3c5VXfSAacBQVVfeXFMTnRJcGI0eVR3YW95YjNpWlRaaThPeWQzQm4wTXBlWjdTY2RkRG4zRXdfdmstdXZJM1BYR2RLelJNVTFqZUNUOUZsZUhXci1Ud2pXbXFjXzF5MWdTWWpyRDhmQTdnTUtCdVhiWTVNWEZHbVh5bU15NWZxdmZKMG1ReTdPRE9CcW1iNE1FeHBTc1dqZ0M0OHRRM3VkTEZ6TFZZTzJwWDVlU1U?oc=5",
+          "claves": [
+            "sentencia",
+            "cárcel"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": "El exnúmero 2 de Interior y Villarejo recogen en la Audiencia sus condenas por Kitchen - Infobae",
+          "medio": "Infobae",
+          "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOWNLYlFEWVVPaVhpU2pmV0h1cTVzMTQtZHg1a3lUR192dXhzaXhOX19XQ01hWHY4eDBTb0tmR2VKVTNxYWJrYU9NWl9rVndqaXU1WjJ3RjZZQ0pSdG83d3JsVlNtdzB0c2c1bUt3VDN3YkVaWDNaVlB1clBWVmdEZ2VKSHc1ckFDSWdFSzRTeXdOQlB3aGdjaXNONWpXeEtoaDVrMkRuYWdvVlBlUlFxV0lBZHdNTHpBOUQ0SnNnRExrSUZCenBoMTlEYkRodWhSMVE3UtIB7wFBVV95cUxQZG1pWW5TWmtMeTRrdUhyNUxPVUZxc3FiWWtHVDNhSHB3V0M1M0J6NldIUlFsXzVhNDVrRUxLMWV3NG1uQjF3dmhJZVFHU2RxbDNkajdETFhrOElqbHRWdjV0SW56VXNMZ1N4TzRBS3RZbHhMQWJUbFN5MGFHamFkRXJkeHhNOHlfUlJiMGhiS3pzcEd3MS1EU3pFWjU0SWttS2JiSklvTFhNZG5ZV0pHMHhvdGpYc3g4M0EwZ1RGYTdPMTlhY3NkWUttSmZkeXd1T0x0bzV6RzEwUEswTjJYcmFwNVFjbVlWZW5kdEwyVQ?oc=5",
+          "claves": [
+            "condena"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": "Villarejo, Pino y Martínez recogen la sentencia del 'caso Kitchen' en la Audiencia Nacional - Servimedia",
+          "medio": "Servimedia",
+          "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUpBS204cXJGRGJxajJjbVAzcDNuSUh0SE5BaVFGeWJQNERuNmdHVEhnYktaTjhmem9UVHlZbE80LUlPZDRlZmxiejh0QTFlVFV6SnpBWGVCcjRJcTBxdjhKTmItSUs1UzJ1UHQyYmdldW9lb2g0VG10S0xCYTVvd0tNenBOSXViay1BRnZMNk1RM2JNeEN0MzlqUDIxTG92LW9UdTAtblVzamxyVDM2V3dpVGxXenNReVFn?oc=5",
+          "claves": [
+            "sentencia"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": "El PSOE registra la petición del ingreso en prisión de Fernández Díaz, Villarejo y otros tres condenados por el caso Kitchen - 20 Minutos",
+          "medio": "20 Minutos",
+          "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd1lWT180M2F0ME41QXA4bUloaWlkSFVfVnhGcm5FcUpHZHdIXzUxSkZSa1EzYUxpbW96bFdmS0xwNjY3alluSUFySUtsLWJiR1dYYmpVVTItZEpZbVVwVzJBSkx0VVo3dGpuUFktTE9NMlRzZXozdHdlS0lkbk5MZFFseWpiUHB1aDA2Q1pYYk1jOG9CS1ZkRWkwN2xMX3c4R1dwY0tndUJGRER1cDM2ak0yT0JtMlVGVjBnQmE4OTRQTm0xcUFQZVVhRzNtVlhmTWF6dtIB2gFBVV95cUxORlVWSzJYUmZza3dDZzFSdHZnWTl0Mm9PeUFTNXJXWFpCTzRaUFppa0haTTFKMFFlRW5aODRwcGFZZUh2WWtvTWJjQVZrTU4tcXp4Y2dQVldFWHFkR1pzSlp0LXl3V0gzSDhDUk5oVXRVUi1LWWx6Q09RQTFJM3EtVktHaDZTOHlwWGxJR3h2LTVMV1V0R1lqcDY3dGQzRDJUam1fVktlSDZHZU8zMzdTUzRBTzJwRUdtcXRTTXkza1c3ZGRkanlaNjZNclgzWlJSRl8wYzUzQURxZw?oc=5",
+          "claves": [
+            "condena",
+            "condenad",
+            "prisión"
           ]
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-23",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -551,62 +566,77 @@
       "fuente": "google",
       "noticias": [
         {
+          "fecha": "2026-12-28",
+          "titulo": "El Supremo rechaza revisar la condena a Garzón por las grabaciones del ‘caso Gürtel’ - The Objective",
+          "medio": "The Objective",
+          "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaVIwWlpIemNqR1dtSkVuRkoyb0hkY2ZNSUFvR2JMZDB6S0t3azg2TG91NTlJWUdRN29yRXkxTm9rSHE5d0dreHVFZXA1Z1hUeTlfZndUbTl3U2E4SWpZUlZWNnRCMTYwbWZoRzRGOEwyeC1nVGtXX29BaURxM1B0NzJVbjItcloyekNMSTkyR0d1YldzWlJGOdIBngFBVV95cUxQcEJrSjVJZHdSZUVHNWRYV1Ytc1pNaWFBdDg1dFRKYzVmOXBId1VNLWc1QXg2Yi1LRFFOa3dtbTFZUW03bXlYUkg1VENZOFUybE0xeUVBNEtaNEpScGJlT1BkeXozbHlSM2pTaEdjbjJud2o5SV96ak5HbWYyZTIxdm5wT2ZHSDE4eVJJaVBTVEdDMTROY3JveE5BRHQ1Zw?oc=5",
+          "claves": [
+            "condena",
+            "Supremo"
+          ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "titulo": "El PP no fue condenado por financiación ilegal en la Gürtel porque el delito no existía cuando ocurrieron los hechos y no porque se anulara el fallo - Infobae",
+          "medio": "Infobae",
+          "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPSnRydjM3WW5FUkdNdWZvQmlETW44eWh5SkQtbHpnVEtxWHl5eDJpbVBCam5FOVprVkJ3Zm03d2lIc3dhUGd4ZnlCaWxma05uQTdwQjliUlZqbkRNVy05T2drYVBvaVpGVU41Z2Nic2xCaGlEYzNUcXFMaTNsRGFtS0RZeTBOZmJDRHU1dFpsV2tGcFNMMmJYVVIzRkFpT3MydHAzM2wxeFlqV0xVcDB0QzZscnR5LXVidUVvQUhDZjg3OEI4dmZuWVFHd0tneWFkLVZCQzFTWTBiUnZDcFBHVGVFYVlQSGl3OE02cDdUT2dUaFp3eDJZbWQ0clAwaWhFSFQ1MW90aDctdmZJYnVld3hkWWFlX19mMXBB0gG2AkFVX3lxTFBES2JrUldyZkotRC1hbkZuTFRXSkFhaVVjNkJaenU4aDNWMEMzcEpXOTU5UDFCQ29XeHoxRmZHU016ajZFRkhubV9MeGJQZ2xjV0lWck1xZzQ2cDl5MVpaWE42bm5IZFlSY2E3WGczdzROeE41SkpUR3hHRVJiVUJ0Snp4RmdCZkliRGtxX0hscTJrUl9aTU9pV3RCMU1CNTBjcWxSc041aUhTemt3OXRCeDRGanlqalpjNE9kZUV1dWxud3A1UTB6Sjc0dUxWMS04TVlNUUp4eUR1V3d3bnRmSVMzRW16M1A4eDVPLU1PYk5rbHRqSXJvRTZ1N2h4bjdxNmtQajNxdDctdGdpZUwtV2ZxTE1JdE1IeXJJQVhDQWpORlU1UTFvRnQ4WVN6TTNaeGwtZGc?oc=5",
+          "claves": [
+            "condena",
+            "condenad"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": "Los tres actos del audio íntegro de Correa, Villarejo e Iglesias: “Yo lo que no quiero es chuparme diez años de talego\" - Elplural.com",
+          "medio": "Elplural.com",
+          "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeWtEOG9pV3VyTEx5WXdCUGZLVXc3TEwyaGhPdlpPYmUtWlJJY0FmOGlYS3o1bHlBcGdaY0xGWWZVWi03d0JqbFA3dHIwOTZRa3Rha1hyN29raG5OQk9oUTRjSndlXzZndGlzem9WZ0gzN0NrYnBmNjA5SU9LYVl4d0NEVGVRWU1wWUxvbFNmWHpFX244OG5JTEpoN3k5S0tvMHoxV0JOSHltTFJ0SjNodWUwOFpDcnZVY1VwUWdEOE1HWXRUNVNlakVvRlZIWnlraWYyTGpWbTF6czJL0gHiAUFVX3lxTE90WE5NUGoxMkZJZHF3S3lyNnpoR0tUM3lRT05Xblh3d3Zxa0RsVEJkRG1ZOXpLbWZBVnZrWGJGWEJtOHVEdE1yOXBGRk1jODB4NEtyX0wxWE5MZHcxaUJCLXdrd25QSFlKa244cGdVeWpiQ2dyQnBiaTBXVC1xWUhhTEIteTdKc0U2dy01QkhVbVk0RzhxMUw3ZGRoQlNvWnY1bVRnVm5reXkwaEdHU2dhMkdPdHZIM0JKU1RXa1hPOGdONWx6QjNqZkhRY3VLNXQ1ZG13V0VQYzJlamM3ZGxpMUE?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-22",
+          "titulo": "Correa le contó a Villarejo cómo se repartía la caja B del PP: \"Rajoy ha pillado lo que no está escrito\" - Elplural.com",
+          "medio": "Elplural.com",
+          "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUZBMXFEN2NkNzVRejVEd1Z6VHBONzh5eG01UEYzZmlfcmZMeVdsT3lhVkgzai00dUtDOW9nZ2ZLZlVuaWUxckZab0FHRm5OVkJLYWZfU2tyX2ZzSms1VVpORHlodEpJV2gwVThrTVpUc2FiamZBc0IzZjg3cnF3WldDS2tKZFF5SEUxblZlUzRuMXAtTFlSTmMxczRNMUpoYkJyMmJpT0x6Xzd0Q0F4RlNuWGtEVHR0TV9HMXROMGI2QW1iNzF2RmU0M2XSAdIBQVVfeXFMTjE3TzR4bW16aUpnODJiSjVHdDJXLUl2OTdsM0lmTG81MmQwUHpYZWVqS2YtaUdDWjQ1aTRzQVkwMl9mdFdwZi1pWlo5cm05d0VyUnktZHVSQUNOeGt2NjFoRmx5S1VRWDZVNDk5UEZTejRDc0VkVm1CREowTEV0OGFGay11eDdrazkwd1dGSE55c1J1b3RiQUtDRUVyNno2eTBfVC1IdFJKcVhmcUN2RzJaZHd0Sk1CdWlsM0dNelRsZWhyYjRnSzQydG5BNTNYUVN3?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-21",
+          "titulo": "Aznar y Rajoy, señalados por el cabecilla de Gürtel en una grabación sobre presuntos pagos en sobres de dinero - Portal de Cádiz",
+          "medio": "Portal de Cádiz",
+          "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQN0FfSktKTXUxY1JtVmVMSFl5bWRlTGh3TjkteERIcUpkNkVvLVEyOXlqYkFiWWtYWWd6Y01PQU5Sc1NHZVVwWHdNbGlIS1dEQ3VOcm1GQUN5dG9lSF9LSndDc2RjZUpKdzVOUENwdWc2a2xMLVU1V2t0VGpfMG1BV3ZqZzl0RTljaXMxak1aSFZaR3pyMVJkbEFoa3NEbW0zY2sxaF90S0FJUnpOSGdrY1praFowUGJaTkhSZ0d1aERBMk4zYXNCQ0FpLU03SlM3U1BqZnhYNnBtc05OaEpiOWNyc29uR0RXckxkSk1nRHM3NjJE?oc=5",
+          "claves": []
+        },
+        {
           "fecha": "2026-12-21",
           "titulo": "Un nuevo audio de Correa y Villarejo señala a Aznar y Rajoy por los \"sobres\" del PP y cobrar \"lo que no está escrito\" - RTVE.es",
           "medio": "RTVE.es",
           "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT2FqWFFXREUzWThoNUdoUFhnTlpucDdXRkxRWGZSZXBxVTBmZ1dNcHFDeG1pcEVXZjRJLTlVNDdyZ1YxMFJKN1M4TlROREs4TkROVlgwY3JNZXVvSnBYc3hTZU9wTnpReUJYVkdmNFplQkNhZmdXZUVJTGJIUWJIQ3JsUFZFYV9LY1FHaTRSWkxNVDE0cFJFaHhBejZUdw?oc=5",
           "claves": []
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Audios Correa-Villarejo: el cerebro de la Gürtel señala a Rajoy y Aznar por los sobres del PP - Qué.es",
-          "medio": "Qué.es",
-          "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTFBfeUtpd0hzRWJSRnhvLXJOOG42ZnJRZEs4NC04c0dMbDJiMHJNa2ZlX0lxT1I0d3ZtOGVmWHVwZzZ2MnhCUS1uMVY2MXlPeWpVZkI2SmtKX1ZxQTZpY3RLU1BFSTlzNGRTRHBua3JhZzRSdw?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Correa, a Villarejo: \"Rajoy y Aznar cobraron un sobrecito todos los meses durante diez años\" - LaSexta",
-          "medio": "LaSexta",
-          "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZkk3eWR0MF9BUEt4TnpiUXRJWEQteFktTjVHN195SUpoRUl5NndRanZHVlh0ZDNvajBkX0ZnMFJaNW1HNEVUeHZncnNWc09MZ1V0YlFGQ2l3eDRQWk9KTWNTdkpYTHUxOEJNdmtXWFJqQ3VrSEt5eWgyR0dZdWREU2xPbkNUdXUtb2o4MHB1YmsteWJONXlicFBxUm82R19aVVVBNkV1QlFKaGxIUWFvSERNN3pUaWYzMllOUTRCOTd5WWVDWTJGNjJkaG1faW9DSXprMTctWlpPdEJBa2VrdTE4QdIB4wFBVV95cUxQZXZRTjMtT2xkMnA5QVBFYlhfYjBKNmREWEs3WU4xWDhzUzlBM0dURWVDLTFuaUhJRDFlM3huSlpYanR0SDdlMzk3OTdlakdSQlhwTjg2a2N0ZHhLR2NnQ0p1dTlTS3RXNjBXRGRPNHNRRl9TMWpBYnRheXVfcExhM1JWTkRMb3lpNExIaXpZR3ZDbkpIMF9pTDF5QkpJTlhlN3FUQWhHMFhwR210a2JWVy15UWlhVVNJMlVZdzA3Z1RIWnc2TndESUQtRFVxa05PeWhxTXkya3dOb3EzZ1FxZWRkZw?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Un nuevo audio de Villarejo con Correa apunta a que Rajoy \"ha pillado lo que no está escrito, todos los meses, un sobrecito\" - El HuffPost",
-          "medio": "El HuffPost",
-          "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPV3FUTHF5aE52RFFnSlZ0RjlBUGFvQUEzSllNb0lUY3ptaGVMTVRxbjlGcHV5dTJ6S2dRLWxHWUpKMk5vRWR1SGRLU3YyUzlrVG44MmhqVDNaQ0ZlbHhhZFF1YW12SGcxTHVxMlNfWkRqTURLREViWkpuRmFDa1JNaHVVZ3lZRlltMC1sSWRUT0ppam5LYm94VkNTSENFc19OWC1ITnRZcm9GTWwyZ0t6T00tVWk5enRWWHoxNE16RWNLOTJHc2dwNVotMHBEYVBzM0ZWTXVaSFdzQdIB7gFBVV95cUxPX3lTYzFfd2NRdlY5NzNqS0NpZzUzOXZQTVpxb1FkU2NrVXIzQTM4blphbW1pSEM0b1RFRF9WTlI1YkhldjI0eEpheTM5ZzJoRDlPX1VIRzFUd2lYS3JBVjRVeUtneGFNWjJSR2xaOS1jS1YwcTAtX2t1NVRiU09FUkhfRk5lTlhURDFORG5vOGVGdEt2dVJ5ajVTODlDMUlDb2JLakF5cWdsT2c2Y0VqY2JzTWlxc1NmRGR4U2RrcTJnSkxpSnY0UWV4dkZDMUV0SmJYb2M4eV94cFRnZWVtRkJnbGhwN1loVjN2X3pB?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Correa, a Villarejo sobre Rajoy: «Ha pillado lo que no está escrito. Todos los meses, un sobrecito» - El Boletín",
-          "medio": "El Boletín",
-          "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSFFVQlMyOW1iMzRuYWlmbWFfOFJ1bGh6ZUxfdTZVS2RwSWxWSUFPN2tuM1VLdEU2UjJkSi1qUUhFSGxFUmZ6RkRhN3dlc1V1RXU4bGUtZENxb2JJN0dUNUNEWmduLTBfVGFJMEFUek1PaDRPa2JBUFFka1NSR0ZtbEM4bWctS0kzWjJSNjlnRUFCNkxZRTVUaGUzeW5kYjIyS21IamdURDkzOGxaUlc3RmlmOTE3bVhzUDdSZdIBwgFBVV95cUxQU0hsNkN4NC1RcXlHYzYzLXdUcTF4RUF0czFidWlub0tfNm1OMkxMWjZSRzhCb2RRLWJleVNNeEhZVDR3bjE2VFRIQVlROGVmb2cxYi1fV0NRb3Z3NDNncm5qVXhoUG5UeWNkekR0SlpzRXQ3R3hKOTBWV21rZkJCZUFzNnRTcnNDbnlONHVDZmt2elg5UUp5dmhFN3R5bEdqclB6ZjdNVUxxYmxZcVhheFN5UUZGTmNpWnhJbk9WbXhkUQ?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Correa le contó a Villarejo cómo se repartía la caja B del PP: \"Rajoy ha pillado lo que no está escrito\" - Elplural.com",
-          "medio": "Elplural.com",
-          "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUZBMXFEN2NkNzVRejVEd1Z6VHBONzh5eG01UEYzZmlfcmZMeVdsT3lhVkgzai00dUtDOW9nZ2ZLZlVuaWUxckZab0FHRm5OVkJLYWZfU2tyX2ZzSms1VVpORHlodEpJV2gwVThrTVpUc2FiamZBc0IzZjg3cnF3WldDS2tKZFF5SEUxblZlUzRuMXAtTFlSTmMxczRNMUpoYkJyMmJpT0x6Xzd0Q0F4RlNuWGtEVHR0TV9HMXROMGI2QW1iNzF2RmU0M2XSAdIBQVVfeXFMTjE3TzR4bW16aUpnODJiSjVHdDJXLUl2OTdsM0lmTG81MmQwUHpYZWVqS2YtaUdDWjQ1aTRzQVkwMl9mdFdwZi1pWlo5cm05d0VyUnktZHVSQUNOeGt2NjFoRmx5S1VRWDZVNDk5UEZTejRDc0VkVm1CREowTEV0OGFGay11eDdrazkwd1dGSE55c1J1b3RiQUtDRUVyNno2eTBfVC1IdFJKcVhmcUN2RzJaZHd0Sk1CdWlsM0dNelRsZWhyYjRnSzQydG5BNTNYUVN3?oc=5",
-          "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-28",
       "posteriores_a_revision": 6,
-      "revisar": false
+      "revisar": true
     },
     "barcenas": {
       "consulta": "\"Bárcenas\" caja b",
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
+          "fecha": "2026-12-22",
           "titulo": "Correa le contó a Villarejo cómo se repartía la caja B del PP: \"Rajoy ha pillado lo que no está escrito\" - Elplural.com",
           "medio": "Elplural.com",
           "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUZBMXFEN2NkNzVRejVEd1Z6VHBONzh5eG01UEYzZmlfcmZMeVdsT3lhVkgzai00dUtDOW9nZ2ZLZlVuaWUxckZab0FHRm5OVkJLYWZfU2tyX2ZzSms1VVpORHlodEpJV2gwVThrTVpUc2FiamZBc0IzZjg3cnF3WldDS2tKZFF5SEUxblZlUzRuMXAtTFlSTmMxczRNMUpoYkJyMmJpT0x6Xzd0Q0F4RlNuWGtEVHR0TV9HMXROMGI2QW1iNzF2RmU0M2XSAdIBQVVfeXFMTjE3TzR4bW16aUpnODJiSjVHdDJXLUl2OTdsM0lmTG81MmQwUHpYZWVqS2YtaUdDWjQ1aTRzQVkwMl9mdFdwZi1pWlo5cm05d0VyUnktZHVSQUNOeGt2NjFoRmx5S1VRWDZVNDk5UEZTejRDc0VkVm1CREowTEV0OGFGay11eDdrazkwd1dGSE55c1J1b3RiQUtDRUVyNno2eTBfVC1IdFJKcVhmcUN2RzJaZHd0Sk1CdWlsM0dNelRsZWhyYjRnSzQydG5BNTNYUVN3?oc=5",
           "claves": []
+        },
+        {
+          "fecha": "2026-12-16",
+          "titulo": "Campos, sobre la sentencia de Kitchen \"La operación se desarrolló por varias vías, incluida la presión constante al inspector Morocho\" - LaSexta",
+          "medio": "LaSexta",
+          "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOWkFqUTZQN2JZYkltcFlIaWdLSkRuQy1sQi10VkRlT1BZYmliU2U4bEpfcWRFNnJNTWo3RWdlVVo0cDBiOHVlLV8wNlJfX0Npd0RpWF93dTJta21uUGlFM2NHVHJhQkJmZ29uenRRc0tUb3FXbEFSVWNBeXR1Q1pyUWN4bXdDYU9KcjNRNGFCcm5nb2ppSFpVNTB4VTNwdTY3Z1ZQSjdHN2xNZURnQUVCOUo3QjBHdFI5QUxiNmlnQU9idHR5U2NZYlFkUlFSSUJGOXdVZC1WdHhDWmoyN2J0X3ZIZXFnaEVCZnBuYUhlNDNOY0xQVGpMcnB3Qy1WSXZFV3NRQ1NBaEsyY21fY2swS1phOVdDQdIBlgJBVV95cUxNN1Q3bXFFRkMxZGE3bXEzeVJDVWw0d0Zsd2FsVlF2Y2NmUnNtNWRkc3lpRFlJX09RZm1fZ2lrSk85YVJvNUdOTWtxLXVqT3hhc2pWNE93OFE2WmVneHdvR2VaLTFUMTlwdnNwZkc3ZWRXMFVENFBQNGxiQmRVVndFTWNXOWt4bDZOUF85TXFwTWczUFJvMHNYUkdJSjIyZERpc3FUczVScUJNbDczaW1hcVNlUzBkclROM0UyY0FKN0ZwWUFzbF9mYVd5T3VuOXlZSmNrOVh3eFFpSDhFbnEyd05ORi1QaTN3VDc3R3Q1eVZaQmVMZ2s4aDNMcnYxckh0RlVldzhGZlpmcDZQem5SV3ZIUEQ3Zw?oc=5",
+          "claves": [
+            "sentencia"
+          ]
         },
         {
           "fecha": "2026-12-15",
@@ -623,9 +653,9 @@
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-21",
-      "posteriores_a_revision": 3,
-      "revisar": false
+      "ultima_noticia": "2026-12-22",
+      "posteriores_a_revision": 4,
+      "revisar": true
     },
     "punica": {
       "consulta": "\"operación Púnica\"",
@@ -668,9 +698,9 @@
         },
         {
           "fecha": "2026-09-24",
-          "titulo": "El Supremo confirma los ocho años y medio de inhabilitación a Marcos Martínez por la Operación Púnica - El Bierzo Digital",
-          "medio": "El Bierzo Digital",
-          "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLW9ya0JoSWhTODZ3anl1U0VncXBpWDlCNndTQkxCdHpHUVFOak1HR3VrSU5oWk5ISGhpd1B4ekYtWUdwdWhLWlNqWXoyTjdRWnltam1iUy1ocFc2cjNBV3VsRGVWeVJSZGxSUUctZmZPWWU2R3Y5Q1ByU1F1bzc0MmxfaUZKeDBMZ1J5Q2xoa2ZoVUVsa2ZBR1hGbzF4cWJpaHBTdk50Z3NTQS1EOWNEN2xUV1VJbXMwSllxSHhsU2k5T2g1aDF1NzI1ZmRQdUk?oc=5",
+          "titulo": "El Supremo confirma ocho años y medio de inhabilitación para el expresidente de la Diputación de León por su implicación en la Operación Púnica - Heraldo de León",
+          "medio": "Heraldo de León",
+          "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWG9UM1hkS2duSmpaZ2hNTXBfNkFYb2FLWlh3am91OUZocllfSkhIYWxZNk5yai03UXBXS0drSlROOVZEVVhiLWtOb2loVWNqMTRkUk5XcC1vLXczcGlDT0NfeE9Mc1lfU0RJRE9INm1JZDlrVUYyZDNtLWozOFN5X1U1bVpadnp2X2tvTGliSFpvdjBvLUo1QUM0VHdRSkFSNkZ2bmpiVUxLSlBLMGpITUVXc250eXdoUGktS0tONm1WMXR3YnhiQjhhWlRySl9idnNucUNWSEM1RUFGN2RDSkFka01sMzBmUXg4bzd2dkZydnp6QWJUb9IB_gFBVV95cUxPZEU3WTJIVDVldnpBQUJqUnA4NjZpUGdaV1lwbzVhZnd6a0tkeG1rd0d1STB1Y1FSRmxlY1BOcHR5UF8xNFJhR25oTlRlUlB3V0xjS1IydW9BRDRsYklNeXFKbDNPVmVEemlqSW9WOFh0Rnh3NlpKRy10eWpGSmt6ZmlyVmEtMHJRY21vaWY4dm9DUVZsMjFHWXA1dUkwc0NFdEtxZHR1QWZ4YWt3aE5HOXRxa2lvSWREQmZ0R0tFY1QwaGprMzczWTFvbXZTdEdjU1NnRjZXNGdwaTgyUFQ2R0hvRkJXdzFYRE9CbC1Uc0Y2UGtzUS1YcVl2Z2JIQQ?oc=5",
           "claves": [
             "Supremo",
             "inhabilit"
@@ -678,9 +708,9 @@
         },
         {
           "fecha": "2026-09-24",
-          "titulo": "El Supremo confirma ocho años y medio de inhabilitación para el expresidente de la Diputación de León por su implicación en la Operación Púnica - Heraldo de León",
-          "medio": "Heraldo de León",
-          "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWG9UM1hkS2duSmpaZ2hNTXBfNkFYb2FLWlh3am91OUZocllfSkhIYWxZNk5yai03UXBXS0drSlROOVZEVVhiLWtOb2loVWNqMTRkUk5XcC1vLXczcGlDT0NfeE9Mc1lfU0RJRE9INm1JZDlrVUYyZDNtLWozOFN5X1U1bVpadnp2X2tvTGliSFpvdjBvLUo1QUM0VHdRSkFSNkZ2bmpiVUxLSlBLMGpITUVXc250eXdoUGktS0tONm1WMXR3YnhiQjhhWlRySl9idnNucUNWSEM1RUFGN2RDSkFka01sMzBmUXg4bzd2dkZydnp6QWJUb9IB_gFBVV95cUxPZEU3WTJIVDVldnpBQUJqUnA4NjZpUGdaV1lwbzVhZnd6a0tkeG1rd0d1STB1Y1FSRmxlY1BOcHR5UF8xNFJhR25oTlRlUlB3V0xjS1IydW9BRDRsYklNeXFKbDNPVmVEemlqSW9WOFh0Rnh3NlpKRy10eWpGSmt6ZmlyVmEtMHJRY21vaWY4dm9DUVZsMjFHWXA1dUkwc0NFdEtxZHR1QWZ4YWt3aE5HOXRxa2lvSWREQmZ0R0tFY1QwaGprMzczWTFvbXZTdEdjU1NnRjZXNGdwaTgyUFQ2R0hvRkJXdzFYRE9CbC1Uc0Y2UGtzUS1YcVl2Z2JIQQ?oc=5",
+          "titulo": "Cierre judicial al 'caso Púnica' en León: el Supremo ratifica la inhabilitación de Marcos Martínez - León 24 Horas",
+          "medio": "León 24 Horas",
+          "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPellmT09fdmVYQVprWGhBVjE0dER1S0lCejBVckRsTGFmN21HeVJuUHBKdmdCSmFpOEpWWXBRQzB1QW90c2x6WDNtY0t3UTFsckJLTzV2TzFYTXcxOHdGOG0wZkl0MDBheEMzNTlaWkpjZTBHbWU1c1NkOG1vcnJ3NW9mX2hDQ2xrOXAxSkNodllrd2pJdno0ZHZjZDVGbk1Nd0FzQ3ptZER2TGNzQWx3QUpqNFNFdDROYVUzLXpPdDdYbDNSQW9QLVA4OUZGZkJ1cGdBOTBn?oc=5",
           "claves": [
             "Supremo",
             "inhabilit"
@@ -696,6 +726,31 @@
       "fuente": "google",
       "noticias": [
         {
+          "fecha": "2026-12-26",
+          "titulo": "Ignacio González irá a juicio en enero por la compra de la empresa brasileña Emissao - Diario Red",
+          "medio": "Diario Red",
+          "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYWQ3VC10aE5kUUdRVmxld3UycGE1elh5U1F6MUJvY2l0T0NKenFqQWViZGxEeHVQQk5KSUdXV3FscUNQcFg4TkhFN1NZUkRHNTZobjkzcW8xZ25UNXhZVmdyLXk5bDE4a3dvVVlkNUhONWhoUWhxaWpPTjZtblhaUHYxLVlZQ0xzMHhBU3RKLUlhMG5vTGhlVW1CRkRtcnMzNm1hb1R6MVN0M0N0d0drdjZMeG9DRHZkOXfSAb8BQVVfeXFMUHNtWUtwaHcxdm5wVDJGUlk1cmxQb0pZSVNWZ3lJYUUya0hOWVNRZUlBWTczT29GTlVUSkJuNEVGMng5ak01NHAzRm5YZDV6M3dEcDllUnhNQUhIVktfYnNwa2wxeWNEc2FxUzFTRGJ5c0RIRVFfcUJqMGxEcVBnVkNQLXZOb3hxNjk3TnlXWDRVam9EVGx5a2drUkJVRzR1cXN5Z09MR2pvWjVhZ21LVHVQcGsyQmhsX3MyUXNpSUE?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-24",
+          "titulo": "La Audiencia Nacional absuelve a Ignacio González en el caso Lezo - Estrella Digital",
+          "medio": "Estrella Digital",
+          "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZ01fZ0s0ZFJlMUlIdVdGZGlOLXdzOU9kRGZvc3JtVHhaMUlyUkMwdDBXYXhkZF9vcTJIcFJVWF8wRENScld6QWlrekhOTFBENk0tVWFyNHM5OHBQUDUwM1NnSExhM2ZnYWJwcldLaTVKUEplWUR0czNKblg1em1xenQtUHp2bER2WXpfSVJ3NmMtY1pSY2NGQm4yRmItUjl0ZkJ3b0tORGpmeXd6ajRDa0xBbmVDWXhZMFd2c2s3WkI4S0RkLVVMZDU3LThVbU9KcDVXUHo0dnhJRkh6bzBuNnVZZVMxcXhDd1gtQdIB8gFBVV95cUxOdXc1TGtLdnlzMTdQYk5zcDhpMVJVdEx0M3FOamRxN1RCZFpmUzRzeXdHaW95MzI3aHpwTko2T2xlYm9DZldyWHVwQWdpT280VWVZREhPTWE4ZTB6TXRIZ3pXLWljMUdpekN3UDJWSHI4X3liM19QTlFpOVZiR0hTME5vOTVuQmVHeWNtclpsN2R3a2JLMVdEUVJ6TGNuRmZxRUFaLUVGcThld19EWmM3dXdYTXRSQ3JjS2NOX2k5X1dINDNfcjNSMGI5SFlZRUVSOHNtSFZYc1dMaTdpTy1SNjFmM08xRE9wOW1wdzRQVXBqdw?oc=5",
+          "claves": [
+            "absuel"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "titulo": "La Audiencia Nacional absuelve a Ignacio González por el amaño del campo de golf del Canal, una de las piez... - OkDiario",
+          "medio": "OkDiario",
+          "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRm0zR3ZudzJkOUwtUUY1QmQ5TUxMc1FHS3A4NlVRTW5JSWktd1JvSnFUWTRvc3pyYkZOVjZfNWlfbl92alBXYjkzdTh1djczVWRDTGkzdkJLSk9fMF9VRmswUFRuRjV6WU1jUHozeVhuaGN2dEFoWk1FeEpFSDB1TjlObmtyZWlQdXJjc1NZVDEyR291a2VieXcyRG1CdmpFQzV2anFVZUNoTU8wN2lVRThLOEF4RU1BZWJKSlFab1ExblM2ZjVlajBGQVhXQdIB0wFBVV95cUxOVGtrTFFDLWhaTUZGcjdyQjZsV1d2R1BpbkJXQVNRWEtGeGpiVXV1eTctWjN5c1pTd1dlOUlWV1NSZGtpN3VTelQ5RlI2b01YMGZCZmRHY1BxdVYxcE45WXV6QzZmWXV4X01TVVpURDd4bGlLVV9fUUk1V25ORVFJeTZYSngtbzRVdGpNY1o5dXJhaS1RZDMzd0NwX2pWd19weDFtQl9UM2JrQzhJd21WUi1CazhQNjR6OWxSczNtYW14OWxTMDQta3BQX3EzWDR1Q0JJ?oc=5",
+          "claves": [
+            "absuel"
+          ]
+        },
+        {
           "fecha": "2026-12-16",
           "titulo": "De Lezo a Púnica, los casos pendientes del PP tras la sentencia de Kitchen - La Voz de Galicia",
           "medio": "La Voz de Galicia",
@@ -706,13 +761,6 @@
         },
         {
           "fecha": "2026-10-22",
-          "titulo": "Esperanza Aguirre se desvincula del caso Lezo: \"La gestión del Canal la llevaba el Consejo de Administración\" - Libertad Digital",
-          "medio": "Libertad Digital",
-          "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdDJodjEzemZwZkVodkRqa21hZ01kNkRQOThGWmF4QkRlaS1pV2dLczMwOHo0MDJNajhyY3IxQW1NRlAtMnZOUEVEaDNUeUpCR3NybkJpQmFzcno1QlNTdm9pbHNNQkIzaXJULTZLSTBRVVNWM1ducFVzTTlKSEpKTjRyUGh1eUEyY3NHVGUwNFk1eDg3WUNrSFYxRTdJeTFjbXFzWk1GemFONV9kbElKTE0wXzNmM3ZISFRXazB0akNNa0F1YXpVbTFHNlRRZ29ERkxadlZ4S2QtZnd1ajBTU1o2M0xQVjBjZm02emNfR2lYblFNSjZ2QdIBgwJBVV95cUxOMzQ5M25qZnN4djR6UkFGVXk3Z25fWWxPZHV1S2lCYjBBTF9QMGZUdnhTbUZLcWQyWWVaV3RaWnNmVXNZR2NmeFl1MUIzLURLX3UzSGxCSHdpdUxia1NocmhvRjNXZW9PZGpDcmprUEFDQW01ZHh6SW5XdWZQSVpjN2VqUzlaVmJLWEJ5UUNvMHZwSmljNkJvMTkyaWd0V1NBTW1JXzdwSnRyLVpuY3hJaVMxZ2xsQzQzODlrV2Eyd1BRLS05eXdRUzNSaUZQcTZaaEowOEdNMUxhbm03OFI3S3VabE9vNkp0UFZkWmlYRl81QUVVeFgtbEdIMU5KNVpzNEMw?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-10-22",
           "titulo": "Esperanza Aguirre se desmarca de Ignacio González en el caso Lezo: \"Cómo iba a saberlo\" - El Periódico de España",
           "medio": "El Periódico de España",
           "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXlhZEpodU4yRXYzbXZGSXZlYmZKUkExQmR1azhLeUZDamdvd05jNTkwUUF5TjNHVTFHaDZ3VVdnazdPdVNXRWNUZXVGaUVLT2RiVnBtNHBvTmM3S0M5UUhoaTd3aVlYX21yOFJTb0d1N1JqZGs3Z3BhQkVWbzEyZG81TTh0aVJUcXpIQVowdXlIT3JneERUaUJLSFlhOEZjTy1F0gGjAUFVX3lxTFBNckViemJyUGRTeWhSYlg4dmV2UEZwWGlwZFNoTWtvOUdjZ0RzVFhnYjJuM01xYXZiS29IQWYwZm45ZmlyTU1TeV9pbHVGZ1UzdGpRcVVIbklVZDhOcTZXZnhfRWtac3g5TF95SS1xVDE5UXE2VUZVYnFyV0JLRGRudzRocDBqMDJxcmc4cEZGQXBFdVc2ejFLREpSZVN6QVBGbmM?oc=5",
@@ -720,27 +768,13 @@
         },
         {
           "fecha": "2026-10-22",
-          "titulo": "Esperanza Aguirre declara por el 'caso Lezo' - Noticias para Municipios",
-          "medio": "Noticias para Municipios",
-          "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcFcxWm5DV0sta05iQ0p0bWRPOTl2S2FDQ214dXRZa1NxYUxYc1R2dDdoYzZ0NzZ5SjNzVTh1YTBkdEhLa1RXN1kwLTI2VElQY0dSUVNONU9EM2hHRzh6WTQ1cWxQUzNKMEQ3a20xU0ViS1NRTjk3MFRNRXpBamZfTGJ5RTAtSlFQc1pBOHRiM0xYRlZVMlhXUlRvYw?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-10-22",
-          "titulo": "Aguirre declara ante el juez que confiaba en González y que dimitió para asumir su \"responsabilidad política\" - RTVE.es",
-          "medio": "RTVE.es",
-          "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzI3enc1RWhFNHBrXzNZYnB6VVJ5ZTZzamc4cmFWLTBWUGFnZUtrMjVEcTJzbGtObkdQN0Q4ZmpubnptWE1Yb2lhWFRMQWthTkk4V1hLWDZwMXVuZThCME1VSVplY0M2WDZiTTluNUdYMkxjcTVPdThRQzRmaHBVZkVBVU5yNy1RSGFheHRSU0F6ZHg5R2VQdWZyN1AzZ0cwcVRHRno4OUY0cmZtU2M5MGc3T2s?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-10-13",
-          "titulo": "Ignacio González, a juicio por Canal Golf en la operación Lezo - Estrella Digital",
-          "medio": "Estrella Digital",
-          "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON1NUT0VFREV1ZjJpOHpfTUY2Z3F5TmVyNHpRZWFuWGI3Q0VlZFp5WHlQTHVYajNKdzAxUFEtMGMwSHBiN3ladUZZQ2ZXTndjMnFPeG44YXZRdGZ6NFJNVTJvTVFkSUxGWWNfTTVNWTZQdkxlWjRtN2pJLXRIUG5nOUxTUGFaUG9PRFpqdV8yQWNYaGxoOXZWcXZFZWV2Y2xVbm9WWDFkTTFYYlJybURYNTAwUnE0Uk1rYlpTd3FJMlZnd9IBxwFBVV95cUxORlRtdDVRWnBYaTE1a0ZKSjFkTERGbDlMdU1PSGRVMENMdmIxX3Y4dWQ2QkFTbFVycXhkbERxWVdkTUE5NV9QYktWMEhSczF5REdjcFZZY2ZtTU9yeTI4ZjJtb3h2VlA4YVJFeFA0YzhLWEhyOVdtbFdrY1dKVnRYNDZYTEQxeDViOTd6M0pjb1lWZDgzcUtrSnh6N1loV0NxM3pMN1RQbGhHSGZwcmRsOWhwdGZLNGNIQTloOVVTZm1MNHgyYmJv?oc=5",
+          "titulo": "Esperanza Aguirre se desvincula del caso Lezo: \"La gestión del Canal la llevaba el Consejo de Administración\" - Libertad Digital",
+          "medio": "Libertad Digital",
+          "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdDJodjEzemZwZkVodkRqa21hZ01kNkRQOThGWmF4QkRlaS1pV2dLczMwOHo0MDJNajhyY3IxQW1NRlAtMnZOUEVEaDNUeUpCR3NybkJpQmFzcno1QlNTdm9pbHNNQkIzaXJULTZLSTBRVVNWM1ducFVzTTlKSEpKTjRyUGh1eUEyY3NHVGUwNFk1eDg3WUNrSFYxRTdJeTFjbXFzWk1GemFONV9kbElKTE0wXzNmM3ZISFRXazB0akNNa0F1YXpVbTFHNlRRZ29ERkxadlZ4S2QtZnd1ajBTU1o2M0xQVjBjZm02emNfR2lYblFNSjZ2QdIBgwJBVV95cUxOMzQ5M25qZnN4djR6UkFGVXk3Z25fWWxPZHV1S2lCYjBBTF9QMGZUdnhTbUZLcWQyWWVaV3RaWnNmVXNZR2NmeFl1MUIzLURLX3UzSGxCSHdpdUxia1NocmhvRjNXZW9PZGpDcmprUEFDQW01ZHh6SW5XdWZQSVpjN2VqUzlaVmJLWEJ5UUNvMHZwSmljNkJvMTkyaWd0V1NBTW1JXzdwSnRyLVpuY3hJaVMxZ2xsQzQzODlrV2Eyd1BRLS05eXdRUzNSaUZQcTZaaEowOEdNMUxhbm03OFI3S3VabE9vNkp0UFZkWmlYRl81QUVVeFgtbEdIMU5KNVpzNEMw?oc=5",
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-16",
+      "ultima_noticia": "2026-12-26",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -749,59 +783,58 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
-          "titulo": "Última hora de la actualidad política, en directo | Vox afirma que tendrá representación en las mesas de las Cortes tras llegar a un pacto con el PP - EL PAÍS",
-          "medio": "EL PAÍS",
-          "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVGlNSHVZOF8yWjN1WS1lOG14M3VILUhLWEh6Tmg5VzJycld4clkzbXU2akVlYl83SnF2VlgzYlI0aW1CNXZITndyWlA2NUdxRXROcFZ5Qy1yRTU3MmpKQmRDNkpPZzBGQUhTVk50a1ZCYnVFTG44T1UyR0VTc2pqa0pWcHZROWF1dVp1WGtXWDdrZHQ10gGoAUFVX3lxTE14YmlsS0c2ZjhKUHdCelRhSWJJSklVYlQtRXNMWHo0R3oxSXhLNTNJZEFXVmtGclZOcXJlMksxaHR0aXkwcUY0TUFJekRfNm00VWZGQmVzazNoWHlOWVVocXJpN1ZaV1BkbDh4MGc4bjFHYWRMMm5EeXUwTkNFRmNQR2t1RW9IeDJMRkNtbm9pazdfQWdYdVJsd0puYVgyTV8ycjllWjZTQQ?oc=5",
+          "fecha": "2026-12-27",
+          "titulo": "Fiscalía quintuplicó su petición de cárcel al novio de Ayuso tras ser imputado García Ortiz - ESdiario",
+          "medio": "ESdiario",
+          "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVnFQNEI0cmJEVVVNa01Oc3htVmtCaFpaaEtHWVRfVjhlWFpMSmJzXzVHMHM5c05uZ1FyNTBpMnNfY1RqOVNaTWp4S3FWamxCLTgzRUFWTXVJQXY0TDZZcFB2bW1qZlZ2cm5yb21HWU1INENuM2taR3d0OXJpbzBZZGlDOHR2V21zOGMydzdkZUY3eTE5TUtqWk9zd2oxQ1lTUG1aeklfUjlidUl6VFpwOG9NenRGNmpBMGFYZjhfNVHSAcYBQVVfeXFMTmtvdnd2LXpLTE5QUzJQMHBkMlprZ3lMY3l0SU1oWVBGejVGbjNQMHhIZTQ1eGg2OVppeTM4eEg0SFZVVGNBamNvS3k1WTVkeTFjS3pjOEJQcExfNXJRWlgxUzEtR0gydkxOOU52TjFucGEzWnZlVlJzbGoyN2lkblVEUE1DMTc0MGhDLXlNMEN2d0tJTjhIM3RRLWEteFdJcXVCdDFaUG1DcTJmQkktR1BIMGU1Y0daTldmeEhmVlZTWlhKTTJ3?oc=5",
+          "claves": [
+            "imputa",
+            "cárcel"
+          ]
+        },
+        {
+          "fecha": "2026-12-27",
+          "titulo": "El rastro administrativo del campo de golf de Ignacio González que no desaparece con su absolución - Elplural.com",
+          "medio": "Elplural.com",
+          "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZENZS3I1Uy1Jei1OZnpXWlJyVmF6VHFsTkF1WWFNV1lUWjZ2YlhoNktxMXhpTTNCa3lpNC1BS0xpZ1hoQ3FxdEZuY0R6Xy1tZmdEaW9NcWVkQXFpYlFuUEJqd25KcmlmUjRlT2JudkYySjZvTnp4UWd2YW0xMWZNdEY3QjM3V2loQTBOdldDcVYwR08tV25zRExzS2VtNk5VaHhnYl9MUHZyMFpsa0xVVDNWVGtzNktTbUVrbHZnWFFXV0FfdnNMbdIBzgFBVV95cUxQdU9icHlTcldOV2RYVEdrRXlIZTQ2blhyeHdMR1pHWklteWlySlNFcnc1d3I1MFgzTi1hN1pUSDlIdFEySmJTc1d2U096aS1NTGdOQ1l6UEpjbmZnM3ptLUVYRFM2ZzlJWFBicVd1SkRpQkFPQWRnZFczc1hKV0l2SnVXdm8xVHVwOGdxbS01eFI4UVNwaVEyeHo4b2JJcUNINkJWRTRhTGRRWGdYdEYxS3FJZy1hQjJRRVBlSVRLTXFsak93ek5vWFdNalNiQQ?oc=5",
+          "claves": [
+            "absolu"
+          ]
+        },
+        {
+          "fecha": "2026-12-26",
+          "titulo": "¿Cuánto más se retrasará el juicio al novio de Ayuso? La diferencia de tiempos con García Ortiz es cada vez más notoria - Elplural.com",
+          "medio": "Elplural.com",
+          "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUGJRM2p2WWlxb3hkTlpiQXg4TFVJbl84WEdaWE1EQmoxRUgzRXVuUUVtdDRjZjFTLVZVY0RWbDdIZ3J5blhVUWpuZFh0NFJNYzRoQWotcmtnVlhpM0swZF9oOTI4VWdzZ0xiS2o5cWJtZUZrU05vWWMyVmNvaEI3S3UzYlF1QVU2ZHN6SkhpOW95dWp2SkEzTVNCZzRmQ1BHWFlhV1FNLTlLQnRaVGF6UVMtd1dOdUlIczFQeF82am8tZ0JFN2xCeVNiQ0JKdEpIZk9EczZOcEVOLU3SAeABQVVfeXFMTTY1T0R0bU00OFZpY3hLWUhaZDF3MVFCU2ZPSi1UUTRpRVMxdHZJTEZMc2w3NXppUnNJTTZLZFBXWWRBaFZoUHZXTHp3clVpbXVXSXY0SVNJZHJsNHhkcFN5Y3pETm5YUkhKWll0RElXUkxHbmtwVEFNNzFVR3RHSm1YVjNpa1VyTFozUmplbWNZakEzT2xRNGQ1UnVkMTBSZmMyd3M1Z1Rrb0JESl9NY2k2NnVib1UxLVU5US16d1JTc2dSaFN0Z0VBRE9SaDdCUjBjbTJvUTIyei1TUVJHdVg?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "Última hora política, en directo | El Gobierno pide al PP que \"respete\" el indulto al exfiscal general: \"No vamos a admitir lecciones de nadie\" - El Español",
-          "medio": "El Español",
-          "enlace": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaGZYczEtN095MU1DLTdicy04YkI4RWNkZWVvTFE5clR6a1ljdTU5c3pzdFpoSHd4RnZuZm1TOFdBUUlmalJmY2ktWllIbWNSWDIyaWV4Wm5GOXFrUEluOXp2MV9QVXd4VkV1RDdEMzFNcEQ2enNzTVdNZUNwYUUzZEZaS09aZ2trN0pCNjZCWnRXdjZfMUdzNm1sVXBfTXo4VUZKTHJNc2JIZFFhTkFzZU1wcFJlaGZjeFB0VWRQTlNWRTNXM3dsdF96YjdUMGFSVUlKaFVYbHh6SWFueUhXWDRJeFVJbWlxcTEySmFNOHV2LUlFbGZpRWdFb1VVZ0dITjQ5bDBjNmQtYWNPM1FjTEY5R0xhcVh6?oc=5",
-          "claves": [
-            "indulto"
-          ]
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Ayuso ve el indulto a García Ortiz propio de «regímenes autoritarios» y su expareja recurrirá al Supremo - Noticias del Corredor del Henares",
-          "medio": "Noticias del Corredor del Henares",
-          "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUWZ0bkl0Y2gwck5Gb21DY0I5aEN3Nnl1ZGhUZjNlOXdEelVnYVRuVENnUU9RZnF2eGpYc0hTSVB5TE1VT1ZNazdqZkNWUEZjeHNSSDFfYXpmZXB0T0RkNk10djAyM0dwNkJ2d0Vjel94WkpDNmJEQnk2dFhJbjRMenBNRTY0bm9iSnBwekY5T2JtTlEwWDNVT1Z1dVdaY0gtUXJFSXo1c1J2UlRjU2VnWDFERDdwYjZKeDE2SWM4bm5na3NMc1hFTk5pSUNqd2NVV21rTzNTa2txQnBnMUhQWA?oc=5",
-          "claves": [
-            "Supremo",
-            "indulto"
-          ]
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "El Gobierno en funciones indulta al exfiscal general del Estado Álvaro García Ortiz - Diari de Tarragona",
-          "medio": "Diari de Tarragona",
-          "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE15QW5KOTdWdjlWVzlUSlowN3NweFdKRVdIVEhZUDVXamF2MkxhS0V1ZnppM1pSc3o2R1YzUVBqY0dBOUpVWGtTckpTVmVPZUZEQ19mNHRRREhiNEJVTjQ5TXFGeWMzMS16SUx1c01tWk03anY5czZSc0E0UnRkejVMVGt5cThySmduY3pEd0ttcElGeENFOXhWamJWYnZRZUE4RFB0SC1zdnRsZ0RGWmNqOUM4UdIBuwFBVV95cUxNX2dNcFdyUTlfT015aGhURVpqVTI4NVZpc1pra1NhSFctTm5DUU4yUTQ1UjVSb0hfY2lLRi1YcGxMQ1daMWp1RUYzMURnYUZHZ3JqWXRxTC13dGxjanZrTGo5ajVTeERPeHo4T0RrTUFJQVROeWYxbWM5VWtHUzZaNlpNQXNJMjlSMGVteDRqOExIWkl6am5jc0U4SVZXc3ZBeEZIV1FNbmplZ3dDWldrVVpFVzZUclBBYkZN?oc=5",
+          "fecha": "2026-12-26",
+          "titulo": "\"La situación en Cuba, actualmente, es catastrófica\": Mons. Arturo González Amador, presidente de la Conferencia de Obispos Católicos de Cuba - Hispanidad",
+          "medio": "Hispanidad",
+          "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeldhX1FKMmtPMkhaVTBZSnM2Z3ZRc0VyUE9FbTNCUGlkRmhsYlZIUUlScmd4YUFTTW51SXRyOWlrVEZNZ2M4Wkw5OHdBNkpjNU5SdGZkRW5nbjF0RFZXQW14ajZFalVrWm45Nk1MMTBKZE9OMkVyX1IwS2xPX1JsOWZ4OWNfT3ZSUnhDRVlXNF83X3d0X01lbE9EOGhfaUtubDIxd0Z3cUFGWnl1dVZpUlFyN05sVTJ3bHlVTmhiQkFVQWhlemdIOXZ5dVdINlBFSm5SYUJDVHU?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "El Gobierno aprueba el indulto parcial a Álvaro García Ortiz y reducirá su inhabilitación a un mes. - ORAIN",
-          "medio": "ORAIN",
-          "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEZzRlpiU25VREdoRDBNYS1hRmM1MmN5UXB1aThxN3AzMlRKZlNiSWhBenBrajdRU01tdnhKZnZlRjR3Nmw3WlRvcWxrUkI3YkU3dnhlS0d3b0JSbXdUUWk4TDMwQWpaV2dqdXA4SUxwZW5jak9SaTg4cVRRSWJqbkFSVV9pSi12NmQzMmJrQlFpdDAwZEs3b1IxZEpuTzhyUy1F?oc=5",
+          "fecha": "2026-12-24",
+          "titulo": "La sobreactuación frente al fiscal general avecina una batalla legal tras su indulto - Elplural.com",
+          "medio": "Elplural.com",
+          "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQm1aMVVhZHBxTXlxajg5NnNnaGxpN3Y1NXJwaGZsekd4cXN5bHRzVkFRaXhTUWp5T1RQa2tPMUNkQmptZkMta3NheXhoRmRCZGZyQkVGbDFjMU4xRG9XYTA4QmQzNUxWRkJ6a0wxN0dyVkFNUXRWMTdyZjZHVUM5Z2ctamxDZG9NUFNock9kbXQwWUZjcXoyczItQkQwc29JU0YxQXBjb09aTENNaFNzLTB5c3FvZzJvZnc2dU9n0gHDAUFVX3lxTE01RjV5clZRY2FEYjA1S2NRQTRUdGE0Nzh4ZHo5TnA3UEdIN2hLRk9LZ2VfcjFBSVdCcEI0NGFGZ20yVHNZODlzMDU1aV9ENU5SVndmTzFBVU1aQ0xsV2EydlZBUFl5UTBpdGJwTWJ5cGlhQW41ZHNkbGVGRHlwaVFFWUlfa19FU0lKQmVkR3h0cGotWEQ4a3RGM0Jkekt1dmRhTlhWbU84WWtVd1lTYWlVdnF5d1g0eS1GR3NtQjhkUmM2VQ?oc=5",
           "claves": [
-            "indulto",
-            "inhabilit"
+            "indulto"
           ]
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "El Gobierno oficializa el indulto a García Ortiz y se defiende: «No nos hemos escondido» - CLMPress",
-          "medio": "CLMPress",
-          "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVUY0WjAxMkNUN0ctekNGTEltblcybVVEVXhOZGE5bkJtX3VuMVU5REZpSVFEYkJ5NFlEMm9yd2JQVW9BXzVnVDQwZ1VTWUxkemtWWTRwU0JxblJtWVRwT21NQ0RZRDUxeHRlTlBBNjgxRjJRRTltRURTMndmbzJ4MVFZUnRwcXJDZTc0cWpVQXZvbTNzdW84YlpwNWNKVDh6TUxmUzJlZEJEVmQ4d2lHVG93S002VG1u?oc=5",
+          "fecha": "2026-12-23",
+          "titulo": "Los fiscales progresistas se movilizan para pagar la condena en costas a García Ortiz - La Razón",
+          "medio": "La Razón",
+          "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc1BVOTFISWJnb1VGZHd3UGdWZGZka1p4WWpOQ2VmMmFDcEU0c1JIU0lQbEtkdHJXZnVEMldyaVk3VDNjVzRUZDJNV1hQbFU0YmZVdWRnTGltV3hUNktZMFFRVnN5QXRHZUo4Y2psY1U2b1lVa3J2NzExUEp6Uy10V05tdDk0VVdjQ0xCbFNXQWFSYWpQZjlaeFhvS0NsSGtuZnB3dE93djlDT01QbGRHVldLTURmVHU3cl9MRTFyRW8xOXhvU3NKSHBTdUlyQdIB4gFBVV95cUxQcG4wb2FEV2tBd3ZiRXRDbVBJMTJQOG0tVFBLRlE2UmpQaEVyeWVFRXZ3MHRKUlFlSGhCZHk5dzBwYW9XYmQwUUpVQk1iWEhXckw2bklFUDFUUUZWVXJYOWw3emJZRXpkaU5sbkVnMFd2N0xrT2RIenVVcGJMSWRubWQ2c1VfelF6V3RvN3dKMTVHTEh1N3pGZG1ERWU2YkdVbmV3R205MU5tb3ZNcFA1RG5PbjZOOXdQVGxfR1hpeWRVYVBBZGpLMnRQaWFpYkFzekpZMmVneXBSTUc4RzJnSmNR?oc=5",
           "claves": [
-            "indulto"
+            "condena"
           ]
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-27",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -826,6 +859,26 @@
       "fuente": "google",
       "noticias": [
         {
+          "fecha": "2026-12-27",
+          "titulo": "La condenas de cárcel para los exministros Ábalos y Fernández Díaz protagonizan la crónica judicial de 2026 - Diario Siglo XXI",
+          "medio": "Diario Siglo XXI",
+          "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLUpIcHBteEhtMUVlTGNJaG55cmVMLTE2TTR4akMxRENlZkRGai1pVmd1R01Rc1hOZFI2Q2lRcEpyRTIyZjNMdHpiTHRfcTIyTC1MaF84SHh0d05WTEhBSWFhYmVvNkhIVU00MjlhTVBFcFJ4Wlo0R0trYXhjMzlhUmhQVkxHeGVRSE04b2JWbWlEeG1yQlpTaXU4aVlyYW9jQ2x5cEk5M0lDbWFRc2VqUklhUlhCOEVycFBubXdwQkliX3FDSFhZVW9zdkUyUkdHVUtleVl2ektLOTNybU5HSQ?oc=5",
+          "claves": [
+            "condena",
+            "cárcel"
+          ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "titulo": "La Abogacía del Estado tampoco presentará recurso contra la sentencia de los Pujol - El Nacional.cat",
+          "medio": "El Nacional.cat",
+          "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObkFLQkpSU2JlcmpNcDZuNlRqYzhSM2FXVU16bHllaVNJdG5lcGRtUVRENko1dm1PZmI2QlZoYm9jZVE5ZW54MDNPcXllVWpkYk5CX0VvX3ZKSnpZNGNFaDNmOG9HbEZrUFBmMkljTFo4QWJYYWR5azZOOUcyY0JESkFua2hGM0R1Mk1hZC1tak15Y1lzcFlGOUlNMjA3cDh4TWx2eFFpNFAxX09vdnVWalRJNzExa1doVXpjTTZn?oc=5",
+          "claves": [
+            "sentencia",
+            "recurso"
+          ]
+        },
+        {
           "fecha": "2026-12-11",
           "titulo": "Jordi Pujol Ferrusola reclama al Supremo que revoque su condena con 17 motivos de casación - El Nacional.cat",
           "medio": "El Nacional.cat",
@@ -837,11 +890,12 @@
         },
         {
           "fecha": "2026-12-11",
-          "titulo": "Jordi Pujol Ferrusola sigue igual de chulo pese a su condena y su hijo ya hace negocio con las radiales tóxicas de Madrid - El Mundo",
-          "medio": "El Mundo",
-          "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSWx2b2liX2F0Rk55SVpLdmE3RXFhbmxueFF2Rm1fWjE4NV9Xc05kY2xwREZQT3Z1Tl9iSk51dkpvTml4S3NqcldOUmp3ZDFCZU9jQTF0SkFVY3pfMEE5WkV2YzFzc2psQWNKZ1Y3TnZJSFJESk9tQi1TZEtmVmN2cdIBgAFBVV95cUxNUnhPZ19NLVNrbkxmdEpDNjd1Sko5eGNZVEQtb2dFMy13NEx4ZFZCenROM1lrN1Q2Y0RXX1BQSWxweFNva0hhTzB6NDFXb05CUUd1T2JpSTVzSEMtUldDMkxVeGRsZTJxa3lnakFYWkJOQS1lUGNOQzc0TWFQTW96Tg?oc=5",
+          "titulo": "Recurso de Jordi Pujol Ferrusola a la condena - El Món",
+          "medio": "El Món",
+          "enlace": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYmgxRHN0Qk1wellLdTFYdmFOOVkyVmNnS0ZJTHN3ODhoVUhMY3ZWYmFiWjlIbTQ2MGowVW9QNTY0QXZZb3BOVV9IUW44aWt5NjQxaDRITEdURDNiV29nMjdHM29RQ1Y4a0gwSWRHaVNjdm52WDdXanFIM25OTGJjNmQ4aHVjWnByT3Q0NnVqcUc5YVZaXzhRUnlKZy0weDFwc0VmM3hkWkJjY3YxOWNYNl9kM0duZWpfLWtlZVNqbzI?oc=5",
           "claves": [
-            "condena"
+            "condena",
+            "recurso"
           ]
         },
         {
@@ -863,25 +917,9 @@
             "sentencia",
             "absuel"
           ]
-        },
-        {
-          "fecha": "2026-12-02",
-          "titulo": "El caso Pujol: catorce años de juicio y el fracaso de la acusación - Converses a Catalunya",
-          "medio": "Converses a Catalunya",
-          "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQV9QNzFCMGhITHJrYTVkMHpwZkNkNHV3VmNUSkZrbnVfcXNPVEdFYXV6d2daRjEwUVBsZEJPMEMyZUdWMloxMTZEOXFHZV9VNC15NXp6UVFOeVlvTEZXRElaU2hWUkE0TkpHMldjeng2OG01QjEzM28zRlRyX0d3c0xBaDhFS1ZYQVN0WU13?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-01",
-          "titulo": "Josep Pujol reclama “proporción, rigor y justicia” tras la sentencia contra su familia - La Vanguardia",
-          "medio": "La Vanguardia",
-          "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWnpVSzZHNXV2OXhlNjU5aWs0dG0tUjNMbS1UR2Rqa05CMy1OYWRVTmRuMi12RXdvQTFBemtPQVJpZDVVRlVaeG5ETFkxT2JZejdQRlFLaEhVc252S1BaZlJ2ejVDb3drbmptaUlsVk9fbXR5d0ltTFYyTkpoeU5STDVKaE5xaE5uRnJ2SGFqXzJndWRlMnZnQVhrd1UxVDNjYlozb1k3bjZHSDJOS3VOQ1RidmtlaUV2NHBzckZIeV9XQdIBxwFBVV95cUxORHd1RmxyMHdBa1VrUXdhUEJzMW5SbHBqcjVRQTJKcS1XSENjWUVKblhvUnh5cTh4eTY0VG1GVVg4djhpRWtpZUFISGpUYnppNDhzOUhham5ONXJtakpTTlk5V3Vta0ZoTURiY21jZHF4cDNOdjVSX2dkZVhRU0dudnVWX3Qza3FZWGlJU0N4ZzUzblFWRW01OC1vZGNhMUpXTDhQaF9nVFJEVnB0ZFFMdThxRnNBOFh3TUMxZjl0RUo3dU85U29J?oc=5",
-          "claves": [
-            "sentencia"
-          ]
         }
       ],
-      "ultima_noticia": "2026-12-11",
+      "ultima_noticia": "2026-12-27",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -937,6 +975,13 @@
         },
         {
           "fecha": "2026-12-17",
+          "titulo": "Badajoz y la Guerra (in) Civil: GAL, Gürtel y Kitchen, las cloacas del PP y el PSOE - Howl.link",
+          "medio": "Howl.link",
+          "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB4b3hMbWJnVUF2dXJvV29ueHNycl9QbDBOU2ROdjBqWFFHQmFqOER2SjI3NHhudkZzSTk4?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-17",
           "titulo": "La familia Zabala y la asociación Berridatzi piden a la Justicia francesa que ponga nombre a la “X” de los GAL - elDiario.es",
           "medio": "elDiario.es",
           "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPLTZzd05QSFBjdld2LWZ4T1B3N2tFc2pXUHBMT0h4VG8xZ3plUk0yY1ZXMVRNQlpsMGFrTXE5N3BfOUROMm5kNDU4ZVp4eXJjem11eWx1Tk9vdlFvUVJhTXBlVDl5MWtUSUdkVzd5eHZVYjlMMk9RdXh6TG9YbHJodC1qeWNjVVZ3YkpLNkpoQjVBZHBicndBLWRyWG5NSk81VVRTZzd5UTZ2endnekVJTE5FdEJnWkNqY09nZDF3VUJ2VENGZlJZ0gHMAUFVX3lxTE85Wm9rZUJTVDI3UWEyVEVlMDFUaDE2eHNNRi1ZUGMwaE5fRUVsMVFlb2VOZVQtOFA4Wmotc3ZDbFZ3RXRtVzkyX0I5RllucW9xenprNVJPWjJPVmFsUzA0SE9wcDFnZ1VWUnFRbUJoMGotMFVUZUU4ZWtSWlNTVW45ZnUtLTBOV0drTF9nMURUMkRqQm9QcjdwdkFRUkpVVTAzVnlMQzBjSjhqdl9BcDNaWmtYTHpyRUI5RXRQd1BObW1PSkVSRGtwaHZ0Ug?oc=5",
@@ -966,15 +1011,6 @@
           "claves": [
             "condena"
           ]
-        },
-        {
-          "fecha": "2026-12-12",
-          "titulo": "Los documentos sobre la X de los GAL: de los archivos de Guerrero Lucas a los papeles del Elíseo - elDiario.es",
-          "medio": "elDiario.es",
-          "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNU5uWDlNWjRGa2dzRzVBWE9Lam1NcEhfdFl1Yk9BLWxzZGNjdktneG8wamp0aXVRSW40VndiRjZONF9weDdrT28wbjNnejk2dEVycW1UTGNNQWFfSHlIRlhKRFprR2RlWXNYZlBUVFFPVVVVZlhVN19sZTlic05sTUhEV053NmFFOXZvZTVhVEJEek10MUltQmpKUHNEX3pnSk4zSGZsQdIBrAFBVV95cUxPb2FiWjJ3RGR3enBOMDRqcG5TMnNIUVhsRVhpWS1fVDhxS0dseC16MEV1VnBSQzZQTFN6UUpyMlNmUW9KSW14dWZtU2xiSXhYMlBsZThKZnJ3c2lSWGdwMkNNTnVaV1V6YjdLN0ZPUFZ4ZUdqemdnaktKSnZJdmZvbUtHdWtWWTNqdnJ1Z3RQRjA3U0N5WFZhQldFdnVHeVhjbGxqMmJ1Y2xqOC1W?oc=5",
-          "claves": [
-            "archiv"
-          ]
         }
       ],
       "ultima_noticia": "2026-12-18",
@@ -985,6 +1021,13 @@
       "consulta": "\"caso Roldán\"",
       "fuente": "google",
       "noticias": [
+        {
+          "fecha": "2026-10-13",
+          "titulo": "Tal día como hoy, en 1995, publicábamos: La Guardia Civil festeja a su patrona, la Virgen del Pilar - www.diariojaen.es",
+          "medio": "www.diariojaen.es",
+          "enlace": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMTBQc3BnTzhBZlloakVfc2pUYkhDc1lpdnJaX2swWnZlQ1lWMk5VRHUwWXlLM1ZZUmtzLTcyUy04TDdsa21GYUptZWJZY2Z4R3RKdHhEWUppMURwVzdTblFQRHJRckNYMTFYUzhkRU9qTDgtUHdFSXNXSEpGNmktYXJKblFMX0NUSy1VRkkzREVOVW9veEZVOUxXU0xPdm1yNG5FckQ4ZkxKM3FIV1d6NERKSlQwZF90Rk5NeF9ZNk9OTnNVYlp4OG91QWNJZVFpc2Jn0gHYAUFVX3lxTE5NTDkwTzNhZXh4aVlEYlhKWkNySURyY3hfdzczVHJxa21jUll2eHNfRHd6UEpBcTZYRXBqTGxEaHZqcUFEUUJsZ1hGVkdWTTRSbWZGbjdMWGtkRjFHX2V4cGFrZ0NidTVvdzgwdlMxMzc0ejZRM0ZEdDJmcHQ3dl9CQ2ZPRTZyRjVqc1FWTjhiOXMtNmFhb1l0WDJxWjJIWG5RM3JxUTZBNkJrLXFndkpKT283RHU2WEdDZlYxUEY0LS1lNXdfZ2hsc1J4eXpub0EwQ0VWYU11Tg?oc=5",
+          "claves": []
+        },
         {
           "fecha": "2026-10-05",
           "titulo": "Todos los proyectos baleares que se detienen con la disolución de las Cortes Generales - Ara Balears",
@@ -1000,24 +1043,16 @@
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-10-05",
-      "posteriores_a_revision": 2,
+      "ultima_noticia": "2026-10-13",
+      "posteriores_a_revision": 3,
       "revisar": false
     },
     "juan-guerra": {
       "consulta": "\"caso Juan Guerra\"",
       "fuente": "google",
-      "noticias": [
-        {
-          "fecha": "2026-12-01",
-          "titulo": "Felipe González: de la camisa blanca y sucia al púlpito del gran entendido. Un artículo de opinión crítica - Xornal Galicia",
-          "medio": "Xornal Galicia",
-          "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUTBwUDkxMElPZWhuZWpqVmFfSU4xQ0JYWFlDNWJ4UExHR2FhUXlHekhXbFV2T3hsXzlObml1bVI1cndqZWpvXzVzWmk2TFlDeGpsUkg2T19qSXc4dmtLTDJDdTFhb2h0R2Q0T0dCZWJoYU1jblNCUUdZcmRPVUI2cEdFTkFhMWtGcVhPTzlTRnlZSWR0YjlrX0RONnA2U2toOHRRWXV3NTdyRGxkblViMUVtMno1cmp6ZnRtdXpjR1BST0dHblcycEx2MHpLdWVKT3lXQXkwcXB6cmlaVDhnTVFnZVZSWEdELUE?oc=5",
-          "claves": []
-        }
-      ],
-      "ultima_noticia": "2026-12-01",
-      "posteriores_a_revision": 1,
+      "noticias": [],
+      "ultima_noticia": null,
+      "posteriores_a_revision": 0,
       "revisar": false
     },
     "urralburu": {
@@ -1056,6 +1091,13 @@
       "fuente": "google",
       "noticias": [
         {
+          "fecha": "2026-10-25",
+          "titulo": "Entre Banca Catalana y el Cártel de Sinaloa - EL PAÍS",
+          "medio": "EL PAÍS",
+          "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNk5ZRlNlOEJLdWQxbGhQdkxBZEZqVEhfaE9wYkVUTjM5LWlZVmRBMmFYNHpnQlZ3SGVwZjc1UWM2S3B5SG5kY0htM3g1NF81TG1tWEZaX3pRU2xZTXBQWlAwb2t5QzFnYzhjTURnUWRYWTRidk5VR1JlTlJtTnFtclVJUjZGbGZFd1NDOGdxRDVURWk2Vkc0eF82UdIBrwFBVV95cUxONUJtd2NsVURaLU5URmV1ejZqSWJyOEczS3Rac2pSUUg0NEZHV1luX0hWZFZjUmRwekc4c0JmdmhvYVl5S1k1WmFCSzhtT2dkUkNUczkxWnNzWkxrUEVPdGRhRDFWOHptdVZQS0pIVVZOTlFHT2JBdEpPRGE4NDFtbGFjNjBtWlgtR2V2UmF2eXRjUlE3MURldHQyOUQwbktJd3E3M1pCSUJJU3N4c0lr?oc=5",
+          "claves": []
+        },
+        {
           "fecha": "2026-10-10",
           "titulo": "Fallece Piqué Vidal, primer abogado de Pujol y socio de Pascual Estevill en el chantaje a empresarios - Libertad Digital",
           "medio": "Libertad Digital",
@@ -1070,24 +1112,16 @@
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-10-10",
-      "posteriores_a_revision": 2,
+      "ultima_noticia": "2026-10-25",
+      "posteriores_a_revision": 3,
       "revisar": false
     },
     "naseiro": {
       "consulta": "\"caso Naseiro\"",
       "fuente": "google",
-      "noticias": [
-        {
-          "fecha": "2026-12-20",
-          "titulo": "El precio de la corrupción. La larga sombra sobre el PP - Noticias de Gipuzkoa",
-          "medio": "Noticias de Gipuzkoa",
-          "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOREhlTjBPQlRDY2tLZWU0Q202VkwyWWdrWVlfSEdGZXZfTHQ5YnpielNPRDVibERqSkFHWHRCTXNBMEwwc1Y4TXlqVWpDOUFGaTZDcFR4aVpMZ21HOTFiLVdyY1hLS1dVUFBjWUFIbFdtV1hSQXlEc3d6MVlIdDRwbHdDbGhrYmJsNHZvNVFmdDBJNnp1TC1KeXJnNERYcm4zeS1iQtIBqgFBVV95cUxOd2xQcHc2VWVQOUhsYXJpYTVScWdDc040c1c5WUhLeHY1RHNwUHEwRl9vMTNaeFFjSkNBWjhZNnpJWUN6X0N5ckVkUVhYSHBFRW1BR2F1YTFTcU1tV3JKeE9QWkFuaFR6SklSSkdXMk1iVDVoSnZ1eTJLeHR2S0RpRGxoZjkyamhoY3ZkRGpOemFmOXRsTlRaT3FiNnE2dXRJcGRZQUpsRjFZQQ?oc=5",
-          "claves": []
-        }
-      ],
-      "ultima_noticia": "2026-12-20",
-      "posteriores_a_revision": 1,
+      "noticias": [],
+      "ultima_noticia": null,
+      "posteriores_a_revision": 0,
       "revisar": false
     },
     "casinos-ciu": {
@@ -1129,37 +1163,16 @@
           "medio": "Confidencial Digital",
           "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNWXoyUjRUUjdFT1FMa2xHYy1RQ01pYXZQNmdUdlV6UDg1Z2ZrdFpUNTlaNWgyaEw2OHVJZzhFNEEzZmFlQ20wZllGU2tfdDlMeFZtdVZYOVZ3VUVPbVM1RnNZeHVRd1o0UDg3bTFfMzBSdkU3Y29VZVJ5Z3hIZ0xMUVQySXU4SERrU2p3TjdQZnlENVhFM18tQWMwZVEzNS1VXzJGckcwWkVYT19oaTNBbG9rYmpuak1wa3JVNF9pU0tuMEZudkg2M1d6MU9lMmhaVkVORHQ0MngwekxsQkNSMHRxSXFObXhWT0s3azlPNWxQY19wUFBaRtIB_gFBVV95cUxOeUxqU05DdFZmb1RpSm10MkZaWmhzODJuN3YzbnhrZXdSclNOQWpLeE9xV1Y3YWljMVNKbzI1VFZSdUpKM1E4enlKVDBRQXpzR1E0TlhIdHJfdFlVazgzUXIyRnZxZTVob0VqVFlkR3FnekpaamdQUlJBQWNVbjFWeTRTSjVPcHIwNWIzSEE4dUkyZk9XdGpUVER6b21VSFEyWWNhZ2xsVUFZYkFhR0I2UHluaktrc3ZiWkV4cUZNaklaMEdNZVBySndOV2FnRlFHSkNCX18za1NXQVhub2Q5WmwzZ0EyUXN1YnNlMmQzTU5NSmxNZktZNzhENGVlUQ?oc=5",
           "claves": []
-        },
-        {
-          "fecha": "2026-08-28",
-          "titulo": "El juez instructor del caso Malaya es nombrado refuerzo para los juzgados de Ceuta - El Periódico",
-          "medio": "El Periódico",
-          "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTFA2bDRRemFfT1pUbTBTV0Y5N0t5b2dqZ05HUlZtNTlHX0tWMTMzeUhPb3B1LVhzNlhQM1otSFNBSDRNVW51bVpOTTJoN1ZoOGlNRGZtd09SS3ZCSUw0aEt6TWtEcmNPMjAzXzl3OGZFLThfSzBZSURJWmZHcXpRM2dhclVvRzlKT3VNZGVrOHBVMnNjbUE5ZjJ1RS1EYkdKVmp4cmtUZ3BaaEU4Z0VMV1luaTVkU0dIZ2d30gG7AUFVX3lxTE1kQVZOUHBQUlRBMTVQY0FnalN0cXo4dFlBV01NXzZodmdjT0dianRhZy1IdHJ0MjR0SHNPa2p5dnVZeFNDZlY0a08wUHQ4WjMwYkNFcVhhYld1cWNOcG5UcUJucFhDSVRtMFZQVGlacTJ4LVlOUmFaV3VTUGM3aWh2S3RGQlh0ZjBPWDJVc2k1WkR1TXlkOE5TY2ZKRThETWVaeUFNMnJkdC11T3FUNldxYjNmRmlHUUx5djQ?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-08-28",
-          "titulo": "El CGPJ designa al magistrado que instruyó el 'caso Malaya' para reforzar el tribunal de instancia de Ceuta - Vozpopuli",
-          "medio": "Vozpopuli",
-          "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX2dwdW1IdnJTYXlQbVg4cEVGSUtCYW1Calg5M2ZObUNqRkRWZ2ttbllsNTFPZF9QSGVEM203WW1FYUE3aHlad1hqaXoxTXpxX1JPVVIzd1FEUnlwTTNwQjJHSWhqbzVweldoNXZpa1k4VHE3WTA4Nk5uemhWQVk4Y2xTSWVmdHA1NnZtaUlXRk5qaUlNWVMtbXEtUWRuMy1oQl9BOVBOd2hyVlgxekMycjA2Slg1U3BZclBWWFRCM0VvTXd5UkpXREFOUlB5aUtIa0tJanlsenpCbFE3RTVsYdIB5gFBVV95cUxNM2JZWG1RZWhLMGxNQ29WNENTMEx4SDFJMzBnY3VlMWZseS0zN2JYZElWNVpaQ3YwY1VMUlJiZXFCWFc4eEM2Ui1FNmxTNjZZVWRUOEhCU3p5cE1HdWhoQmpFWWtfdk9MR0NBakJDYUJaVlMxdG82cFpFc0ZfOFYwVnBLSjQzWnMyMUNoc2tlVC1YdXpEaUNpNmJlODVVQnM0aEpVa190cjN5T3Y5UGFYR3Rxb1VVT0pub2Y1cUNEbjZXd1lFNEQzX1JIVDFGbkNfTWFqUUpGR3FEZ0ZISlBMYURmV1Zsdw?oc=5",
-          "claves": []
         }
       ],
       "ultima_noticia": "2026-12-13",
-      "posteriores_a_revision": 6,
+      "posteriores_a_revision": 4,
       "revisar": false
     },
     "noos": {
       "consulta": "\"caso Nóos\"",
       "fuente": "google",
       "noticias": [
-        {
-          "fecha": "2026-12-18",
-          "titulo": "Caso Nóos - El Día de la Rioja",
-          "medio": "El Día de la Rioja",
-          "enlace": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPY3drMDE1dnJ1UEhhSXlyZHpHeHNUbDB3bkFfMWlCWkFmQkRlU1NIVFFkVmlZc29SR3dFeXBBX2JNU25qQkVNRTB0RDRnTFhUQ2NrcHFzUTBVSGlHbVY2d2VBRW8?oc=5",
-          "claves": []
-        },
         {
           "fecha": "2026-11-09",
           "titulo": "Mara Peterssen: Arranque del juicio por el Caso Nóos - RTVE.es",
@@ -1192,17 +1205,27 @@
           ]
         }
       ],
-      "ultima_noticia": "2026-12-18",
-      "posteriores_a_revision": 5,
+      "ultima_noticia": "2026-11-09",
+      "posteriores_a_revision": 4,
       "revisar": true
     },
     "pretoria": {
       "consulta": "\"caso Pretoria\"",
       "fuente": "google",
-      "noticias": [],
-      "ultima_noticia": null,
-      "posteriores_a_revision": 0,
-      "revisar": false
+      "noticias": [
+        {
+          "fecha": "2026-10-20",
+          "titulo": "El homenaje a Prenafeta: cuando el pujolismo recuerda al “gran servidor” e ignora las condenas y los fracasos - elliberal.cat",
+          "medio": "elliberal.cat",
+          "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSWoxemEzQWNoaU54TEhVR09pOVNqaEJqbmU3RG14RTQ3blFMUUN5Q3UtZU5zeWF4aV8zQmxwRWNBNE9tSmhtdzg4cEVtTllHbzZRVEdVdndwRzhkREVyaUVMVW03aEcxV0l3bFd5ajNtUklVMS1pQVBqb0RLUFNyTUxJMFJVVnlscjZ5OE1hMVdJODlrMU94WHgyalV6S0xKWlVEMUtrd1FHWmgzcDk3eTZLMk9tdUpFUEI1MkEyT0IzeWotc2JuMkVNcm93Vm5kX05YMXZnOF8yVEJ3?oc=5",
+          "claves": [
+            "condena"
+          ]
+        }
+      ],
+      "ultima_noticia": "2026-10-20",
+      "posteriores_a_revision": 1,
+      "revisar": true
     },
     "palma-arena": {
       "consulta": "\"caso Palma Arena\"",
@@ -1269,9 +1292,9 @@
         },
         {
           "fecha": "2026-09-04",
-          "titulo": "Cuando el juez Grande-Marlaska ordenó a la Policía informarle sólo a él del caso Faisán - ABC",
-          "medio": "ABC",
-          "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnVRN1VWX1V6Y2RJRkFmcldiRFVXY24wal85VXJsOGdsbWc3a2JtemYwenNibm1hcUlOSUwxMWlYVHFYV00talozcGdRX21GVHowYmFsN09sOWhFVGhwcW1HN0dzS09ndjZSY3dkajlKemFlMWc0MnRuUlZ4TGZjVnlIY3JpcHF0WU9aTFRVZE5vWDVkODNwUHdaVzNzZHhzYVEtcU9aRFFuUdIBrwFBVV95cUxOWFpKTU1IaURfZUVZYXY4cERNUlYxajFpdUMxVUtJT3pzTDdvVGVuZHNFaldDbVlQZFpmaDhDU3E3LS1uTmxTQzI1VURYX21tX0U0WXJ0ek5TVVJDaHBwMERqWWRCamV5eFE1MzV4b20zbXV6eV95aVIyZ2kycnZsZHlkMnlLZ3R4UWxpaTZxZDlua3FoSHhvNHZOeFFSR2R1TnpxeHlOcWpTTFI2MldJ?oc=5",
+          "titulo": "Marlaska, como juez del 'caso Faisán', hizo en 2006 lo mismo que ahora critica: ordenó a la Policía \"no informar\" a sus jefes - El Español",
+          "medio": "El Español",
+          "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbWlzT0I1ckN4UzZobTdwVkRCR1E3aXZBSHdWaG1OWEZ1V1NsdU02eC1mMjFCbTg5WnhDQW15OUg2NXRRQXZiRXFtTjFKVjZ3Tk5yUVZmbURsVXk4a2RCMTZWMUVGMElMdGU3Uy1LX2FpbllWWEFqbWpxN1ZRZ2I5TmhteW1tWnRaR0JKNnNqWnBIMktvR0QxNzlxQ3QxMmxFek11WmRCSWVoLXliOV9GNDNfVDFVVWp5WFFDdUNacURwQzJUamVlVWg4MnRidzVvV3pBem1WaDJ4SWZMaFhTYXFjd2hFNWFCNTdTWU530gHzAUFVX3lxTFBkSmhYZ0VCamcwYVhNRmEyaGZHUmxJQkdqSTg4cFAwQUdHaFVycnEyUWpEYmxvQk5XQWNjYTVWa2p6eXZvZ0JDVGtfRk94X0FLeHRXQzE0b2ltTzBHeFBlN2J2TVBpR19FM0JZNDk1dHF3bGgxNklWNTJpQjNvYTI2N3dNUHJRMW4tY00xU0JwV0FIUzdhNGt0RGhlWVJ6RkFDRGRIMGozRkZlZ1hqN0NMNVBjaDh4NlVGSHRRMFRWWHlRSFhRX29aS09aU09nRkpvMWxZNVRpN0hhVVN3OEQ5MXduRjdFN0xtbDZjZG11T3dzZw?oc=5",
           "claves": []
         }
       ],
@@ -1435,6 +1458,26 @@
       "fuente": "google",
       "noticias": [
         {
+          "fecha": "2026-12-21",
+          "titulo": "La conspiración del 'caso Bar España': condenas de entre ocho meses y más de 14 años a los seis acusados por delitos contra la integridad moral y calumnias - Maldita.es",
+          "medio": "Maldita.es",
+          "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmtQMXhNUjkzZVdicC1QVWtLOXg5UUNyWm9MSjBqZlZtd0lGa090SmZZbjd3eDR2SnlPMGt6NXBhOXBSeDZvbzJ5MnVPV29pcEFmbHRBa3Nvc0wwbGp0cTdaeXMzRzQ2bmRQTUFBMGdXTmhiMXl5VkVHOWFLSXlYcW1rZU8wWXBzaWFUa09VcHk4RlpOa3c?oc=5",
+          "claves": [
+            "condena"
+          ]
+        },
+        {
+          "fecha": "2026-12-21",
+          "titulo": "Condenados a penas de hasta 14 años de cárcel por difundir el bulo de abusos sexuales y asesinatos de menores del ‘caso Bar España’ - EL PAÍS",
+          "medio": "EL PAÍS",
+          "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOFMzNFAwZEZINUZkYkNLMkpQWUpScVRDNHJmVk1PeDhKOENxc3JSWXFWb0F1WWl3eG9ROUxuVzc0UXhENnZyWVJ3eV9CbDVuQzdZTnU5dW1BYmRzVjlmWWpwWkFRZVROT0pIa1FqUFRwdG1QQ1NURERrZW13RkdlaVJ5ckVmaVZweTZNUFNhNkJBMElEREFEbldzYUhsc3Z2cXNHdEtpQUswaGFRY1pQbUNQa0V2TEZNU1VFX29fR0U3OURjMVBWcmJ0eTdQa1lwSDJmTkxnNms1dGpwYllNMkFNY9IB9wFBVV95cUxNS3d0MUY5SnY3WUFYTFF6dTROYVNqWHJINi1yVU1fbUYycFlrYzQ3R2gtMGw2REw0UDVJRlJ1QjgtX3RpWDh1Y3dzOTRlMklzZXhKLVFTVTlHSm9zZFB6N0UtbzRDdkJmQ0Jwel9PU1NkcC1ZYTk2Y0puVkZyY1h3bFJEcERxcnItMk8ybWVtTDd5dXlEeXNuOFhjai1XVDBFOWUzSXZsOXV5NGZDUU9HNFhTUmJQTWtlZjhYUy14cXd1bEo4XzY0RFNNRXh6cUVSajRtLWxoeWowdW84WERiZWJTNEFyazdFQUlCQ3ZYTkE1LU0tQW9Z?oc=5",
+          "claves": [
+            "condena",
+            "condenad",
+            "cárcel"
+          ]
+        },
+        {
           "fecha": "2026-12-01",
           "titulo": "Efemérides de hoy 1 de diciembre de 2026: ¿Qué pasó el 1 de diciembre? - Antena 3 Noticias",
           "medio": "Antena 3 Noticias",
@@ -1449,49 +1492,28 @@
           "claves": []
         },
         {
+          "fecha": "2026-10-22",
+          "titulo": "El duro testimonio de la jueza, Camps, Oltra y Carlos Fabra por el bulo del Bar España - Castellón Diario",
+          "medio": "Castellón Diario",
+          "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVTE1a2w5S2xoUmpOODRqaTVKaEpTTGdQR0NObklTcm4wUGhyNVBpeGdPUmluQWQ4dm1rNmd0RU9wZl9SYkFHRDFodXl2MHlLazFGdVhmZ01XZUhzQm9QdmF6UE1NX3QtZDllN3BUSUtxcXJYR2pESjh4XzV6eG9yUV9SdklXWG0wRVJCWmRXMFNfTTd1bkpycU80cWY0cGZ1cmRRcVZLWG5YU3pwVUdUcDFTUQ?oc=5",
+          "claves": []
+        },
+        {
           "fecha": "2026-10-21",
           "titulo": "El día más mediático del juicio del Caso Bar España | Carlos Fabra: «No recuerdo nada» - El Periódico Mediterráneo",
           "medio": "El Periódico Mediterráneo",
           "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRWtjT29TZ280bGdYeU9ab1lRN25uWWxZbEFGaEhrZ0lqQWhyeEUtZVAtYjBIWHdlSW80ZlFvS0FuTHNrTFF3dnlDTDNPSTRMMXhtRlBVT2lNdE4yVEtFSjVTVFFYYUtKUUxDelluVVJfNDEwZHdwNGhLUU1qaU9DUWVzbnd5dVZwQVhiMXJibGNYM2swR2dDMEJTVVVBVnBZN0l2TTdfRnJSdExkeURWZ1V2Q3RyNEd5d0R4T1BKMFE0eHdBOVQ4VdIBzgFBVV95cUxQWm9iVkVBVDVQVGJmWWJkZV9md2lwZXFOa3pPTTFYUUtWcl81Y0w3enZpTjREeW5Fd09QNWxEZFZBMHdUeU1zNTNGY0dLLTJEZV9NNmozaG5iM2U2Y2pvYzZnek11bjRuVmVWU1JfT2VNUi13ZHRpU3BBWU5nVmFTVVAtblM5WDU5OHc2Q0g3ZlRuOWZrOWxYOW51ZVZ3UkdNRjB1c1FvcW9GSXhBUmVXVVJoRmc2S0ZHRURiOGllVXZzLU9vRVlGdWgzVGN5QQ?oc=5",
           "claves": []
-        },
-        {
-          "fecha": "2026-10-21",
-          "titulo": "Carlos Fabra asegura que el caso Bar España fue una de las causas por las que abandonó la política mientras Francisco Camps afirma que le involucraron para hacer el caso más conocido - Cadena SER",
-          "medio": "Cadena SER",
-          "enlace": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOczN0OGdKeUxvbEMxUkU0TlRkRGNRNE13ajVfR25lMkp5RF9LbHhOMnFVVkRoNzhJUFVtbnRiYi1MZXJvOXdPV1dtSUpNSzZvRF82TVNiRXE2US1VUXdaRWZvNHV3aE03NlktS0RtbVNLb3g0NHVjaDRNaUdwaXhLcUNWWjFjVS1yNTh4c0g0VnN1RDRkbkl1U0ZLQUZaTnZmT2M1Zy1HR0tpN3I3WkU0NFJpVDl1U0RBZWtnUzQ4dTBIOFp4d3dhWFFPbVB6aW5SaHNQQ2V0UHdGc1JxR1NiOVhwanJLWkVPbWJ6OHE3ZTQxczdOZWVSQkgyVzByVXdzVy1lQm1mLVBtZFpWNE1yNzVmem1HS3NoLWFaR0g3MmtwX2UwMGZGQ0k1NUxIbTlfcm9iazJWc0p4cmJ1d1pCTm9mNXZBNkt6S20xdDZGVWYzWXY2VUVPcEgwX2YydHk4NzN6TzFiNU9EaGV5c2fSAYIDQVVfeXFMUHV0UVdLOTRIYTdsZkk2ZWFJZDdTNHRpOVBBRUNFeXR6NDdzMGlrRFdCOXVQVXN1VWRiNUtabVFqVVBnSkFuWjliWlB6cHZmZF9HQndsT0h4TVIxVjAyTGY2a2RRODlSTWwzNUQ3bEtfc05EU3c2Q1BYaDBkTjdXVnpBNHdPNjhBeEV5UURabFlGRXR4R2VUUXh4a1BPbGEtbURsVWtYYnFDSTY2ekhrbTJXVlIteWsxTHFnVFVsQWpTaFNGVlNSM1JXSFJrU3hJRVEtRl81S3NDaGtTeVBoNDJ3RXJrU1hXYnNKNHAxV3R4aC13UURJbl93cUd2eUs5Yl9vMEt5WDFJbC1Id2tiejNrZVYyX0pDM0pFSGFHY3NBMjJJalBKSlRtNnJ5X2JzXzVjOWl0Y2JmNm1aQldja25xZ0ZIbVlIUllzS1F6TE5vc2RENWFNMmtUM0pPUWxtMmtzWTBBTHRYSWdSQlVxSXF2dXY4aF91OXhHdDNMU0tqbkE?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-10-21",
-          "titulo": "Camps, Oltra y Fabra declaran como víctimas del caso Bar España: “Fuimos utilizados para darle eco al daño moral” - castellonaldia.elmundo.es",
-          "medio": "castellonaldia.elmundo.es",
-          "enlace": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWVJCSXNqelNuTlFOT2IyMFB0SXNseEt2eHNnYVJSenc4YWV0aVBaZ29NTWtYTVpOTGVjU0dSOFNQT2VuaWthT3NDQU5qUGswOXVyUWMtN2dUMGdpdHYzMjg5dTFqdWFQcnZBTTBQc1lxLW5tLXRNNEgxcHh1ZElxaUluQy0tQzBhZUg1Y29sM0dKQ1dQM25id2NDV3NpQnVweHlxVXJoRGxSVDhfMGpMU3UyaERodTlmcDRZVUhYd1JfYmdCNWlCZ0I5Wll5R3k1cUVZY3ZnSEV2OHFrZXlnWHdwVXVTS3o1UDlqUjd6S2d2MzBX?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-10-21",
-          "titulo": "La conspiración del 'caso Bar España' de la que no hay pruebas reales y ahora se juzga a quienes la difundieron - Maldita.es",
-          "medio": "Maldita.es",
-          "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmtQMXhNUjkzZVdicC1QVWtLOXg5UUNyWm9MSjBqZlZtd0lGa090SmZZbjd3eDR2SnlPMGt6NXBhOXBSeDZvbzJ5MnVPV29pcEFmbHRBa3Nvc0wwbGp0cTdaeXMzRzQ2bmRQTUFBMGdXTmhiMXl5VkVHOWFLSXlYcW1rZU8wWXBzaWFUa09VcHk4RlpOa3c?oc=5",
-          "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-01",
+      "ultima_noticia": "2026-12-21",
       "posteriores_a_revision": 6,
-      "revisar": false
+      "revisar": true
     },
     "tarjetas-black": {
       "consulta": "\"tarjetas black\"",
       "fuente": "google",
       "noticias": [
-        {
-          "fecha": "2026-12-15",
-          "titulo": "Redsys reconoce que el ataque del Black Friday expuso 500.000 tarjetas: solo tu banco sabe si la tuya está entre ellas - Hoy Aragón",
-          "medio": "Hoy Aragón",
-          "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTHE3Y01HNEM0NlZFeFl1VDQ4LXNreXc4MUFQNHNFcUZRUTdYTmxtLWtzTmY2cWJ0WWl2aDVwTVBDN2VHbHJjQmpKZWFuRy1OLTVUNzlUdkRFdE0xa0hyT0lob3U4cW4wZkZnT1d0ZXp5SFJUZ25zeEh0M3dpQXZSMFg3S09YMzBnYV9EMjROUzlFY1FjSTN6cGxXSkgyVndXNmxoNFk2a190TzE1UnJF?oc=5",
-          "claves": []
-        },
         {
           "fecha": "2026-12-08",
           "titulo": "Pesificaron el límite de sus tarjetas Black y le hizo juicio al banco: la Justicia ratificó el rechazo a la demanda - Infobae",
@@ -1526,9 +1548,16 @@
           "medio": "Mi Diario",
           "enlace": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYWZ0d3dLZllJVEU0dFdOSHhRdlhZX0x6OTVJY1l1dnZ2c3pqNHZUVHJnVDloMzBIdURoNm83eG9nQUJ0VHhUTTN4dkJQTHRyMkZ4MUZyclotYmUwdGFYcWU0c0Z1RFdidUNucFl1dl9nYnJEQV9rMC0tdGRiLUt6SUFNUTN3VVZKN1lQX2xVMDUxWm1fQTc3NlNVWDNnd21NUWlQTjBaMGJzV3VITEgtMEwwN1NkMjR5aTdySllDcFhJRXNYbXUtV2w4TlpOUzA?oc=5",
           "claves": []
+        },
+        {
+          "fecha": "2026-11-05",
+          "titulo": "Cuotas sin interés: Todas las campañas con tarjetas de crédito en noviembre 2026 - Chócale",
+          "medio": "Chócale",
+          "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWFVRbVlHSzd0RVFPN3ktVm5jM2ZiUGFuMFYwd0dOSVlwcERtZFBjVGQ4Skp4VVdkYVYxdUJQMGluQmZSVXhaZUVta3RBR1dmSnlOQkFCS3VZUHpuYV82V0lOdjdaVWxWcndMUkw3WEs5SjJRMm5vcUI3YkJpWjJ1cHY4WTNWdkNl?oc=5",
+          "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-15",
+      "ultima_noticia": "2026-12-08",
       "posteriores_a_revision": 6,
       "revisar": false
     },
@@ -1536,6 +1565,13 @@
       "consulta": "\"caso Tándem\" Villarejo",
       "fuente": "google",
       "noticias": [
+        {
+          "fecha": "2026-12-21",
+          "titulo": "Un nuevo audio de Correa y Villarejo señala a Aznar y Rajoy por los \"sobrecitos\" del PP - La Crónica de Salamanca",
+          "medio": "La Crónica de Salamanca",
+          "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMEdOREVkdEJVajZHUTlTVHlEUVNzV1BMUFBNZnNydUZhSkdXcEk4QmlzTExzdmxDV1lTX1UtX3VDX3RGU1FkSHA4OW9jUnByNno1bThzSWg4Z2FtdWdZbTUxUDdncWNJeGJXZFN3enZlWG9ZSVkzdnRWTWlKSFRMNWgzb0doMWMxOS13d3lSZFFYcWNJU2tkV1E5cjRHOWFleWRaU19GWU1jdw?oc=5",
+          "claves": []
+        },
         {
           "fecha": "2026-12-18",
           "titulo": "Los audios inéditos de Villarejo: \"Me piden que se pierdan los papeles donde se demuestra que Rajoy cobraba cada mes un sueldo\" - elDiario.es",
@@ -1551,13 +1587,11 @@
           "claves": []
         },
         {
-          "fecha": "2026-12-16",
-          "titulo": "El PSOE estudia pedir la imputación de Rajoy y Cospedal en el 'caso Tándem' - Elplural.com",
-          "medio": "Elplural.com",
-          "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUm1qQzBGQjE4QWhuWG41c0o1Z0FxZWFDOXNUYV8zOHg3dndmc20yeXZJbTZzbEI3cmJOZzRqNU1sdzc1QmRuMWp3VUNvS184MDFsaGFOR1R2OXpaRWJPVFZiQ2VkLUV6TnZtUnhoRXVDZXBMOGxSaEx0cTFreHBrQnYwNnpkY05sMDI5NjVuNkE5X01mY3FtYXBOWk1rZ2txdDhaXy1taGtCdzNGWjVxTkpGZWEwVmMyU093d2xQSFZ5WGhyOWpQYXN6aWh3QdIB0wFBVV95cUxQRXFid29FdDlLUWhoMFlOOWx2a092YUxMOFUxVFlQVjdKLUtEd1RQOHFoZ0c0a0xEcDFXTmQ1VEJvd1Y2bDBvRjc0OF9kUDlWLVhaNFFLU2R1TkppU3dpNExEN1NaQ2J1N0hVSzN6UlpWUDVCSTJiWVAzcjBlakhJcDJWOXBhN2tVaFFtM2RSWXJJdmNPeTVlck4yNy1weDdvTVZ3Yi1Kc1lrWkxBRFdmM0pwNmlVWUtTVmNIUHMzR3VwdGh2QXhHUUpQQTdrYkg3STZz?oc=5",
-          "claves": [
-            "imputa"
-          ]
+          "fecha": "2026-12-17",
+          "titulo": "Villarejo reitera que Rajoy cobraba sobresueldos en B: \"Me piden que se pierdan los papeles que lo demuestran\" - El Nacional.cat",
+          "medio": "El Nacional.cat",
+          "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSXl3SU85YzAtcGxVeUx0ZHYySzBMZnZxX2FOSnJHT0d1QkdZYmpsamlrdUJid25uMExHSjFkZElRZUlHSHk1OHB6ak9TTnRpZTdxakc4ekNFbXJTS0pYUjI5NHlOc3dvTUFnZ0hyZUxzQjdidmhTcWp2UWNjdl9jQ29SVkFrTUxQRHNnU25ZVUFBVWc3UWdqZHRTc00yRTNlbFlwUU5ieWp1ejNMb0hSZk1kTm02bURBeUliMklMdjBCX0lCSzh4MmNzZTVaTVZDb2c2NUYzcU5idUww?oc=5",
+          "claves": []
         },
         {
           "fecha": "2026-12-16",
@@ -1569,21 +1603,16 @@
           ]
         },
         {
-          "fecha": "2026-12-14",
-          "titulo": "La Audiencia Nacional suspende el décimo juicio al excomisario Villarejo por las dudas de la defensa sobre la imparcialidad del magistrado que debe juzgarle - Infobae",
-          "medio": "Infobae",
-          "enlace": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNSzhwLU9mNjBNRnBqOHpnWWFPMGI2dUZPRlgwTS1peWRIZ0R6SjV1RmsycVhUT0REZ0FYa1VsY3Y2UUlUTUFaMGN3NVFTMkdzUi1OXzJvRk5aUzhGRm5ORUwwTmVNWkp0NnFjdkMycG9SQ3dZeU9iV3pCYklEa1Z0aXR0eGRKeFN6THkwV3pYWlNEZDU3ZXV6VWR2S3pQQTVpdTdBNXN4bjM2U3FDY25pcEtoTjNFRWs4b0ZlYkxxd2d0QjBjN2MxNmFVV1hqZ2R3Y3lCVV9sTmNFUXFHcXRHbFRkQTNNeEVYVHFLQVBCVjN5aFNrRjViQVo3T1pDNHREZkhUREM0emV1WTkwSzYyZ29IeDFTZVB0NU93bWdlN0ZyUG9STWfSAcACQVVfeXFMUDN2eDZhbjBQRmRGOC1JQldMMG9ad3BqR09DS05zMkVSbTV5WDhkU3U2MW03c0I0ZjZSVnE2OTRqNnJ2djVVYzJ5UWREcl9sNlVyQXdlQ241ZFRyTy1uam1ObFE5X2xOSHFWYXE3OHhDQ0VKd3c4R0xJUGEyRDVta21MMWlRZ2hVT3RlTHdVaEUyR1pQdVFsdTB4Ym1KcWdIY2o5TlBzNDBRQ0JvTGlHTm9TUHR3M1FTVWZLUW5CZDVrYmNMZ3U2RnpKTWQ4dl90Uzh4TkltSUpmdzlhMHZGcEx6dll5bzVFU1A1QllWNW9IUzAwY3dETXVIN0haa1JnSDZtWDc2RmE3OFR1OFZfV3Y0WVpHMkEwTWprU2g5S2x4dEdIM09kbXNCUlpqaHJnQmtJVUhyR3NfNXI0blRPV0g?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-14",
-          "titulo": "La Audiencia Nacional paraliza el décimo juicio al comisario Villarejo - EL PAÍS",
-          "medio": "EL PAÍS",
-          "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0ZmZDk1a182eGJGd3FSejBGRWRTMlN3LUhlRDZjVlVJLW1TUHVNQllBNUtHRU41OHBkLV94ak1LdHYzMjFKTndyRmJsZzZLWXV3QlJLZTdmTFB4am5wR01ISEwwb1hmdHdXcWctdGJwN0RhZkVQS3dTdUFzeVRBalY3dERRNHpmY0dqUlBnVHlVa0tGYVlYbzEycmJZWURHUEFNdE1wQ1VpQVlZa3hEQURB0gHGAUFVX3lxTE5oU2FSQzNJeEh3LUVQbmFTbWZIUXNsbGNqcHpUWGw5SkR6WGFXOFZ5UUR0em9zZ2dWY0F1cXNNZ1ZGM1hZV0FSWlNZSTh6X2ZDa1VZWU5LYXRFUmVIUUhyTFFlQWRKb2tUQy1uczZRU1Q2UDRRYzlSWlQ3UGtkeEhjMGNsRkVlelFWUjJQR0JwdDNfWlpfQjdxRnRTYlFQUGFmQ0lVdldiUHBmd2kyclloY2V0dXpMNjFfWjNESXZCclpQSXlWUQ?oc=5",
-          "claves": []
+          "fecha": "2026-12-16",
+          "titulo": "El PSOE estudia pedir la imputación de Rajoy y Cospedal en el 'caso Tándem' - Elplural.com",
+          "medio": "Elplural.com",
+          "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUm1qQzBGQjE4QWhuWG41c0o1Z0FxZWFDOXNUYV8zOHg3dndmc20yeXZJbTZzbEI3cmJOZzRqNU1sdzc1QmRuMWp3VUNvS184MDFsaGFOR1R2OXpaRWJPVFZiQ2VkLUV6TnZtUnhoRXVDZXBMOGxSaEx0cTFreHBrQnYwNnpkY05sMDI5NjVuNkE5X01mY3FtYXBOWk1rZ2txdDhaXy1taGtCdzNGWjVxTkpGZWEwVmMyU093d2xQSFZ5WGhyOWpQYXN6aWh3QdIB0wFBVV95cUxQRXFid29FdDlLUWhoMFlOOWx2a092YUxMOFUxVFlQVjdKLUtEd1RQOHFoZ0c0a0xEcDFXTmQ1VEJvd1Y2bDBvRjc0OF9kUDlWLVhaNFFLU2R1TkppU3dpNExEN1NaQ2J1N0hVSzN6UlpWUDVCSTJiWVAzcjBlakhJcDJWOXBhN2tVaFFtM2RSWXJJdmNPeTVlck4yNy1weDdvTVZ3Yi1Kc1lrWkxBRFdmM0pwNmlVWUtTVmNIUHMzR3VwdGh2QXhHUUpQQTdrYkg3STZz?oc=5",
+          "claves": [
+            "imputa"
+          ]
         }
       ],
-      "ultima_noticia": "2026-12-18",
+      "ultima_noticia": "2026-12-21",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -1596,13 +1625,6 @@
           "titulo": "\"Hay un listado\": Alcasec revela que El Pequeño Nicolás le pidió datos sobre Ayuso y otros políticos - LaSexta",
           "medio": "LaSexta",
           "enlace": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZk1ZYk5saW1uMlVwOE9NSUloUEx6SzVlcGtsV2tpV2k3WUFERXlfcmNlSHZxUDhzQWdHak5LbGszemFkUXBpVzd5RnhhMEZ4cG1EbDZlblN1VExzdFpVYXNRZWlMV2NRVWJwd1RJVm5Vb00tV2hIaTlMaG9iSHVhN2FqZFlfRWRsSjM5UVQ2eklXdm1QWkttZUhmRWFJa3VZTUNkekNFMWRNM0JHcUoySGduRzU4OW13SGpZWWpHeHlJSlYzYno2Z1lkMjRaQlU4NHp4dTVULUw0WS0zQTVINVZaOUhFcXdvMVRISVhfdDZBVk5ib3pFTjlZMzR5MFFHYUpF0gGDAkFVX3lxTE9rOXk4Y3IyMHgwWExsbGlRa2Q0d3UzZXN2U294OUxuUE51UmotUHhCUzRUbEswNW9LTTZqaHBWNWJMT2FaXy1Lc211cTRGWjFlOXpSOF9YNFB0ZXNFdWtuVHVzdjAwek5wNFR0MmNYVm1vaG5KZE9GSEZfZkZ5amdkTkpPZHhXcFVNeXJhWGljdTMxb2NFVXk2UE1zUXFnZnlVRkNUalJnMV9TZVlPNk53MC1Zcy1YMVV6dVFxdmN4LUswTjhsVDhJc2pibldHRWxfMUNaYWJMcjJLVUVnUGRzOGswU244MldPMURmQkxlUHFXMkJDN1hCOU9Rd3QycG9KVmM?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-18",
-          "titulo": "DETALLES DE LA BÚSQUEDA DEL PEQUEÑO NICOLÁS EN VILLA DEL TOTORAL - Estación FM",
-          "medio": "Estación FM",
-          "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdkdmcGpIckZBLV9FeW4wbmlQOXpMdmhaNVdpQldyUV81dGFXajZ1Wm9MdG0zQWpHVHFiTlF6VmotYURRbEJmU0dKMEhRRS1vcTZ2dXE1RTNBT2FONDBpRVFIbE41NkkyaW9VQnRPaHNaVGxULU55NFZQNzhQOGZSWDhta0EzdTJUSVZZUGZ6dEx5OWdHMzhxdkR6Z3hwQQ?oc=5",
           "claves": []
         },
         {
@@ -1634,6 +1656,13 @@
           "medio": "EL DECANO DE GUADALAJARA",
           "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWXA0NV9Qa3czUGRMYzYyenFLdW1HNVM5dER6eDBacGUzV1FiNjNMa25uVGJjekR6cTFQelpnc00wdmlJT2JRQnBQN3hfcy1hNWZqM290eHVaVzBaSWVaeVFzZ0lkZ3htd281R0NzLXlSRFU3b2h4X3VKWW5kNW0tQ01sUEtFcE9HOTV6aVRMeWNqTWdLUFF6anRwSVg5TFhSYkJocExhdnI3Nml3dkpSUndwRVEzdw?oc=5",
           "claves": []
+        },
+        {
+          "fecha": "2026-09-29",
+          "titulo": "Rifirrafe entre el ‘Pequeño Nicolás’ y la alcaldesa de Guadalajara por su papel en el equipo de fútbol de la ciudad - Elplural.com",
+          "medio": "Elplural.com",
+          "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVUVJVy1rVVRCU2lxdnhVYno2UTctSVZuWDdSWWpYbVk0Y3Z5YUl3NDVpa2F3c01paGtfYWx2MlZiemROcmMtaEhZNk0tb1VXZWdlNkcyMVNvVzZJSXhpRE9SSTk1Q2MwQUg0cEZtMS1MZzlCQmVrQWZ3S1lkbkFROU1VV25ucVYtajZVanVnVjRGT2pjb0c2Q3Rtd3pvZHFkM1NQS08tQklSOWVJblFTOWU1by1KNVVXaFdSaF8zUTN3X2hIc1V6Z25QWnRnTndiZlRfb1RtTHRRb1JlMEHSAeMBQVVfeXFMTkRORlhEa2RmWmtOdnZ2ZjRBdU9uZVJuUWtWbnIzSnkwdDVaUzYzUmFZNlRtWlJmcGVXTXV3UjZBUkt6ZVRENVhMX1hLaU96RDFpUnRtSG1SbnRMTmw0R1BzeE42VTNySzBlekFvbGRScC16VE1sSVp2VU9IaklUaUhnUnRxaDZ1NVdLVVRFSUM3SG5Tal9nY3UwYS1rVjJoZTBYWmRkcEFSbTFZNGdqRlpqX2NGazQyVTU5ZldlS1NCamh0TE1NaERBMUZuS19iRE5iUGxOdXNURUdHUnRGZU1OYjQ?oc=5",
+          "claves": []
         }
       ],
       "ultima_noticia": "2026-12-20",
@@ -1645,53 +1674,51 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
-          "titulo": "El ‘caso Montoro’, en ‘stand by’ más de ocho años después entre acusaciones a los imputados: “Artimañas” - Elplural.com",
+          "fecha": "2026-12-26",
+          "titulo": "El caso Montoro desbloquea su principal obstáculo y pone al exministro a las puertas de declarar ante el juez - Elplural.com",
           "medio": "Elplural.com",
-          "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTnlkZnlEMGg5emlQNHU4SEVUak5aZmR1WUxhM3VrZ1A1bFdzd3dpN0pxQkEyWGRpNHIwQ28zS2F6NHFsdzlZR3JMbnRHelI2d1VWbERvNFlaMHJQdWVQNEx5ZVFKQmhkbFB4Yi00VjJ3bkJ0RTlyTFJQRVdIYWF3OGhqcWR5OWVzZmhWa3V4TjNySEVVeUxES0ljRXpRcnQ0Vk5yd1NueEplSE91OUtGVEpOaXI1ZEVONWpnNVNYQjlJWTZrNVZxYmJ6SzNDcnVzZEHSAdcBQVVfeXFMTkhDS2pMSkxiRUtFRktESzJfY21xTDlsLWxaRFNOZ01VWXRmc3p2RURERTdEUDRzXy11dDRxNExCN2w3X3NwRnNkVzVkLXMtLWpQellpNVJta1hmc1dBYnpJOW13Z3hQVElNeDZGZjNZSDAxNFp3LWJIdjVKbEs4Ui1UcVFCU3dPTTNvZzRLVU04SVVEX21ZZ3FTMF9QM2V3U1ljWDFzTmRmYk16ZklROFprcjEwMG1wSkZSZ2tTdW5Mb1BQWjhFZ0VFZWJfcnZHRjQtTlpPSDg?oc=5",
+          "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaVpNNHZvazA2TzJTY3J2ZHpEVTIzTHI3UmFObnJsZ09NVE5xV3FRbnNIckZtTzU3N05RVzBWRGkteU9YNkVGLWtHemY1UVotU2RYZm1QLTdkeUlrdVBCZXJPbG0tdzlsTGU4bzN5XzRBTUxxdE5fMFphQkV6YXVFeUlpZWJJQTB1N1lEZ0w1V0E5RWU4aXI2M18yY3cwT0dOOGhnbFUwcUEtMnliaFlFR0FOWGpaal9nVFZ4UUlyVWVQUEpmQmZhNWVmSzhaNmxqVXfSAdcBQVVfeXFMTjRDQ00wMUVWTjVoVUM1TXV0UldhSU8tZWd2TXYzU3dYY1FBbkRCc0hLTUwzVGM0N2xVa2FRM1VxblFWbU1hTTc5LV9abWs5SjBXRlVYZmFZV1h2aEl4bFFWNThCejJ5TzVyZkhUWlpJUnY0NHMwNDUwNEpnTjNrcGRSOHZ2dExVdHZvZTl5ajEzVk93Y2QyRXB6ZVVielUyT1ZydGdaVDBMTEItblFhanptTXk3T0tCeTZOdW9JS2Z3TjY3YmY4emNSb01wTnFPNjhHZWVjY0U?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-25",
+          "titulo": "El caso Montoro espera a Montoro: con la competencia resuelta, el juez citará a los principales imputados - elDiario.es",
+          "medio": "elDiario.es",
+          "enlace": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNWdBQUVkdGpCV3djNVVsQVpGOURWT3BBaXRxMU9nX2x6QnZfLWtsclhuVnA0REpBTjRJR21yLXF3Qk5iSmpQVWpSeWVoUjRkemVGX3o4ZmozS2ZFM2pDdVdYQVVqalVwTlphMzIzVFlqbEFlOGFya3ZZZFJQRm1LZ3EzTUxXOXpDcUlRbF9sRk9aWXlBajJRaGJLLXZYN0pCOW5OcmRnRWR5SmZpaVRlREZhSndHRklRS2prUHp5US1ZeVZfXzRkZXg4UdIB0AFBVV95cUxNTDhwNmZtVms3UTNqRDFBOFg1UFU0VmlfR2duV1E3SXhwV1dzd2ZYeXRfcW1uNlY0RmpqbXUtMGdpbWk2V0ZmdGRWazJudGRWM1dMTHJmcUo5aWZoMHE5M1lFNlBldF9hQ0J3RDF2T1hzSlZQNU5ISUNpOGhEeGZsYjU1ekp6WmY1TFJteTZvc1hBcTdOaVp1aTY0SVdmZmJGcGkxLXZwczl1bXItcTljODJFUTBYVk9hLWN6R1VOaXFfZEZiTjNqRjRMVWFkMW5X?oc=5",
           "claves": [
             "imputa"
           ]
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "El papeleo inunda el ‘caso Montoro’: “Las defensas lo han paralizado” - EL PAÍS",
-          "medio": "EL PAÍS",
-          "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd2xWOFdqZkZ0U2JkeU9fUE94MGJmenRYSzcyd05Eb2xzS3FUZW5RM1hhYU5sbVJUXzR5QXd3VXhnN1pvcE96aUtDT0ZOUDVZbzZESHY5UGpNT1lQNU9DOHNIcnFHSXVMdm1vNGdHMkpvcVlkc09IM191NlZ5ZDB1Ymk0Qzc0Q0VST0RlSFN4TFh1cXlCSkRuSmNtRWR4WlR6Wjk0SjJUMTJ3UdIBvgFBVV95cUxORWVFX1RMZVVHU2NDU2VpWEZqLWp5X3lncHRmbmdkMTFqT1JQZHA0anZKcG5tdTBlQnpuNXcxd1hodTNkZVU5VkVUbDJKYUV2c1Vsem5XR2pLNVM0QXZSWkFIbEFMN3pVOEpOOFEtUGFpZFppN1ZFai1DVGlDYmtuelFRTGc3a2UydFhqVmFsb3pOdVlFRU1sdk9kOUh6U254TzEwMS1wR2hVMERSbFR2SW5uWVJlYUR6MjVIeW1R?oc=5",
+          "fecha": "2026-12-23",
+          "titulo": "La Audiencia de Tarragona mantiene la instrucción del caso Montoro al juzgado número 2 - La Ciutat",
+          "medio": "La Ciutat",
+          "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSlJJREhLZjRWa3FUTzEzTTJMcjdHY25xOWxmSk9uOFJnOV9mNHQ2NDBENDdxMS0zbTYtWnl5UVlyeHdZMjVXbFRydG5uX19PbU9rZ3NUUUpoWWFDNHR4TVVCV3pkQjNyRHJzQlk3TUp6bkRoVGRNWHVMeEd2eS05OTlwdVZZVDQ0bTdIbGd2bGhJNmNtZTVvczBoN1BuVGVFY09oSVJzUE8tMm9UVzR3d0h3a1V3V2JqWVNuQ2tEcjhYWnBkYlBoUnN30gHPAUFVX3lxTE45MF9hNzZUeXU2REhZc21FZF90SnVlRU1XNXUyX0NnQ09TOXZCLXRFNEg5WGprUHpKYk9IbzVQQ3V2ZHpLWDJ3MEh6MFY5cUpPQV90TlQtTy15V21sZk9DaTB4VlJuNVVCZXQwSXRjbjZSVC1HUncyTnBVRkgzcnJHMXlMU2pjZ3lzR1FIMnVERk1UaU1BcF9WRWtmZThHdUZpQ0p1NHVLYk5DZnFIYVdOR3k2dkVpWWVyLVB6VXRJMm10YlZkNXZpNllfT3AtYw?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-19",
-          "titulo": "Mateo Balín: “Al Gobierno en funciones no le queda otra que conceder el indulto a Álvaro García Ortiz” - infoLibre",
-          "medio": "infoLibre",
-          "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2Fyemx6bUVmRFNtUzZDdGd1OTl5X1RnMDAxVzhCWEVNTTU1RklXajNhdmpOM3kwYVR3Y2MxeXJyWXBzOExkTmhENmxPMGJIN3JGM1BxZUJveUtHUXAxTzdlbFZsNS1lSkdkeXhWTUUxYjR6b0RDSHNuRmUxXzJxSHJacHNiZ3lyNnZsbDZiWFMtX1dDbFZJZEZDa3VXQlhQTTRJWmY2aVdReHRJdlRDX1UtOE5DT0tzZ1ZoUDgxb09SMWdFazNxZGx3?oc=5",
-          "claves": [
-            "indulto"
-          ]
-        },
-        {
-          "fecha": "2026-12-18",
-          "titulo": "Rajoy, Feijóo y Abascal se ríen del Estado (y Montoro también) por Jesús Maraña - infoLibre",
-          "medio": "infoLibre",
-          "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUk1aZEJWWThybHR3cjd3cE9oZjA1VlNsdW1rQXF0clZvbHRNLWMxN29aVXhCcjcwa3REUnhSTVd5Um14Q3NTNmRiLU5iTk04S1M3OERKcmExV0FGMHRIZkNNOXNMQy00bHllV0FWZEVMMGRxUHd2dTZTZldmSzhwZ0Q4R3A4ejlwRGwyVUlWWk5nMEdFYlM1dnBJaXl2dHpnQ2dEdVp3UEk?oc=5",
+          "fecha": "2026-12-23",
+          "titulo": "La Audiencia de Tarragona defiende al juez del caso Montoro: “Ningún trasfondo ni ánimo injusto” - Diari ARA",
+          "medio": "Diari ARA",
+          "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRDlENHNTT2lYTDRPem5lME53Rkg1SWRjTzBYWWxnZVA2Y2dBNjU2ZDZHUnpBMnFkeVN6Q0gxMExmSTRHbjRfRWxTLVZyMUpaYlFDNkRyME5KN2N4Q1ZIWGFOSHhWdWI0bURib0JRSWZvd3dJeEIxNmRZd2pwU3FNYUwtTkpmc1FkTm55Y1VCM1RwdFpsM0FiMzc3LU5TNThYdVQ4dlJzVFdrMEZlY0R5MU9iNUw?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-17",
-          "titulo": "El ‘caso Kitchen’ y otras corrupciones - El HuffPost",
-          "medio": "El HuffPost",
-          "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTE5nUzFyLTl4VHVmWFhBNEN6cXhwLVIxRmJRVU51RkRiNmZidDdmNkgxNW1PdjFmMV9sbmx5NGhCN2hHZWVEdGpocTg4enZrazFQRU80cUNyendGdlhmNDFyb1lKWi1xM0ljeXhQdW9vRFlSOFVqcjdrbS1tX21xUU1NSml0Z9IBmgFBVV95cUxQanNCOXk5Y0R1bHpqempzVHhoVF9WR1k4OU44anBIcEtyZ2FGQTJmQjRmbTZLQzJIZlM1SUlrTUI5RG1qZE9pNm1IamRPLUgtQ2dPcGlibk9OdFI4YlB4RkJzTi1CbjlGbzduZ3YwV2JSaGNPTVYxaF8wTTdwcEd2SWZjU2lSbVR2RHhSRFRWS3NUR0U0RVpKNjh3?oc=5",
+          "fecha": "2026-12-23",
+          "titulo": "La Audiencia de Tarragona rechaza enviar el caso Montoro a un juzgado de Madrid - LaSexta",
+          "medio": "LaSexta",
+          "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWHljSGtGMzlYdFNwdVdOMk12SHk1RktwN010eUJLekNyRkpnUTd6cF9YX3E3aFpMMHM2cndJWVZXczE2M1I3ZGdPQUgzdklIRExtQ0hZS3BfQVZMWEFWci05NkRqd1dDNXpCV2dxc0o4Q2NMdkxRMlI3YTAyOWIxejdDYW9hdzZLdFNEbTgyM0tnLWdJaFNGdHpxRVUwaXFNWjB4Z0NHRmJRbXhNTUtZcjlmSVNHbS1JSXB3Q2x4UUFHUUZjQzNVNmozNzBTcU8xN2cyV203MU1nZ9IB2gFBVV95cUxOaXg1ZmJ0MUZRREpOMF9xeW5tM200TGdlQnNud3doY3JvcHZvSW1ZN19WTFVKTzM1N0hWMEdIMFQ3aS01Y0VLSXpkdDdZd2laZkFWcmlLbnhvclRCOW14bHVyNzNCVkJMb0RwSXppSWZVSDlnQlAxVmpTMmtuUzJFZ3FGNURZOGZaU0tMUW5GNkIwak5TY1l3YzNMUFlOXzA1N3Q4VlY3VVowQWc2SHlkU2lqNXMycEZESnd0U3RRNEpma1RFbGpRbkNYQ2t0Y2s3dWYwZ0NLQzBOQQ?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-16",
-          "titulo": "Kitchen y Montoro: la corrupción de Estado que llegó tarde, pero llegó - Diario digital Nueva Tribuna",
-          "medio": "Diario digital Nueva Tribuna",
-          "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMHFoMHlyaG1OX2pIdmxKcjNzYUVZQmxtWU9qVWhZb010bGFJYkI0MEg5cnN6NFhFUzFFNWh3UTdsSXhpQlN4OW5BeGxaRUZUdWhJd3VNSURXUk9BazBNVjNsUmVaWTRtRWdTQXBSSy1HcXhxLTZSeG1aZC03MUlORUttWW10QWZOYjEzalNKU0lKS2pKVldDWDlVdFdpVlB1ZFpsckE5eDlyemwtX0ZBMHJoSEUyMi04Y1ZsaWpkM1llQmxyZm92RjlnMFhDWnplZlFWZ3FBU0Z4VDE1SjQwLTFPcTdQUdIB6wFBVV95cUxObkJ0dFpzU2oteWtDVUFYSEtNWDg1X0JaZGdjYWV6TXJaSVpzSjZTcDZ4eVVtdEtUYTlqOTk2RTB3d29kQ2VEV1FuU1FDNDVrWUpNUlJkWS00WVhXWGhPRmYzZVhwOXRqak81d2xIcnVaUjJiT0FIVXBYelRreFR4MGlSM1Rua0pOQnhfWWRVTHdCNDQ1NWdBd0NwM05yVVpfcnZLei14bHFyb1BmUnpZTnFWOHhwcnJFRHJfQzNkY0d5cXR1dWRXTkpaWkNpMjdwVElNTTlnaUdSeXRuRDh3RHM3OHpkN3VCUENF?oc=5",
+          "fecha": "2026-12-23",
+          "titulo": "La investigación del caso Montoro seguirá en manos del juez de Tarragona - El Mundo",
+          "medio": "El Mundo",
+          "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqY18tUlM2czdrLTkyeGNKUGFYcUFDTUs1bTZKMldUaVExNkY3TjNvTElZZkpjNXZmMENEMG9TSFJaZ1d0ZktmNHltWm04cHNnTFR0WkIwZVNfNUxnTnZwRUdzWXBvRE9XWE9Qd2EyMzVSNGo1bVRidGp1S1jSAXxBVV95cUxNWHVmc2ptLWY0ckhfVC1LbTBsY2NiSE5UTkZrdDIwU1dLb0NtNEFMemVfVWl1eXRJQS1TN0gxQ1lySFplM1Jha0RSNVEzUzJQTFJ3S2Y2V2N2em1tWmNPcTlLZ1hvQWFrVFhRM2EwMzVPSXEyZmdnZFlvTWdx?oc=5",
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-26",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -1700,62 +1727,59 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
-          "titulo": "Indulto a García Ortiz, en directo: Pedro Sánchez perdonará hoy la pena de inhabilitación al ex fiscal gene... - ABC",
-          "medio": "ABC",
-          "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbVY1SnprRDhkUUlMMFBhSDlfblZSU2RuNGdvUjNmMjJkZFYxbTNtSlhVQjF0WTFfRmRDRi1hWFJmRzQ3M0g2VzlRdHhJUlBRVG82R1lxNFJEc3dvRG5sSzliTzZueHZ3bE5aUUNRZDl2VjEyVkxRbmRDaFJaYTZDZVBpbVVlcndYZ3VNcUxMaVJ2M1JIRExqX3ZkLVBiLWxtYmI5VUJHYmVqOFRiSlJxaE92N1FlQdIBuwFBVV95cUxNdDBfbDFKUzUzYU5CTkxLSVc4MmotaUp4TXFJTmc4RjlHMWlhZGQxcXZmaWw5RWVzVlJlUGhNcU1wRjJzUjZ1Mmp1WC04WWsxTVdmYnlyZjdnaHVKYmJjZWpCOXZic2xRRWR3UnpaSUxnSHllSTNhZ01wMWZWdWU2d1ZuVWMwZS1QX0xMa0NWSXZtemZUd3ZBUFdMbmo0dDdVNHlQQzA4dHZONF9NZ1dVaGdCRjJmSXZCS0pJ?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "Lastra lleva al Supremo a Peramato por su destitución: la apartó por la \"osadía\" de declarar contra García Ortiz - Libertad Digital",
+          "medio": "Libertad Digital",
+          "enlace": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNX0M2czhLbUs5ZnpoMGRzQlFsaGhiWW9qOHZRSFktaWVOTlhoNGgtdGtSLXNNS1JVd05UcXlCa29rajhTS1dTcjJxMmplZXJkVTlaZzNRaGlNbjdjTkNKdTUyR1lDQkYtN08zNE10MzJ3bXFyb0I0NTZkV2FCVC1WSjlzOXhqUUtKNTRYQUtNSldyZllMckpOZmZSVDR5dWdOTkJYX1pzWUJoSWNSeUJmZUlQX2R3VVp6VktCNHBhNWlSMXZ3bU8xUmNNRHBKVnl1c2w5SWdyYlJyd3VPcnZUTExWak92MlR1WWFTM04xcjNkN05taXRwNnFPUWYybWFP0gGLAkFVX3lxTE1LWklBd1FXS0dmZFl3N3dMU0VaZnhFY0ZyOFFFVG1udjFfX2VYSTFCSzZHRk82anpLNVlOMTFPTkwxT2NuWFR2aDBEU2pzcm4zaGhEeEVlTTJ4dkJ2S3cwelBtVXRTY01Ib2JwTVdmRGRLSXNPbFFVMWc4NGdid0JXNHNCbUlLSjRaNXN5bmEtS1NnNUFmWV9Wek9Oc2Q1WDg5S3dUT3hHSXNGUENYZlh2Y1ZMRThpTS1rTXZvUV9nWk9fV1FhX1h5d0VMallFbjlMUnhIMkRSNlBkcmdxZV90RXJUS2dqMFI5WTRPcE81bkdjRXRTano4RGN2YkNlcGVPS0dFX3d0QWd3RQ?oc=5",
           "claves": [
-            "indulto",
-            "inhabilit"
+            "Supremo"
           ]
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "Última hora de la actualidad política | La Asociación de Fiscales, mayoritaria en la carrera, critica el indulto al ex fiscal general: \"La política no puede ser juez de la justicia\" - El Mundo",
-          "medio": "El Mundo",
-          "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQREZNZVNNQkt1QXVqM0hLWlZrcVkyOUFRaXh6azNzNEU0ZEhheGZpbHJNNFRsQmtSbU9oc1pPOTY1UktmeWxyTmhWbTNnNlJPVXhBNVJKVmNzMUVCUml6UnN5Ujl1SEhtckJoV3FXbmNFVWRjLXRlNjJhZktWaXRZU05PWGLSAYQBQVVfeXFMTVowaFVDTWc5ODltdVJ4R0hDWjE3TFhwWGZtS0UzWGhxaTlGSVJGSkFtczBrU0s4Mk9qV0kzUUtjeUk3LWIxQl9EclRVN0hmUDB1bVgxZXdaNWlZMlhlUjRydW44MmY1eGVVeFpIM3dacUwzbE05eVdNQm10N0F3a0Z2Y2pS?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "Almudena Lastra pide al Supremo que anule su reemplazo al apreciar \"desviación de poder\" de Peramato - La Razón",
+          "medio": "La Razón",
+          "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcTNPQTA4X3VwdW56OTJvbUFXdnpPMW8tX1NZa2dQd1B0RlBiLXQ1MGxmRWU5dHlmdmdWQWxJSXNZcDNqV1B2MjR6bEcyTjNsODN4UWhfZUQ2YlQzamo5dHRoLVVjSFFndl81VXJaSVpQbnNBNllUVVZ5MktNLXVXTER5blRuUVU4SHFrS1Fka3VBQ0VQaHBzamlaSGpWaWF3Y1FLMWw0TGtwTFZsbWpqa0RTSkJYNlZXanFBQmFMZzBUYTNTSjVtWTNRclpUUXJGcUp4dHItVmlORDRpLUQ1ZEtOR053d9IB-gFBVV95cUxQaEI2VEFYeTJHQ3IycEpUQWVva0VLNWE3SFdnd3dRMjRYQjlMVGRobkE2S01QTEd2ejNwRUlyaGlaY0xYNFFFUWUtamhUVjhWZEdPd1dGSVl4Ukxwb1FNWXpOSFJKTFpfUUIyZjM4RzFyc2JYazJkbGJEbGNyUUQzRGFuSWV5NE4tWjNUQkV1QmNsbUhSR2JhUFh3ZllQa2p1a2xlODcyNXhpeklIdDJ4Qk1MNGFIRXFtOW4tNUl6UDFUU2xqQjB1cmJQRkRmTlROeGhPYlplUF9PSUIzM2N2bndjUDRUUHpjLXcyaG1wRTdNV2VhRmdfVXBR?oc=5",
+          "claves": [
+            "Supremo"
+          ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "titulo": "La fiscal que se enfrentó a García Ortiz y luego no fue renovada recurre al Supremo y llama \"farsa\" al nombramiento de su sucesora - El Correo Gallego",
+          "medio": "El Correo Gallego",
+          "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZWxSMDJTOWFNbDF1SDBRQ3Q2RjlqYmlmZkdkeDRNX082MVQxa3FIQ2NSM0NrU1dVamEzcU5yVVFGc2hxT0lwOVBwWlh1Y0d1R24zbTZUMlcxTWxUc2x6MFk2X19MTnNmR2tHcGtnbmZBSXQ5WmpQY1hFajdualFoMy0wZTlSalN1Qk5YUldRemtMVTJJNlF2aXJFTUVjaWxXNEcyYmE0dzd2Ym1rcjZ1OXpzbURzN0x2UXk2LUZncDFFN250a1cwTjRIVXphUkJ5YUHSAdcBQVVfeXFMTlA4U0tORmI3UzZqSFRFYTBGTWlwbjdST1pUME5VMjBGQTdEWkVrNTV4Rm9tU1FXczNhRUdOS1RXaVg3bzNWenpxWjFVN3AzMzhSYmNaRXNhMElFdjdUZ0ZGekpSQkxjN2VGX2tndXFpRER2VmIwZnJZUktINzNXMlRwekQtTGg2U2VpRDEtVDBPTmpkZ2RfeVEyYnJ6YmhCU3cwZFUtdFhaSkVLa3g1VUdfRF9OTkxaeW1wZlIyVUVvWFhXOXZKVWpnRlJOZWdWUHM2SHNDVEU?oc=5",
+          "claves": [
+            "Supremo"
+          ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "titulo": "Génova sorprende con un giro institucional: Feijóo propone a Álvaro García Ortiz como fiscal general del Estado tras el indulto de Sánchez - Law & Trends",
+          "medio": "Law & Trends",
+          "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPN2c3WTdSN1Jqbi1QcGF3dWdOdElVaEFjSEFta3Nza05lTmMwS0lwV1F4LUhzZFRjcUE4WUM4SkZaZGpVUEU4LWVObnFxaTdabUxsenViRjB2TFdrV2hlR0ZIMFo1alREMHhsUVllZGM4dzMtRGtuT1lwSDBEVGVNcGotUkhKUHVlQWsyWE9qMkdwV0ZkWTBTQ25kNkNIaDhqa1p6c3ZBS3ZDYWxnYXpJQzFFb0hLQ2tVdEhqeldlVEJRNlNWd19lSGdaRUtMUFM4RmlHblAwbFdVbHQ1Q1VMUFVQUzI2VlR6LTk0ZU1zc2hSSXN6VTRQNkp2OVZSaXl2RVE?oc=5",
           "claves": [
             "indulto"
           ]
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "El Gobierno indulta parcialmente a Álvaro García Ortiz - Alfa y Omega",
-          "medio": "Alfa y Omega",
-          "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWF9pN0gxeS1DdWRSaFF0RTA3Wi15VV80TERTQmRQQlVReVlqazJNdkN6MldDU2NwdDJCWTVKajhyRVdrYTE1aDNCXzJ6UVRrak03b1VRVGtQTUVaU3dvYmZ5UEd4b1RPNlFGb29GX3BIU1RWXzMxUks2UmJadG4xREJBdjVJQUlRQmR3Z1dXVThpa1doMFg5YjZtaXhQSUducGVoYXY1MnhlNUk?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "González Mota, presidente de APIF: \"Los fiscales no estamos por encima de la ley ni de otros ciudadanos\" - La Razón",
+          "medio": "La Razón",
+          "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOEx6WWN2eXJ3bHBPdHlwZVRFQTN0akF0b24wWklRQkxyOE5iODMwZHJPUnIyVElwdjNoemkwcUxzUWRMdm1rdVlvU0hNQlRHa3pvTW91aHNHSjZ5YkQ4Um9NNFl0eTJUTFBZNEV0cHplTGJyVXBfNjJKRUZDbTNnQWF1cmxSczVyR05kRVpxQWxraFE0YkhHdGlPd1lTelpVbC1oRk1TZUQtTEJ5cVotbk45OVNtY3RnZXFxbGhBMlVFTktvdTJwZFRSaVdCZV95eVp0ZXh1RkJod9IB7gFBVV95cUxPNU9PVTF3SHZZdG9uWUZGeVVTQlZkUkZxc3VfaWNDUDBhNHIwY3lvYXRyc2ZKcTNkNWQySkt3UWRXeDdxbENydlpNdlZZNDNsOV9Sb2FiS3VSQ0NBNUdXV2FsWFFqcF81YnBmRjFRU3pJb2RjaWM1cXVWLVZqVFRrQllGLTZVWldEUDUwLW9JWnM3VF9MUEExR09VMUpHODl5MjkwcmhjUlN4Y2Y5Q09uM0czMFh6Y2tBRkk3Y1VoNkZPQVRUT0dLcmRjeHJQTUVIQk9veHlxWmI1V2x1dUVJTmJhZTMwZC1oUEo5Ulln?oc=5",
           "claves": []
         },
         {
-          "fecha": "2026-12-21",
-          "titulo": "Última hora del indulto al exfiscal general García Ortiz: el PP asegura que \"no habrá indultos para los corruptos\" con Feijóo - El HuffPost",
-          "medio": "El HuffPost",
-          "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSUJVUWI3WUpnTVFTWVNqT2xoZktjendUT3VmTGxtWk1iSTQwVW5yUkJRUXZtdVZvRXJuOElDVlNkQkN6b3MxcGdvbHhzVGNVWEQ4OWpsTGhYT2lNVVVyM3NBNXM5UXp0YW5hYnp3NF9GS0M1Sl9DMUJwVkxvU2V1ZGd5UklvdmJKbU5jT05weWdOa3dIU2JaY2VhbTlBNTlLMHNPM0QtMEcxMWUyV2ZYV2EwNzdwdmh0WDJ1TGhFTkRHZV8wVUNz0gHbAUFVX3lxTE9FWUVLSTJnOUw4X2FSS1dNcXA3ZEMtd2J2SW9MZzI5WlAtYWszX1hldklyYjVvRmItbFZIOWM4YUFfSjkxTXRzc3N6N2M2U1drQUFTWk1xX3ZISmdrWW1rV3p0ZnNadDJqeVlDUmF6TVRhODc5Mm9Db05PUkRJd2dCOUxXOWFpZlQ5Yl9zemlXNzVXellXX0JVbVdWTFdSNnlub0IySDJjTHRsRWhOb19rYXNIbm00eEhWLWJBRk05RGxXdTJqa2ZYS3J6czJUMkF4Y252VHZfa3FCTQ?oc=5",
+          "fecha": "2026-12-28",
+          "titulo": "Un indulto inapropiado - ESdiario",
+          "medio": "ESdiario",
+          "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbVJxOEE1WDg1Y2luWThEeHVBVE5LaDlFX01Vbl92UjUxOW9XTXJxQUtBcUpUaVpUUDRPYVQxaTVuaUVqd01NN2N5di1jSVh1azh3cXJ0QXVQeEdpY1lyVW1UWXVrdnZuc0lyN3psQ25DclJlUmdTR1RYMVpVeV9RWWwyY2ozZ0pqVHRCQnpOeTk0UjNOX2k2SdIBngFBVV95cUxPWWoybEpPY2x2aWU0LVYtMHFWSkZOTkFVbUNGSHRxNk5NU1FkXzNRbTVuNm81TU5vTmZPTWhlTFh3enNtNXFNek1wdGVpM3FycnVlaXV5UFlPX3piZlBtOHllbUpWcUIzTjBlcl9BbEY1WFNMU1dLSi1nbVZ5bXcyU0toSnZtWElVOGwxd3o0UENfcXltazdabERHSmNDUQ?oc=5",
           "claves": [
             "indulto"
           ]
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales - EL PAÍS",
-          "medio": "EL PAÍS",
-          "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNVkxfZjVkYkVBcjh3M0JBclE2bUdsYkdWUjQwWFBNZU94eWdfLVo1eFFEU3BMZXFTSEtsbWJ4OE9LT2hLT3F5bzVPSlhPakhJbThpRnhKTGpRZWd3UU4wZGpGaENLTmtNaERJal9HNldFeDBvVkxLOW5Ic3BJTzFxaTB0czlZV0ZGN1ZlblBXT0dGT2k5X1dyUXNxc2Y0X2RMbHJfNEZaMWJITzA0ZHFQLVJ6RFNoZmFVYzFBeEx3aHNZSnJNMFoyTVBKSkx3N0hzYWVMaXVwWWtaUTdIM01PdUM3V3h5Wm1UejIyMEE5Sllzd21vOUNUUVR2YVIyeTRHYXhObDZwdGt6RWVUX2Z0atIBpAJBVV95cUxOMmNNa1lwZkRYOWxCTTltSFhldkUzRS1EUkZWaFZvRzUwVmxSSUxKTVdWMkkwcEpQckQ0NUJZU1JiZC00c2JoXzE4Tmdsak9fX2d3VFBOSkdYcTgzOFNmSFh4eUpFazZpWVJpVjNKXzlkXzlxQU1yRXpOVWZDWjJ1eERqQk1TWXRYNnNtcmRVUnI5elU1Z0FweFRTSWlBLVBTN2otRUQ3MXRhdzJMOU9yRktUTkU1SVZoYzJkNVdmSzEzRFJEWXI4MTZVYUwyeTJUc0dXMEFhOUsxWVNHdlBSQ3N0YXZCNUxRaGRGUzVkSVF4Zm1jTXdIaWNrN1dpaWtMVW93WmFQOWRnLVhseE04d3JXU3FQcXZ6NC1mZlNPNDRwY2Rp?oc=5",
-          "claves": [
-            "condena",
-            "condenad"
-          ]
-        },
-        {
-          "fecha": "2026-12-21",
-          "titulo": "El Gobierno aprueba el indulto parcial a Álvaro García Ortiz y reducirá su inhabilitación a un mes. - ORAIN",
-          "medio": "ORAIN",
-          "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEZzRlpiU25VREdoRDBNYS1hRmM1MmN5UXB1aThxN3AzMlRKZlNiSWhBenBrajdRU01tdnhKZnZlRjR3Nmw3WlRvcWxrUkI3YkU3dnhlS0d3b0JSbXdUUWk4TDMwQWpaV2dqdXA4SUxwZW5jak9SaTg4cVRRSWJqbkFSVV9pSi12NmQzMmJrQlFpdDAwZEs3b1IxZEpuTzhyUy1F?oc=5",
-          "claves": [
-            "indulto",
-            "inhabilit"
-          ]
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-28",
       "posteriores_a_revision": 6,
       "revisar": true
     },
@@ -1837,7 +1861,14 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-12-21",
+          "fecha": "2026-12-27",
+          "titulo": "Custodia, autoría y respaldo: los filtros que debe superar un manuscrito para convertirse en prueba, de Bárcenas a Leire Díez - Infobae",
+          "medio": "Infobae",
+          "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc2kyZk0wWDByWHhNVU5QNjk3YmxZU2NZcXI0SkV6cWtiNTRFWmh3Ylk1RnhTSGZrZnZjZDQ0bVpObTJQcWZZME0wMW1pbnZXT0NGRUpYZmpLaHA0WFJMdVlhYUNkNkNfNzNQLTJuTnRZYU1uNTNrQi1zWklwLU1UcDV5d1VUUlNVTVJZZ1VQNG83WHM5eG85U0QxOW5Wc1JQZmowT3cwRUF3dUZpY2pmUEJYeWw2NmNRalFIWHQwMGZEZl91YUUwOWRkb01ZWjZ2SGpXYlRnZ19aaUtQYlVCVzd5MUw3aXBxdXE3WER1Z2NQZF9Ob0FkbNIBkwJBVV95cUxQd3ZmOWZYUUpKYkxUZ3FrXzdYbVNjLTVNT3pQT3p2MHFCRS1pNEJYZEw1SGNsb1JfUFJ5Q1ppVDRTaF9VZFB4dzQ1eHVwUEdkRU5wa0d0YVZaTWJ6ZDk1UHh2NWluWjVXRUttdHFiMVdOUWpQLU80Q0JjUGtlMFNoWmtGa2tKNV9YYVJ1Q0NNSGVlbm1EWXlBTFNyWEhIQ1d3WVFhS1Y4aVhXNmgwNWlxMTFManhZUFpzM0VzOGF4OXlWZkNoR2UxTXkzNU9iLVVwZmJJN3VjMW5Vek9uakpiVXdkU0JKdDA4ZTFYNnh3U2d6M2lOclYxNkNhTzY4VXFXbUNIT1N5QVNOX2NkLWtZb05POA?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-22",
           "titulo": "Correa le contó a Villarejo cómo se repartía la caja B del PP: \"Rajoy ha pillado lo que no está escrito\" - Elplural.com",
           "medio": "Elplural.com",
           "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZUZBMXFEN2NkNzVRejVEd1Z6VHBONzh5eG01UEYzZmlfcmZMeVdsT3lhVkgzai00dUtDOW9nZ2ZLZlVuaWUxckZab0FHRm5OVkJLYWZfU2tyX2ZzSms1VVpORHlodEpJV2gwVThrTVpUc2FiamZBc0IzZjg3cnF3WldDS2tKZFF5SEUxblZlUzRuMXAtTFlSTmMxczRNMUpoYkJyMmJpT0x6Xzd0Q0F4RlNuWGtEVHR0TV9HMXROMGI2QW1iNzF2RmU0M2XSAdIBQVVfeXFMTjE3TzR4bW16aUpnODJiSjVHdDJXLUl2OTdsM0lmTG81MmQwUHpYZWVqS2YtaUdDWjQ1aTRzQVkwMl9mdFdwZi1pWlo5cm05d0VyUnktZHVSQUNOeGt2NjFoRmx5S1VRWDZVNDk5UEZTejRDc0VkVm1CREowTEV0OGFGay11eDdrazkwd1dGSE55c1J1b3RiQUtDRUVyNno2eTBfVC1IdFJKcVhmcUN2RzJaZHd0Sk1CdWlsM0dNelRsZWhyYjRnSzQydG5BNTNYUVN3?oc=5",
@@ -1851,24 +1882,17 @@
           "claves": []
         },
         {
-          "fecha": "2026-12-17",
-          "titulo": "Villarejo reitera que Rajoy cobraba sobresueldos en B: \"Me piden que se pierdan los papeles que lo demuestran\" - El Nacional.cat",
-          "medio": "El Nacional.cat",
-          "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSXl3SU85YzAtcGxVeUx0ZHYySzBMZnZxX2FOSnJHT0d1QkdZYmpsamlrdUJid25uMExHSjFkZElRZUlHSHk1OHB6ak9TTnRpZTdxakc4ekNFbXJTS0pYUjI5NHlOc3dvTUFnZ0hyZUxzQjdidmhTcWp2UWNjdl9jQ29SVkFrTUxQRHNnU25ZVUFBVWc3UWdqZHRTc00yRTNlbFlwUU5ieWp1ejNMb0hSZk1kTm02bURBeUliMklMdjBCX0lCSzh4MmNzZTVaTVZDb2c2NUYzcU5idUww?oc=5",
-          "claves": []
-        },
-        {
-          "fecha": "2026-12-17",
-          "titulo": "Hasta la cocina - Crónica Vasca",
-          "medio": "Crónica Vasca",
-          "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOUJSLUVKVnhUYzJxaFMyaEdRc2t0NlRodmxmY3J5bDB0ZlBoSGx3OGZzdzJ0Y3pYVnFEYlVMelJjMGxKdl9DTkl0VWZZQ1FTUnNFclVRQl85aWRjX1dqcjc2eFVmck1OeWtnWkhBdFA0ZkZrNUZsRTVmaFlOZVppbTJrOTZ3MUHSAYwBQVVfeXFMT004VXAwZmZQeXc5YmVqZUZVbTc4R1dCVzhid1BiZlhGZzgyR1ljcTBFWUJfMzBNYjhjWnRjZWFFOTA0Q3hlYzJSRFY1QTRxQ0twa2RubW1zR3lnWTJaT21TOVktM3h4SjE3R3pxNko0dzdjQWNoc2lWa2o5VVpXa3c3VGFTMk1KYWZYQjE?oc=5",
-          "claves": []
-        },
-        {
           "fecha": "2026-12-16",
           "titulo": "El falso cura con pistola y el chófer confidente: así espiaron a la familia Bárcenas - Antena 3 Noticias",
           "medio": "Antena 3 Noticias",
           "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaC1ILXZxS05rcXNNLWpzeW93ZGtEaERBNFY4a29vZUd3aFpFVk5Jd2s5UHRLREZKeWx3RU9oVEpjeDRxNHVyMUNveVRRanJxanhtSE5Gb2s2T1FvT0pPSkZJWWFNcUVHM2Z3QjlLbWkxNVdNOGY5aTNBS0djUFd4WDh2eG5GV3V2RGFOZHVfN1ZnbnlVbGRnY3RsaFZHMnJ3Z1FJZTdzZG5CVUpGT1ViQkZnWC1HSVNuQmtWeVdlZ1FJTU9hREE3d0NYUUhtSXNxQWRyRXdsYXhhWWZy0gHcAUFVX3lxTFBQSnRmX28ta2xWOTF0d1lWdzY2eU5NdjhJeUF4LTlURGFQTTJlaWQ2SFpUam9PbUlqSXZfY1A1MjFidGVyeHZreXptcGxQUExadVFJM2hxZDJTNDliUkJHd0l4cGxYV0Q3Z1NCQVFHRmZHQlFaRTF5SllVLTh2U1haQmZ3WjhjTDRpbDRyZFBTdl93RnRBRlFFUTJpTEVtS0JNOWpELUZ2UzJUR253dGd6aTJZTzk5TEpDVkNZWnJSeEhVT3MwWkNPU0ZQckE2ZzYzd3BKSlIzQXdsTEU?oc=5",
+          "claves": []
+        },
+        {
+          "fecha": "2026-12-16",
+          "titulo": "Kitchen: la operación de Interior para impedir que los papeles de Bárcenas llegaran al juez - Aquí Madrid",
+          "medio": "Aquí Madrid",
+          "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5d2txYjh2cHk1dl9DVkhwUWp1WXRZZXk0T1pZVmtOellxNnZyRlNVOURLaEdCMGZVZGh6QndxdXdIdTZobDVIM1ZBRlEzM2d0b2pIX2dndGluamN0a0VQbFBWcFZtQW12T09zWGlEckpWZw?oc=5",
           "claves": []
         },
         {
@@ -1879,7 +1903,7 @@
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-12-21",
+      "ultima_noticia": "2026-12-27",
       "posteriores_a_revision": 6,
       "revisar": false
     },
@@ -1887,6 +1911,13 @@
       "consulta": "\"caso Imelsa\"",
       "fuente": "google",
       "noticias": [
+        {
+          "fecha": "2026-11-19",
+          "titulo": "Alfonso Rus: expresidente de la Diputación de Valencia - Política Electoral",
+          "medio": "Política Electoral",
+          "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9QYnRoeHhBNDlLRDcta3lFT0MwS1hxMFNoUE90V2RwM003WkxNM3NVaDROVHA4LXNqVnphbmI4SFdRVVRTcTdKU1lJenh3RkdhaXYydWdnY1F2eFlKRFlWVTFUVmJrZGRVdFpPa1FIX3NoNG8?oc=5",
+          "claves": []
+        },
         {
           "fecha": "2026-11-19",
           "titulo": "Xàtiva defiende su reputación tras confirmarse la condena de Alfonso Rus - Actualidad Valencia",
@@ -1917,31 +1948,22 @@
         },
         {
           "fecha": "2026-11-18",
-          "titulo": "El Supremo confirma los 5 años de prisión para Rus, expresidente de la Diputación de Valencia - La Vanguardia",
-          "medio": "La Vanguardia",
-          "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYXBiYlpEUXNZY0dJOU9XQU1kejZITFA0VXdGOHFPc003bVM3WHB0SXQyUEU4cDRfaFZFMlE3ZHFOX2tCUHRKWDVIZDNGN2JsaktyUW4wNTI4cWE0bTdQSDFLTXhIY3JHRU00RzRzVmNKTVBsdHNMbUdwb1NINHozd2I4X1hJOTM5MmNTTDZ3VHpIbllEQzE5bzV2T3YxSk5rZkdSc1h5Nl9WZWZOa2NpMGMzbWxnbDMzelo1S3FzRUpOY0s5bzV6cUVjT0Itb2Yy0gHWAUFVX3lxTE93MlZNdjZ6NnloNDJ1VlBMYVE5akE0NFB4d19LdklUU3o3U2FEUEFSV1BJeWd4cUluWG5fRmVVbWpwTWQ2eTNDZDI0UHNGYXpLYXdrQTRkV0JCZHpBWmQxLWxYV1Ewa3Vwb2NKb0x3UElEWVhXWU9LNHNvbDFqbXdkNmh1a2ZHVmE5RDNwdk4xelRsZGdQb0k3QVJYNGQxLXE5R29YNDZQcmFvYWFib2lvZjR1eDRTYW9ra3EyeVg4aHU3ak84SVN3blZjX2FzOTJlOFUyaGc?oc=5",
+          "titulo": "El Supremo ratifica cinco años de cárcel para Alfonso Rus por los contratos 'zombies' de Imelsa - ABC",
+          "medio": "ABC",
+          "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdjIxYmh1czhXSEg5M2xmQmZoSG0tYXBMUF9DUTFRY0RvNzlRTTBPRXBHRlBXMUtWUERaSXBqdDhUd2U0Mk15bGljMWVjdGY0UDRVY18tZUhYTkk2WFUyc0UzVVoyclQtYU1Ebml4QzZ4NDVJeFZnczJKZlowT1pqTmxGMkdkYmxCOVFOdDRZSnpVR0hqTk81RVJ4dEg2Tlo2c2NvQ09zNmNOaXZLbHVUUk95LVRZRWfSAbwBQVVfeXFMTVBhU0V0VzdodkVyeGRxMFJiVEdlVVAwMDVvMEFtQXMtODJlRUhWOE1YTm8zbndtN3R3OXZCN1h2VXVoTWV0STBrRTFKODdhT1MyMlZTZWstMEVYRTlseHp3bU84OGp1cFduZFM3SHM5R0JfTFZCdVoyREppdTZJbWMtWXdtNmk0LWpaY25uQUQ4NDJ3b1RwRXBhS1B1YXdFb3lDYjdWNzJZUHpJbWZHNU4tNDE3MVl5VGhDb3Y?oc=5",
           "claves": [
-            "prisión",
+            "cárcel",
             "Supremo"
           ]
         },
         {
           "fecha": "2026-11-18",
-          "titulo": "El Supremo confirma 5 años para Rus y Benavent por contrataciones irregulares en Ciegsa e Imelsa - OkDiario",
-          "medio": "OkDiario",
-          "enlace": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcHM1ekg2NTRncVpYRDdOVVFMc0g0UGpxSTlicHEyTWExSjR4NDB0UGJTaEFROGFBZnFPX3JDTFZXelJ4ZkFtLWZMM1VMdVZ0UGVlcmd3QlFqVURrRWJKNzJQZXBEV1hPc1JVY2FreW9mRnNFNkhXVTNCck1jV1ZrMzRNX1R3SW1OTjhCNGNSdmNZbUk4VnFXdWt4VXI0eHJxb2xkNjhNWU1DSFhld08zVVpKZGpTZkRHbGg2UWpxUUdCT1R4Z3ZV0gHMAUFVX3lxTE05TzNXOWZ1cnBXeWZkMGdwUDdUdTBXeTNiYlNOQlJmdTFNN25NMUZhRGNKZUp5ZzFyUmV5TUhtdGNiWXE1aUg5YzBkeTNlWmlKVktZaTFER1hiWnMwdlNZeEp6VzY5dDVYa0hka3ExcnE1N3ZWTE5NbXRCZnJVdElzQXQ3SzdMTkxBY2xNZWF6TGRuNy1PcFVuZFlCaUdrR2FNeXRocE1Pd2VOd0FzYjdnUi1OcmpnZGliRHFIWmFxcjYxWXZzVGE1Z2Z1NA?oc=5",
+          "titulo": "El TS condena a cinco años de cárcel a Alfonso Rus, Benavent, 'el yonki del dinero', y Caturla por los contratos 'zombies' en Imelsa - 20 Minutos",
+          "medio": "20 Minutos",
+          "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRXFIUGpYRjBmVEEtTmo5OGJ2ZXR3THBMckJ1ZXkzaWU5bmlOLUJHNExsT3FsM0Y0MlEzQzZwck9JVm4xcWRfVmlHaW1FdUY2d2lYRW5ZbENTc2tvQktfT3p4WlotVS1rWEtJRWd2Wld6S0ZucTN6NWxRTDVJcE9qdTNPQnNVS1VvZXBMS0pxNXFaY2VqeUt0NE5KZ0REcURUU3ZmVUFFZmdYLWxMXy02UnNobGxxZDFmRmRRT2xGZFc3Q3BqcW1LUHUxb21Gd1FmVG5mb2tVZnVIYlV5RWdzdmZ4UGwxRDczTkEyMDdNNWdxak4xczZueVIzT214cmZPc2lPUHpKOGhEdw?oc=5",
           "claves": [
-            "Supremo"
-          ]
-        },
-        {
-          "fecha": "2026-11-18",
-          "titulo": "El Tribunal Supremo confirma cinco años de prisión al expresidente de la Diputación de Valencia Alfonso Rus - Valencia Plaza",
-          "medio": "Valencia Plaza",
-          "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUWRWcDRJQ2VyZl93d0dtN3A3R2JXS3UxQTYxeGNOdjIwMWljSlJPTHFwMS1SSVlHUmZlQmRoeHNLSXVBNGlFcWFoZkxZVllHTXZmX3NiMUFmYU11Q0NWcVJvX0hCY282Tm1GaFV6ZWVISkV3VUQ5ZlBWM0NpU250WXJ5NjlJREVZd19ZVXl6N21XR1dpcW5MQmxjdmdhVC0taGx1MUFYd2tnZGJPMDdLUTVjVWtxeGZjYjBqQjhMb0ZqT0t6Wm01SEc3U3Y2R0gzT2tDMU5mSTExNXE0NnpFYmZ5NV9yNHlGZEZPeg?oc=5",
-          "claves": [
-            "prisión",
-            "Supremo"
+            "condena",
+            "cárcel"
           ]
         }
       ],
@@ -1962,13 +1984,6 @@
       "fuente": "google",
       "noticias": [
         {
-          "fecha": "2026-10-18",
-          "titulo": "La obsesión de la FAES de Aznar con el PNV “aprovechategui” de Sánchez - Crónica Vasca",
-          "medio": "Crónica Vasca",
-          "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLWI1OU55OU4zZnBiNlFvOXdMQUFIWHBRMmtLRUlBSnhxaU0zS1BkdHo4X1lDS2dmZVFnYW9nZzlYWVdFZk9oRkNyaXVhbXhyLXVJLVp4Y1RCR0txcUtjNWV0Tnl4TXJPV2U3S2ZSek5scjNSeDJaOVYybEItVDJqWU9nMXpMWG90eWpMRnREUmVWMG5kUVNOQ1VUN1JtOWFrMFM5ZTZZZFl0YUtoRXM5ODBIY3prOHRhQXN1WdIBwgFBVV95cUxOV1RwblF6NkNWZi01RHE3U2p1RHV2dzJjQmZub0RWQU0xb25HVmNCcEo2MTJsTWxUZW84dllfclEzTUJrbVhYMUt2U1lIejlsb0tpUkd0TnRrOUYzWndPTVNEMmtjTThLb09sd2s2RXpIRHlCVU1nZHNPRjNjYWo0ZXFUd2stRUhBMWd2cEdPckpVSU4xN0IyNVJScFJEQ1BaSlBBa3dHbDlJampFRlNwZzdod0lCOHZSUDMzeEluOTBTdw?oc=5",
-          "claves": []
-        },
-        {
           "fecha": "2026-09-30",
           "titulo": "El PNV volverá a apostar por Ramiro González como candidato en Álava a la búsqueda de un cuarto mandato - elDiario.es",
           "medio": "elDiario.es",
@@ -1976,8 +1991,8 @@
           "claves": []
         }
       ],
-      "ultima_noticia": "2026-10-18",
-      "posteriores_a_revision": 2,
+      "ultima_noticia": "2026-09-30",
+      "posteriores_a_revision": 1,
       "revisar": false
     },
     "las-teresitas": {
