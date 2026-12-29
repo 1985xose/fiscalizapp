@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-28T15:04:37",
+    "generado": "2026-12-29T14:20:56",
     "version": "3.0",
-    "contratos_analizados": 203744,
-    "menores": 132818,
-    "licitaciones": 70926,
+    "contratos_analizados": 206438,
+    "menores": 135524,
+    "licitaciones": 70914,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,17 +15,17 @@
     ]
   },
   "stats": {
-    "total_flags": 141,
+    "total_flags": 138,
     "por_tipo": {
-      "fraccionamiento": 50,
+      "fraccionamiento": 52,
       "concentracion": 5,
-      "patron_umbral": 16,
+      "patron_umbral": 12,
       "omnipresente": 11,
-      "negociado_reiterado": 11,
-      "umbral_europeo": 48
+      "negociado_reiterado": 12,
+      "umbral_europeo": 46
     },
-    "severidad_alta": 78,
-    "severidad_media": 63
+    "severidad_alta": 80,
+    "severidad_media": 58
   },
   "flags": [
     {
@@ -680,39 +680,6 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
-      "adjudicatario": "ACEINSA SALAMANCA S.A.",
-      "organo": "Alcaldía del Ayuntamiento de Santa Marta de Tormes",
-      "num_contratos": 3,
-      "importe_total": 42027.81,
-      "importe_medio": 14009.27,
-      "umbral_legal": 15000,
-      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,028€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "4863/2026",
-          "objeto": "Accesibilidad zona deportiva María Santos: 147 m2 suministro y colocación de césped artificial previa colocación de malla antihierbas, preparación de soporte y relleno donde sea necesario",
-          "importe": 14094.42,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PVc6ky5c8DE7%2B9FIQYNjeQ%3D%3D"
-        },
-        {
-          "expediente": "4962/2026",
-          "objeto": "Subsanación de hidrantes en Santa Marta de Tormes, según presupuesto 2026164",
-          "importe": 14936.26,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qqZWmPkJpRU36J9Lctlsuw%3D%3D"
-        },
-        {
-          "expediente": "5023/2026",
-          "objeto": "200 ud. instalación de 200 árboles de Navidad pequeños suministrados por el Ayto., 200 ud. suministro e instalación de guirnaldas para 200 árboles pequeños, y 1 ud. suministro material de iluminación para portal de Belén del Ayto",
-          "importe": 12997.13,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XJUSy9cs4YSAAM7L03kM8A%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 8,
       "adjudicatario": "GRUPO INGECO INGENIEROS, S.L.",
       "organo": "Alcaldía del Ayuntamiento de Carbajosa de la Sagrada",
       "num_contratos": 3,
@@ -1175,6 +1142,72 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 8,
+      "adjudicatario": "FUND.INVEST.BIOMEDICA SALAMANCA",
+      "organo": "Gerencia de Asistencia Sanitaria de Zamora",
+      "num_contratos": 3,
+      "importe_total": 44390.0,
+      "importe_medio": 14796.67,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 44,390€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "9301-931-0-2027-33121",
+          "objeto": "036/2027 dif prog prev e interv  de suicidio - paps",
+          "importe": 14500.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vHkLPSkmazk%2FbjW6njtWLw%3D%3D"
+        },
+        {
+          "expediente": "9301-931-0-2027-33120",
+          "objeto": "035/2027 soporte puest marcha red estudio prev suicidio - paps",
+          "importe": 14990.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HgSno18NwsRrSd8H4b2soA%3D%3D"
+        },
+        {
+          "expediente": "9301-931-0-2027-33119",
+          "objeto": "034/2027 prog piloto interv en autopsia psicologica -paps",
+          "importe": 14900.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cTadPP8Zigb%2B3JAijKO%2Bkg%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "ACEINSA SALAMANCA S.A.",
+      "organo": "Alcaldía del Ayuntamiento de Santa Marta de Tormes",
+      "num_contratos": 3,
+      "importe_total": 42027.81,
+      "importe_medio": 14009.27,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,028€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "4863/2026",
+          "objeto": "Accesibilidad zona deportiva María Santos: 147 m2 suministro y colocación de césped artificial previa colocación de malla antihierbas, preparación de soporte y relleno donde sea necesario",
+          "importe": 14094.42,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=PVc6ky5c8DE7%2B9FIQYNjeQ%3D%3D"
+        },
+        {
+          "expediente": "4962/2026",
+          "objeto": "Subsanación de hidrantes en Santa Marta de Tormes, según presupuesto 2026164",
+          "importe": 14936.26,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qqZWmPkJpRU36J9Lctlsuw%3D%3D"
+        },
+        {
+          "expediente": "5023/2026",
+          "objeto": "200 ud. instalación de 200 árboles de Navidad pequeños suministrados por el Ayto., 200 ud. suministro e instalación de guirnaldas para 200 árboles pequeños, y 1 ud. suministro material de iluminación para portal de Belén del Ayto",
+          "importe": 12997.13,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XJUSy9cs4YSAAM7L03kM8A%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
       "adjudicatario": "EDITORIAL ECOPRENSA, S.A.",
       "organo": "Consejería de la Presidencia de la Junta de Castilla y León",
       "num_contratos": 3,
@@ -1398,6 +1431,39 @@
           "objeto": "SERFER. CM. Suministro abierto de líquido espumógeno contraincendios con destino a buques de la Armada apoyados por el Arsenal de Ferrol.",
           "importe": 14999.25,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SpCB4C0iWq%2Fs%2BnLj3vAg5A%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 8,
+      "adjudicatario": "SECURITAS SEGURIDAD ESPAÑA, S.A.",
+      "organo": "Dirección General de Protección a la Infancia y la Familia",
+      "num_contratos": 3,
+      "importe_total": 42151.66,
+      "importe_medio": 14050.55,
+      "umbral_legal": 15000,
+      "descripcion": "3 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 42,152€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
+      "contratos": [
+        {
+          "expediente": "CONTM/2026/0000222327",
+          "objeto": "Servicio para la reparacion y/o sustitucion de determinados elementos que componen los sistemas de acceso, circuito cerrado detelevision CCTV, instalados en los Centros de Intervencion Educativa para Menores CIEM Valle Tabares y La Montaneta, centrosdependientes de la Direccion General de Proteccion a la Infancia y las Familias",
+          "importe": 13612.05,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=B0JnbZ4BCtowYTJJ03sHog%3D%3D"
+        },
+        {
+          "expediente": "CONTM/2026/0000242236",
+          "objeto": "Servicio de mantenimiento y conservacion de los sistemas de seguridad, circuito cerrado de television y videovigilancia CCTV,apertura de puertas y controles de accesos CCAA y deteccion de movimiento perimetral DPM, implementados en el Centro deInternamiento Educativo para Menores Valle Tabares",
+          "importe": 14110.07,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=SemScuTOaEKkU02jNGj1Fw%3D%3D"
+        },
+        {
+          "expediente": "CONTM/2026/0000242232",
+          "objeto": "Servicio de mantenimiento y conservacion de los sistemas de seguridad, circuito cerrado de television y videovigilancia CCTV,apertura de puertas y controles de accesos CCAA y deteccion de movimiento perimetral DPM, implementados en el Centro deInternamiento Educativo para Menores La Montaneta",
+          "importe": 14429.54,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yC9E6QLHfqYzjChw4z%2FXvw%3D%3D"
         }
       ]
     },
@@ -2228,6 +2294,49 @@
       "tipo": "negociado_reiterado",
       "severidad": "alta",
       "emoji": "🔴",
+      "score": 5,
+      "adjudicatario": "Repsol Soluciones Energéticas, S.A.",
+      "organo": "Subdirección General de Servicios Económicos y Pagadurías",
+      "num_contratos": 5,
+      "importe_total": 435009.95,
+      "descripcion": "Repsol Soluciones Energéticas, S.A. gana 5 contratos por negociado sin publicidad del Subdirección General de Servicios Económicos y Pagadurías por 435,010€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2026/SP01010020/00001028E",
+          "objeto": "Suministro de gasóleo de calefacción en edificios dependientes de la Subdirección General de Régimen Interior.",
+          "importe": 54927.95,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2Fepj0%2B4eicjs%2BnLj3vAg5A%3D%3D"
+        },
+        {
+          "expediente": "2026/SP01010020/00001224E",
+          "objeto": "Suministro de gasóleo B en edificios dependientes de la Subdirección General de Régimen Interior.",
+          "importe": 5082.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wyyriHKIyg8mMOlAXxDEjw%3D%3D"
+        },
+        {
+          "expediente": "2026/SP01010020/00001375E",
+          "objeto": "Suministro de combustible B para tractores y maquinaria agrícola de los Centros de Cría Caballar.",
+          "importe": 50000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=s9XymHzjxk6qb7rCcv76BA%3D%3D"
+        },
+        {
+          "expediente": "2026/SP01010020/00001374E",
+          "objeto": "Suministro de combustible C para todas las instalaciones de calefacción de las DD, SDD,ESDIMI y ESPEMI.",
+          "importe": 250000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Izcmf0DpbmB9Zh%2FyRJgM8w%3D%3D"
+        },
+        {
+          "expediente": "2026/SP01010020/00001373E",
+          "objeto": "Suministro de combustible C para todas las instalaciones de calefacción de los Centros de Cría Caballar.",
+          "importe": 75000.0,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=l9qRIOFpcHGP%2Bo96UAV7cQ%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
       "score": 4,
       "adjudicatario": "VOESTALPINE BOHLER WELDING SPAIN SA",
       "organo": "Comité de Dirección de Equipos Nucleares S.A.",
@@ -2334,29 +2443,29 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 3,
-      "adjudicatario": "Telefónica Soluciones de Informática y Comunicaciones de España S.A.U.",
+      "adjudicatario": "TRC INFORMATICA, S.L.",
       "organo": "Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC)",
       "num_contratos": 3,
-      "importe_total": 7747926.56,
-      "descripcion": "Telefónica Soluciones de Informática y Comunicaciones de España S.A.U. gana 3 contratos por negociado sin publicidad del Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC) por 7,747,927€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "importe_total": 4883838.48,
+      "descripcion": "TRC INFORMATICA, S.L. gana 3 contratos por negociado sin publicidad del Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC) por 4,883,838€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
       "contratos": [
         {
-          "expediente": "2026/SP03032003/00001341E",
-          "objeto": "Contrato Basado 1 en la prórroga del \"Lote 1: Suministros y Servicios Profesionales para el Nodo de Interconexión de Clase III de la I3D\", del Acuerdo Marco de Herramientas y servicios de Ciberseguridad para la Infraestructura Integral de Información para la Defensa (I3D) (expediente 2022/SP03032003/00000330).",
-          "importe": 2209780.8,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6nHbQI2vKRGFQ%2FlhRK79lA%3D%3D"
+          "expediente": "2026/SP03032003/00001423E",
+          "objeto": "Contrato Basado 1 en la prórroga del Lote 2: Suministros y servicios profesionales para la gestión de eventos de seguridad de la I3D,  del Acuerdo Marco de Herramientas y servicios de Ciberseguridad para la Infraestructura Integral de Información para la Defensa (I3D) (2022/SP03032003/00000330).",
+          "importe": 408621.91,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AhtPbCyK%2F9Bt5r0ngvMetA%3D%3D"
         },
         {
-          "expediente": "2026/SP03032007/00000653E",
-          "objeto": "Contrato Basado nº 6 en el Lote 1: Equipamiento, del Acuerdo Marco para la Implantación de la Red de Transporte de Telecomunicaciones en uso dedicado de la Infraestructura Integral de Información para la Defensa (I3D) Fase III (expediente 2023/SP03032003/000000405E).",
-          "importe": 5499994.17,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VbMA%2FZzrtVeP%2Bo96UAV7cQ%3D%3D"
+          "expediente": "2026/SP03032003/00001449E",
+          "objeto": "Contrato Basado 1 en la prórroga del Lote 3: Suministros y servicios profesionales para la interoperabilidad y coordinación en la prevención, detección y respuesta de amenazas en la I3D, del Acuerdo Marco de Herramientas y servicios de Ciberseguridad para la Infraestructura Integral de Información para la Defensa (I3D) (expediente N.º 2022/SP03032003/00000330).",
+          "importe": 1325872.13,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sjJd4Mrugm%2FXOjazN1Dw9Q%3D%3D"
         },
         {
-          "expediente": "2026/SP03032007/00001143",
-          "objeto": "Contrato Basado 1 del Lote 5: Servicios e Infraestructuras de Telemedicina de la I3D del Ministerio de Defensa, del AM para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D, tramitado por la JUCONDEF (0105E)",
-          "importe": 38151.59,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GJUC%2BNQoUcjpxJFXpLZ%2B2A%3D%3D"
+          "expediente": "2026/SP03032007/00001221E",
+          "objeto": "Contrato Basado 1 del Lote 3: Protección, detección y respuesta en la I3D, del Acuerdo Marco de Equipamiento y Servicios para la protección global de la Infraestructura Integral de Información para la Defensa, junto con las Herramientas de Ciberseguridad de uso Transversal del Ministerio de Defensa (expediente N.º 2025/SP03032003/00002230E).",
+          "importe": 3149344.44,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0QLOzU4GxLrXOjazN1Dw9Q%3D%3D"
         }
       ]
     },
@@ -2535,17 +2644,6 @@
       "importe_proveedor": 426071.25,
       "porcentaje_importe": 100.0,
       "descripcion": "EXCAVACIONES JOSE VARELA IGLESIAS S.L. gana 5 de 6 contratos (83%) del Alcaldía del Ayuntamiento de Rois, 426,071€ de 426,071€ (100%). ¿Proveedor único justificado o cautividad?"
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "organo": "Gerencia de la Empresa Insular de Artesanía, S.A.",
-      "contratos_en_franja": 6,
-      "contratos_totales": 10,
-      "porcentaje": 60.0,
-      "proveedores_distintos": 6,
-      "descripcion": "Gerencia de la Empresa Insular de Artesanía, S.A.: 6 de 10 menores (60%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "omnipresente",
@@ -2833,32 +2931,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
-      "adjudicatario": "EXCAVACIONES Y MONTAJES VIGUERAS",
-      "organo": "Dirección Gerente de Aguas de Lorca, S.A.",
-      "num_contratos": 2,
-      "importe_total": 278542.0,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 278,542€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "OB-01/2026",
-          "objeto": "Obras de renovación de redes municipales de abastecimiento de agua potable en el T.M. de Lorca",
-          "importe": 139150.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7ek7iek2RL3%2Fa9DgO%2BoYKQ%3D%3D"
-        },
-        {
-          "expediente": "SE-14/2026",
-          "objeto": "Servicio de transporte de agua mediante camión cisterna",
-          "importe": 139392.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HueViJSHvGeOUi78BmzhOQ%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
       "adjudicatario": "TRATAMINENTOS ASFALTICOS, S.A.",
       "organo": "Alcaldía del Ayuntamiento de Avilés",
       "num_contratos": 2,
@@ -2929,32 +3001,6 @@
           "objeto": "Contrato derivado del \"Acuerdo Marco de Suministro de Áridos y Piedras para Actuaciones en las Gerencias de la UT5 de Tragsa (Andalucía, Ceuta, Melilla y Extremadura). Incluidas Obras Financiadas con Fondos Procedentes del Plan de Recuperación, Transformación y Resiliencia (PRTR)\".",
           "importe": 121000.0,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TZtZ2iAulsU%2Bk2oCbDosIw%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
-      "adjudicatario": "NUNSYS, S.A.",
-      "organo": "Jefatura de Asuntos Económicos del Cuartel General Terrestre Alta Disponibilidad",
-      "num_contratos": 2,
-      "importe_total": 254640.01,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 254,640€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "2026/ETSAE0304/00000547E",
-          "objeto": "Suministro de equipamiento destinado a la Expansión de la infraestructura proyectable operativa de comunicaciones de la arquitectura NATO Secret del NRDC-ESP",
-          "importe": 120000.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=f%2BMIk9rkwFWsNfRW6APEDw%3D%3D"
-        },
-        {
-          "expediente": "2026/ETSAE0304/00000840E",
-          "objeto": "Suministro de sistemas de visualización táctica, pantallas All-in-One (AIO) plegables y equipamiento audiovisual de alta resistencia con integración en flight cases militarizados para la infraestructura desplegable del HQ NRDC-ESP.",
-          "importe": 134640.01,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Q%2BCfykFvdIHpxJFXpLZ%2B2A%3D%3D"
         }
       ]
     },
@@ -3807,39 +3853,6 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
-      "organo": "Dirección General de Comercio y Consumo del Gobierno de Canarias",
-      "contratos_en_franja": 9,
-      "contratos_totales": 17,
-      "porcentaje": 52.9,
-      "proveedores_distintos": 9,
-      "descripcion": "Dirección General de Comercio y Consumo del Gobierno de Canarias: 9 de 17 menores (53%) entre 12,000-15,000€. 9 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
-      "organo": "Miembros Corporativos con Delegaciones Especiales del Cabildo Insular de la Palma",
-      "contratos_en_franja": 7,
-      "contratos_totales": 13,
-      "porcentaje": 53.8,
-      "proveedores_distintos": 7,
-      "descripcion": "Miembros Corporativos con Delegaciones Especiales del Cabildo Insular de la Palma: 7 de 13 menores (54%) entre 12,000-15,000€. 7 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
-      "organo": "Alcaldía del Ayuntamiento de Sant Joan de Alacant",
-      "contratos_en_franja": 5,
-      "contratos_totales": 10,
-      "porcentaje": 50.0,
-      "proveedores_distintos": 5,
-      "descripcion": "Alcaldía del Ayuntamiento de Sant Joan de Alacant: 5 de 10 menores (50%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
       "organo": "Alcaldía del Ayuntamiento de Carbajosa de la Sagrada",
       "contratos_en_franja": 5,
       "contratos_totales": 12,
@@ -3950,12 +3963,12 @@
       "tipo": "patron_umbral",
       "severidad": "media",
       "emoji": "🟡",
-      "organo": "Concejalía Delegada del Ayuntamiento de Santa Brígida",
-      "contratos_en_franja": 13,
-      "contratos_totales": 32,
-      "porcentaje": 40.6,
-      "proveedores_distintos": 13,
-      "descripcion": "Concejalía Delegada del Ayuntamiento de Santa Brígida: 13 de 32 menores (41%) entre 12,000-15,000€. 13 proveedores. Estadísticamente improbable sin intervención."
+      "organo": "Miembros Corporativos con Delegaciones Especiales del Cabildo Insular de la Palma",
+      "contratos_en_franja": 6,
+      "contratos_totales": 11,
+      "porcentaje": 54.5,
+      "proveedores_distintos": 6,
+      "descripcion": "Miembros Corporativos con Delegaciones Especiales del Cabildo Insular de la Palma: 6 de 11 menores (55%) entre 12,000-15,000€. 6 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
