@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2026-12-29T14:20:56",
+    "generado": "2026-12-30T13:45:30",
     "version": "3.0",
-    "contratos_analizados": 206438,
-    "menores": 135524,
-    "licitaciones": 70914,
+    "contratos_analizados": 207352,
+    "menores": 136316,
+    "licitaciones": 71036,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
@@ -15,37 +15,31 @@
     ]
   },
   "stats": {
-    "total_flags": 138,
+    "total_flags": 141,
     "por_tipo": {
       "fraccionamiento": 52,
       "concentracion": 5,
       "patron_umbral": 12,
       "omnipresente": 11,
-      "negociado_reiterado": 12,
-      "umbral_europeo": 46
+      "negociado_reiterado": 14,
+      "umbral_europeo": 47
     },
-    "severidad_alta": 80,
-    "severidad_media": 58
+    "severidad_alta": 84,
+    "severidad_media": 57
   },
   "flags": [
     {
       "tipo": "umbral_europeo",
       "severidad": "alta",
       "emoji": "🔴",
-      "score": 18,
+      "score": 16,
       "adjudicatario": "DISHOSPAC SL",
       "organo": "Paradores de Turismo de España, S.M.E., S.A.",
-      "num_contratos": 9,
-      "importe_total": 1127923.5,
+      "num_contratos": 8,
+      "importe_total": 1002468.5,
       "umbral_legal": 140000,
-      "descripcion": "9 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,127,924€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "descripcion": "8 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 1,002,468€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
       "contratos": [
-        {
-          "expediente": "PESCADOS RULA AVILES PT CANGAS 01 10 07 10 26",
-          "objeto": "Acuerdo marco Suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias) desde el 01 de octubre al 07 de octubre de 2026.",
-          "importe": 125455.0,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dRvTcW99boyopEMYCmrbmw%3D%3D"
-        },
         {
           "expediente": "PESCADOS RULA AVILES PT CANGAS 08 10 14 10 26",
           "objeto": "Acuerdo marco Suministro de pescados frescos con el distintivo pescado de confianza de la Rula de Avilés con destino al Parador de Turismo de Cangas de Onis, (Asturias) desde el 08 de octubre al 14 de octubre de 2026.",
@@ -138,63 +132,6 @@
           "objeto": "Instalación de paneles solares fotovoltaicos en OAL",
           "importe": 14080.59,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nvlNP%2BihlhWAAM7L03kM8A%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "fraccionamiento",
-      "severidad": "alta",
-      "emoji": "🔴",
-      "score": 12,
-      "adjudicatario": "SONIDOS JUNIOR, S.L.U.",
-      "organo": "Consejería Insular del Área de Servicios Sociales, Educación, Cultura y Deportes del Cabildo Insular de la Gomera",
-      "num_contratos": 7,
-      "importe_total": 96198.55,
-      "importe_medio": 13742.65,
-      "umbral_legal": 15000,
-      "descripcion": "7 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 96,199€ (supera el umbral de 15,000€ que obligaría a licitar). Importes sospechosamente similares.",
-      "contratos": [
-        {
-          "expediente": "2374/2026",
-          "objeto": "Producción y celebración del Ciclo Colombino de Conciertos de Piano. 07 y 08 de septiembre de 2026. Municipio de San Sebastián de la Gomera.",
-          "importe": 14524.18,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=I10CiSeIPKmLAncw3qdZkA%3D%3D"
-        },
-        {
-          "expediente": "2376/2026",
-          "objeto": "Producción y celebración de la actuación musical del grupo Aborá Cel. Municipio de San Sebastián. 06 de septiembre de 2026.",
-          "importe": 13909.25,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DjyN6nM6pcqP%2Bo96UAV7cQ%3D%3D"
-        },
-        {
-          "expediente": "2421/2026",
-          "objeto": "Producción y celebración del espectáculo musical: \"Cuéntame Milongas\", de David Muñoz, el día 10 de septiembre de 2026 en el municipio de Agulo.",
-          "importe": 13789.46,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CDl7mV%2B%2FtIpq1DdmE7eaXg%3D%3D"
-        },
-        {
-          "expediente": "2550/2026",
-          "objeto": "Producción y celebración del concierto: \"The Daniel Thomas Experience\". XXI Góspel Canarias Festival en La Gomera. 11 de diciembre de 2026. Municipio de San Sebastián.",
-          "importe": 14428.95,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nRJZB45EAbryoM4us5k4vw%3D%3D"
-        },
-        {
-          "expediente": "2548/2026",
-          "objeto": "Producción y celebración del espectáculo teatral: \"La Tuerta\", de Burka Teatro, el 25 de septiembre de 2026, en el municipio de San Sebastián.",
-          "importe": 12543.46,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RjWAV20uCwjzAq95uGTrDQ%3D%3D"
-        },
-        {
-          "expediente": "2500/2026",
-          "objeto": "Actuación musical del Grupo La Jalada, el día 30 de septiembre de 2026, en el municipio de San Sebastián.",
-          "importe": 14332.65,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UiXXgBoauQ47u6%2B%2FR7DUoA%3D%3D"
-        },
-        {
-          "expediente": "2719/2026",
-          "objeto": "Servicio de sonido, Iluminación y Streaming. V Congreso de Museos de Canarias.",
-          "importe": 12670.6,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JMGzevqYyyTI8aL3PRS10Q%3D%3D"
         }
       ]
     },
@@ -555,6 +492,69 @@
           "objeto": "El presente contrato tiene como objeto la prestación del servicio de transporte de personal del ISCIII al\r\nCampus de Majadahonda durante un periodo de 1 mes. El servicio está constituido por dos rutas de ida y\r\nvuelta.",
           "importe": 13811.6,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8Zmi1rCGr%2BEwYTJJ03sHog%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "fraccionamiento",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 9,
+      "adjudicatario": "SONIDOS JUNIOR, S.L.U.",
+      "organo": "Consejería Insular del Área de Servicios Sociales, Educación, Cultura y Deportes del Cabildo Insular de la Gomera",
+      "num_contratos": 8,
+      "importe_total": 111173.2,
+      "importe_medio": 13896.65,
+      "umbral_legal": 15000,
+      "descripcion": "8 contratos menores de servicios entre 12,000€ y 15,000€ del mismo proveedor al mismo órgano. Total: 111,173€ (supera el umbral de 15,000€ que obligaría a licitar).",
+      "contratos": [
+        {
+          "expediente": "2374/2026",
+          "objeto": "Producción y celebración del Ciclo Colombino de Conciertos de Piano. 07 y 08 de septiembre de 2026. Municipio de San Sebastián de la Gomera.",
+          "importe": 14524.18,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=I10CiSeIPKmLAncw3qdZkA%3D%3D"
+        },
+        {
+          "expediente": "2376/2026",
+          "objeto": "Producción y celebración de la actuación musical del grupo Aborá Cel. Municipio de San Sebastián. 06 de septiembre de 2026.",
+          "importe": 13909.25,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DjyN6nM6pcqP%2Bo96UAV7cQ%3D%3D"
+        },
+        {
+          "expediente": "2421/2026",
+          "objeto": "Producción y celebración del espectáculo musical: \"Cuéntame Milongas\", de David Muñoz, el día 10 de septiembre de 2026 en el municipio de Agulo.",
+          "importe": 13789.46,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CDl7mV%2B%2FtIpq1DdmE7eaXg%3D%3D"
+        },
+        {
+          "expediente": "2550/2026",
+          "objeto": "Producción y celebración del concierto: \"The Daniel Thomas Experience\". XXI Góspel Canarias Festival en La Gomera. 11 de diciembre de 2026. Municipio de San Sebastián.",
+          "importe": 14428.95,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nRJZB45EAbryoM4us5k4vw%3D%3D"
+        },
+        {
+          "expediente": "2548/2026",
+          "objeto": "Producción y celebración del espectáculo teatral: \"La Tuerta\", de Burka Teatro, el 25 de septiembre de 2026, en el municipio de San Sebastián.",
+          "importe": 12543.46,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RjWAV20uCwjzAq95uGTrDQ%3D%3D"
+        },
+        {
+          "expediente": "2500/2026",
+          "objeto": "Actuación musical del Grupo La Jalada, el día 30 de septiembre de 2026, en el municipio de San Sebastián.",
+          "importe": 14332.65,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UiXXgBoauQ47u6%2B%2FR7DUoA%3D%3D"
+        },
+        {
+          "expediente": "2719/2026",
+          "objeto": "Servicio de sonido, Iluminación y Streaming. V Congreso de Museos de Canarias.",
+          "importe": 12670.6,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JMGzevqYyyTI8aL3PRS10Q%3D%3D"
+        },
+        {
+          "expediente": "3109/2026",
+          "objeto": "Producción y celebración del espectáculo: \"Alma directo canta a la navidad\", los días 04, 05 y 12 de diciembre de 2026.",
+          "importe": 14974.65,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=QT0KM2nIlT9xseVhcqrkhw%3D%3D"
         }
       ]
     },
@@ -2199,6 +2199,38 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 6,
+      "adjudicatario": "ARIDOS Y HORMIGONES BLANCA, S.L.",
+      "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
+      "num_contratos": 3,
+      "importe_total": 361701.23,
+      "umbral_legal": 140000,
+      "descripcion": "3 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 361,701€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "TSA0080659-012",
+          "objeto": "UT2 Contrato derivado de acuerdo marco para el suministro de hormigón en la provincia de Murcia para la obra nº 1756181 Adecuación y mejora de servidumbres, transporte de material granular e implantación de medidas de protección en determinados cauces y zonas inundables. línea de alta velocidad Murcia Almería, en la Región de Murcia.",
+          "importe": 120942.99,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6XNjlISfkUGP66GS%2BONYvQ%3D%3D"
+        },
+        {
+          "expediente": "TSA0073122",
+          "objeto": "Suministro de mortero",
+          "importe": 118124.74,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lLTWnEZEgGjnSoTX3z%2F7wA%3D%3D"
+        },
+        {
+          "expediente": "TSA0080659-006",
+          "objeto": "Acuerdo Marco para el suministro de hormigón en la provincia de Murcia, para las obras de renaturalización del parque Rafael de la Cerda de la mancomunidad de los canales del Taibilla.",
+          "importe": 122633.5,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=HQ5GS2z%2FOb6TylGzYmBF9Q%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "umbral_europeo",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 6,
       "adjudicatario": "Manuel Ernesto Díaz Otero",
       "organo": "Fundación del Patrimonio Natural de Castilla y León",
       "num_contratos": 3,
@@ -2338,6 +2370,43 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 4,
+      "adjudicatario": "TRC INFORMATICA, S.L.",
+      "organo": "Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC)",
+      "num_contratos": 4,
+      "importe_total": 11141395.83,
+      "descripcion": "TRC INFORMATICA, S.L. gana 4 contratos por negociado sin publicidad del Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC) por 11,141,396€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2026/SP03032003/00001423E",
+          "objeto": "Contrato Basado 1 en la prórroga del Lote 2: Suministros y servicios profesionales para la gestión de eventos de seguridad de la I3D,  del Acuerdo Marco de Herramientas y servicios de Ciberseguridad para la Infraestructura Integral de Información para la Defensa (I3D) (2022/SP03032003/00000330).",
+          "importe": 408621.91,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AhtPbCyK%2F9Bt5r0ngvMetA%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032003/00001449E",
+          "objeto": "Contrato Basado 1 en la prórroga del Lote 3: Suministros y servicios profesionales para la interoperabilidad y coordinación en la prevención, detección y respuesta de amenazas en la I3D, del Acuerdo Marco de Herramientas y servicios de Ciberseguridad para la Infraestructura Integral de Información para la Defensa (I3D) (expediente N.º 2022/SP03032003/00000330).",
+          "importe": 1325872.13,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sjJd4Mrugm%2FXOjazN1Dw9Q%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032007/00001221E",
+          "objeto": "Contrato Basado 1 del Lote 3: Protección, detección y respuesta en la I3D, del Acuerdo Marco de Equipamiento y Servicios para la protección global de la Infraestructura Integral de Información para la Defensa, junto con las Herramientas de Ciberseguridad de uso Transversal del Ministerio de Defensa (expediente N.º 2025/SP03032003/00002230E).",
+          "importe": 3149344.44,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0QLOzU4GxLrXOjazN1Dw9Q%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032007/00001219E",
+          "objeto": "Contrato Basado 1 del Lote 2 Protección de la identidad y la nube del AM de Equipamiento y Servicios para la protección global de la I3D, junto con las Herramientas de Ciberseguridad de uso Transversal del Ministerio de Defensa 2230E",
+          "importe": 6257557.35,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=agjC%2Bkr6%2B0vi0Kd8%2Brcp6w%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 4,
       "adjudicatario": "VOESTALPINE BOHLER WELDING SPAIN SA",
       "organo": "Comité de Dirección de Equipos Nucleares S.A.",
       "num_contratos": 4,
@@ -2443,29 +2512,29 @@
       "severidad": "alta",
       "emoji": "🔴",
       "score": 3,
-      "adjudicatario": "TRC INFORMATICA, S.L.",
+      "adjudicatario": "EVOLUTIO CLOUD ENABLER S.A.",
       "organo": "Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC)",
       "num_contratos": 3,
-      "importe_total": 4883838.48,
-      "descripcion": "TRC INFORMATICA, S.L. gana 3 contratos por negociado sin publicidad del Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC) por 4,883,838€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "importe_total": 8483299.86,
+      "descripcion": "EVOLUTIO CLOUD ENABLER S.A. gana 3 contratos por negociado sin publicidad del Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC) por 8,483,300€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
       "contratos": [
         {
-          "expediente": "2026/SP03032003/00001423E",
-          "objeto": "Contrato Basado 1 en la prórroga del Lote 2: Suministros y servicios profesionales para la gestión de eventos de seguridad de la I3D,  del Acuerdo Marco de Herramientas y servicios de Ciberseguridad para la Infraestructura Integral de Información para la Defensa (I3D) (2022/SP03032003/00000330).",
-          "importe": 408621.91,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AhtPbCyK%2F9Bt5r0ngvMetA%3D%3D"
+          "expediente": "2026/SP03032003/00001634E",
+          "objeto": "Contrato Basado 1 en la prórroga del Lote 5: Suministros y servicios de Ciberseguridad transversales de la I3D, del Acuerdo Marco de Herramientas y servicios de Ciberseguridad para la Infraestructura Integral de Información para la Defensa (I3D) (expediente N.º 2022/SP03032003/00000330).",
+          "importe": 1771016.69,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=83yVf9wnYLbVGIpKDxgsAQ%3D%3D"
         },
         {
-          "expediente": "2026/SP03032003/00001449E",
-          "objeto": "Contrato Basado 1 en la prórroga del Lote 3: Suministros y servicios profesionales para la interoperabilidad y coordinación en la prevención, detección y respuesta de amenazas en la I3D, del Acuerdo Marco de Herramientas y servicios de Ciberseguridad para la Infraestructura Integral de Información para la Defensa (I3D) (expediente N.º 2022/SP03032003/00000330).",
-          "importe": 1325872.13,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sjJd4Mrugm%2FXOjazN1Dw9Q%3D%3D"
+          "expediente": "2026/SP03032007/00000965E",
+          "objeto": "Contrato Basado 1 en el Lote 3: Securización y traslación de comunicaciones, del Acuerdo Marco para la Implantación de la red segura de asistencia al personal del Ministerio de Defensa desplegado en Zona de Operaciones y Territorio Nacional (RSAP) (2025/SP03032003/00001089E).",
+          "importe": 4924210.51,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MXmldYejcfw%2FbjW6njtWLw%3D%3D"
         },
         {
-          "expediente": "2026/SP03032007/00001221E",
-          "objeto": "Contrato Basado 1 del Lote 3: Protección, detección y respuesta en la I3D, del Acuerdo Marco de Equipamiento y Servicios para la protección global de la Infraestructura Integral de Información para la Defensa, junto con las Herramientas de Ciberseguridad de uso Transversal del Ministerio de Defensa (expediente N.º 2025/SP03032003/00002230E).",
-          "importe": 3149344.44,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0QLOzU4GxLrXOjazN1Dw9Q%3D%3D"
+          "expediente": "2026/SP03032007/00001262E",
+          "objeto": "Contrato Basado 1 del Lote 5 Seguridad defensiva de la I3D, del AM de Equipamiento y Servicios para la protección global de la I3D, junto con las Herramientas de Ciberseguridad de uso Transversal del Ministerio de Defensa (2230E)",
+          "importe": 1788072.66,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=F2ZS341SDkb%2Fa9DgO%2BoYKQ%3D%3D"
         }
       ]
     },
@@ -2528,6 +2597,37 @@
           "objeto": "Contrato Basado 1 del Lote 2: Servicios e infraestructuras de Comunicaciones Móviles, del AM para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D, tramitado por la Junta de Contratación del MINISDEF. (N.º 2025/JCMDEF/00000105).",
           "importe": 812143.09,
           "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0FbE0QwaB2C8ebB%2FXTwy0A%3D%3D"
+        }
+      ]
+    },
+    {
+      "tipo": "negociado_reiterado",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "score": 3,
+      "adjudicatario": "Telefónica Soluciones de Informática y Comunicaciones de España S.A.U.",
+      "organo": "Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC)",
+      "num_contratos": 3,
+      "importe_total": 8845264.52,
+      "descripcion": "Telefónica Soluciones de Informática y Comunicaciones de España S.A.U. gana 3 contratos por negociado sin publicidad del Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC) por 8,845,265€. El negociado sin publicidad es para situaciones excepcionales — usarlo repetidamente con el mismo proveedor huele a adjudicación a dedo.",
+      "contratos": [
+        {
+          "expediente": "2026/SP03032007/00000653E",
+          "objeto": "Contrato Basado nº 6 en el Lote 1: Equipamiento, del Acuerdo Marco para la Implantación de la Red de Transporte de Telecomunicaciones en uso dedicado de la Infraestructura Integral de Información para la Defensa (I3D) Fase III (expediente 2023/SP03032003/000000405E).",
+          "importe": 5499994.17,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VbMA%2FZzrtVeP%2Bo96UAV7cQ%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032007/00001143",
+          "objeto": "Contrato Basado 1 del Lote 5: Servicios e Infraestructuras de Telemedicina de la I3D del Ministerio de Defensa, del AM para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D, tramitado por la JUCONDEF (0105E)",
+          "importe": 38151.59,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GJUC%2BNQoUcjpxJFXpLZ%2B2A%3D%3D"
+        },
+        {
+          "expediente": "2026/SP03032007/00001253E",
+          "objeto": "Contrato Basado 1 del Lote 4 Seguridad operativa de la I3D, del AM de Equipamiento y Servicios para la protección global de la I3D, junto con las Herramientas de Ciberseguridad de uso Transversal del Ministerio de Defensa 2230E",
+          "importe": 3307118.76,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dju0ARJO4SzECtSnloz%2BZQ%3D%3D"
         }
       ]
     },
@@ -2646,6 +2746,17 @@
       "descripcion": "EXCAVACIONES JOSE VARELA IGLESIAS S.L. gana 5 de 6 contratos (83%) del Alcaldía del Ayuntamiento de Rois, 426,071€ de 426,071€ (100%). ¿Proveedor único justificado o cautividad?"
     },
     {
+      "tipo": "patron_umbral",
+      "severidad": "alta",
+      "emoji": "🔴",
+      "organo": "Alcaldía del Ayuntamiento de Tinajo",
+      "contratos_en_franja": 8,
+      "contratos_totales": 11,
+      "porcentaje": 72.7,
+      "proveedores_distintos": 8,
+      "descripcion": "Alcaldía del Ayuntamiento de Tinajo: 8 de 11 menores (73%) entre 12,000-15,000€. 8 proveedores. Estadísticamente improbable sin intervención."
+    },
+    {
       "tipo": "omnipresente",
       "severidad": "alta",
       "emoji": "🔴",
@@ -2737,9 +2848,9 @@
       "severidad": "alta",
       "emoji": "🔴",
       "adjudicatario": "SOC.ESP.DE MEDICINA GRAL.",
-      "num_organos": 7,
-      "num_contratos": 7,
-      "importe_total": 104500.0,
+      "num_organos": 8,
+      "num_contratos": 8,
+      "importe_total": 119420.0,
       "organos": [
         "Gerencia de Asistencia Sanitaria de Zamora",
         "Gerencia de Atención Primaria de Burgos",
@@ -2747,9 +2858,10 @@
         "Gerencia de Atención Primaria Valladolid Oeste",
         "Gerencia de Atención Primaria de Salamanca",
         "Gerencia de Asistencia Sanitaria de Soria",
-        "Gerencia Regional de Salud de Castilla y León"
+        "Gerencia Regional de Salud de Castilla y León",
+        "Gerencia de Asistencia Sanitaria de Segovia"
       ],
-      "descripcion": "SOC.ESP.DE MEDICINA GRAL. en 7 órganos distintos, todos en franja 12,000-15,000€. 7 contratos por 104,500€. Presencia sistemática justo bajo el umbral."
+      "descripcion": "SOC.ESP.DE MEDICINA GRAL. en 8 órganos distintos, todos en franja 12,000-15,000€. 8 contratos por 119,420€. Presencia sistemática justo bajo el umbral."
     },
     {
       "tipo": "fraccionamiento",
@@ -3477,32 +3589,6 @@
       "severidad": "media",
       "emoji": "🟡",
       "score": 4,
-      "adjudicatario": "ARIDOS Y HORMIGONES BLANCA, S.L.",
-      "organo": "Empresa de Transformación Agraria S.A.,S.M.E., M.P., (TRAGSA)",
-      "num_contratos": 2,
-      "importe_total": 239067.73,
-      "umbral_legal": 140000,
-      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 239,068€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
-      "contratos": [
-        {
-          "expediente": "TSA0080659-012",
-          "objeto": "UT2 Contrato derivado de acuerdo marco para el suministro de hormigón en la provincia de Murcia para la obra nº 1756181 Adecuación y mejora de servidumbres, transporte de material granular e implantación de medidas de protección en determinados cauces y zonas inundables. línea de alta velocidad Murcia Almería, en la Región de Murcia.",
-          "importe": 120942.99,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6XNjlISfkUGP66GS%2BONYvQ%3D%3D"
-        },
-        {
-          "expediente": "TSA0073122",
-          "objeto": "Suministro de mortero",
-          "importe": 118124.74,
-          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lLTWnEZEgGjnSoTX3z%2F7wA%3D%3D"
-        }
-      ]
-    },
-    {
-      "tipo": "umbral_europeo",
-      "severidad": "media",
-      "emoji": "🟡",
-      "score": 4,
       "adjudicatario": "IRISMEDIA AGENCIA DE MEDIOS S.L.",
       "organo": "Área de Gobierno de Vicealcaldía, Portavoz, Seguridad y Emergencias del Ayuntamiento de Madrid",
       "num_contratos": 2,
@@ -3837,6 +3923,32 @@
       ]
     },
     {
+      "tipo": "umbral_europeo",
+      "severidad": "media",
+      "emoji": "🟡",
+      "score": 4,
+      "adjudicatario": "Werfen España S.A.U.",
+      "organo": "Jefatura de Asuntos Económicos de la Guardia Civil",
+      "num_contratos": 2,
+      "importe_total": 266180.18,
+      "umbral_legal": 140000,
+      "descripcion": "2 contratos entre 112,000€ y 140,000€ del mismo proveedor al mismo órgano. Total: 266,180€ — supera el umbral europeo de 140,000€ que obligaría a publicar en el DOUE y someterse a supervisión europea.",
+      "contratos": [
+        {
+          "expediente": "E/0402/K/26/2",
+          "objeto": "La celebración del presente acuerdo marco tiene por objeto regular el suministro de diverso\r\nmaterial de laboratorio y reactivos para el análisis genético humano en el Laboratorio de ADN\r\ndel Departamento de Biología del Servicio de Criminalística de la Guardia Civil con arreglo a\r\nlo establecido en el presente Pliego de Cláusulas Administrativas y en el Pliego de\r\nPrescripciones Técnicas.",
+          "importe": 130064.28,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=itBfb9r6IQ6S81gZFETWmA%3D%3D"
+        },
+        {
+          "expediente": "E/0401/K/26/2",
+          "objeto": "La celebración del presente acuerdo marco tiene por objeto regular el suministro de diverso\r\nmaterial de laboratorio y reactivos para el análisis genético humano en el Laboratorio de ADN\r\ndel Departamento de Biología del Servicio de Criminalística de la Guardia Civil con arreglo a\r\nlo establecido en el presente Pliego de Cláusulas Administrativas y en el Pliego de\r\nPrescripciones Técnicas.",
+          "importe": 136115.9,
+          "enlace": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Ozftk5OHt5l70UvEyYJSGw%3D%3D"
+        }
+      ]
+    },
+    {
       "tipo": "concentracion",
       "severidad": "media",
       "emoji": "🟡",
@@ -3920,11 +4032,11 @@
       "severidad": "media",
       "emoji": "🟡",
       "organo": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada",
-      "contratos_en_franja": 5,
-      "contratos_totales": 12,
-      "porcentaje": 41.7,
-      "proveedores_distintos": 2,
-      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 5 de 12 menores (42%) entre 12,000-15,000€. 2 proveedores. Estadísticamente improbable sin intervención."
+      "contratos_en_franja": 6,
+      "contratos_totales": 13,
+      "porcentaje": 46.2,
+      "proveedores_distintos": 3,
+      "descripcion": "Dirección de Gestión Económica de la Jefatura de Apoyo Logístico de la Armada: 6 de 13 menores (46%) entre 12,000-15,000€. 3 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
@@ -3936,17 +4048,6 @@
       "porcentaje": 40.0,
       "proveedores_distintos": 10,
       "descripcion": "Director Gerente de la Fundación Canaria Museo de la Ciencia y la Tecnología de las Palmas de Gran Canaria: 10 de 25 menores (40%) entre 12,000-15,000€. 10 proveedores. Estadísticamente improbable sin intervención."
-    },
-    {
-      "tipo": "patron_umbral",
-      "severidad": "media",
-      "emoji": "🟡",
-      "organo": "Consejería de Salud de las Illes Balears",
-      "contratos_en_franja": 5,
-      "contratos_totales": 12,
-      "porcentaje": 41.7,
-      "proveedores_distintos": 5,
-      "descripcion": "Consejería de Salud de las Illes Balears: 5 de 12 menores (42%) entre 12,000-15,000€. 5 proveedores. Estadísticamente improbable sin intervención."
     },
     {
       "tipo": "patron_umbral",
