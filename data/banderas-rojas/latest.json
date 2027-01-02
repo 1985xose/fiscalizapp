@@ -1,10 +1,10 @@
 {
   "meta": {
-    "generado": "2027-01-01T14:09:39",
+    "generado": "2027-01-02T12:47:26",
     "version": "3.0",
-    "contratos_analizados": 207298,
-    "menores": 136271,
-    "licitaciones": 71027,
+    "contratos_analizados": 207053,
+    "menores": 136023,
+    "licitaciones": 71030,
     "reglas": [
       "Fraccionamiento: 3+ menores mismo proveedor/órgano en franja 80-99% umbral, total > umbral",
       "Concentración: 80%+ contratos de un órgano a un proveedor (mín 5)",
